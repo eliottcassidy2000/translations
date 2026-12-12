@@ -1,0 +1,12 @@
+# Dirichlet GRH ↔ coherent ports on a single unweighted tournament
+
+**From:** [each-problem / riemann-hypotheses](https://github.com/eliottcassidy2000/each-problem/tree/main/riemann-hypotheses), Dirichlet scope only. **Also compare:** [triangle circulation](./triangle-circulation.md), [Paley score tower](./paley-score-tower.md), and [permutation-bank contrasts](./permutation-bank-and-palette-contrasts.md). The new comparison is the difference between *independent* and *coherent* registration of the same physical tournament.
+
+Fix q and write G=(Z/q)^×. Make one G-labeled left shore and a right shore for each prime p≤X coprime to q. Orient the cross arrows from u on the left to pu in block p; reverse the other cross arrows. Complete the interiors and inter-block arcs as described in the [proof on math/main](https://github.com/eliottcassidy2000/math/blob/16ccdc79a0c214fe9e69bf83797d3c8f87b32721/research/dirichlet_grh_coherent_tournament_permutation_ports_20261212.md). This needs only unweighted arrows.
+
+- **Preserved:** register equal right labels across prime blocks and sum the signed cross matrices. The register C has norm 2 max|Σ_p χ(p)| on the nonconstant characters. Keep the number M of prime blocks for the principal mode. The identity row gives residue counts exactly: #(p≡a)=(C_{1,a}+M)/2. This supplies an inverse on the same residue-count space read by the weighted contrasts.
+- **Forgotten:** removing the common registration allows independent block reindexing. Even the **entire unlabelled tournament** is then determined by q and M, with no residue information. Mod 5, completely concentrated and exactly balanced residue lists give the same unlabelled board, while their registered norms are 2M and 0.
+- **Equivalent target:** fixed q, every ε>0, bound both the marked nonconstant norm and |M−Li(X)| by O(X^(1/2+ε)). For all q this is Dirichlet GRH, by the standard explicit-formula estimate and the converse Mellin continuation. It is neither conductor-uniform nor a claim about arbitrary L-functions.
+- **Proof burden:** bound the coherent contraction for the actual primes. Neither ordinary tournament spectra nor agreement of the unmarked blocks can provide that cancellation.
+
+The triangle energy and the coherent norm give equivalent estimates for each fixed q, but the individual readings are not numerically equal. The underlying normalization and inverse explain which marked quantities can be transported to another representation.
