@@ -1,0 +1,5 @@
+# A5 prime knots ↔ one signed second moment
+
+Use the twelve-vertex A5 switching frame and the signed monomial matrix M of a determinant-one Frobenius lift. The invariant q=tr(M²) is independent of lift and vertex switching. Its values are (12,−12,0,2) on Frobenius orders (1,2,3,5), so it recovers either the Petersen dart read or the oriented-triangle read with one scalar on the same matrix. Involutions are precisely the negative return. This sharpens the unsigned two-read dictionary and removes the separate fixed-count read in the signed model. Invariant linear scores fail: the frame commutant is quaternionic and all skew coefficients have zero trace against Frobenius. Degree two is sharp in this model, not a restriction on arbitrary full-permutation encodings. The resulting Dedekind RH lower bound remains open.
+
+[Proof and exact orbital table](https://github.com/eliottcassidy2000/math/blob/e4301dff8140d3547689564475b3523b0880c558/research/a5_one_quadratic_spin_read_quaternionic_frame.md).
