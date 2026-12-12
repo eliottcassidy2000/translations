@@ -36,6 +36,10 @@ Conversely, since a matrix norm dominates each entry, the strict cutoff guarante
 
 **Inverse and information loss.** At a fixed x the marked compression recovers the capped integers exactly, not the discarded residual precision or how far an overflow exceeded the cap. Overflow itself cannot hide from the strict cutoff. With a larger cap and finer scaling one may retain any desired rounding precision, but that is not necessary for this equivalence. The arithmetic height x, residue labels and two contrast subspaces are essential parts of the translation. No claim is made that the unmarked tournament spectrum reconstructs them. The original proof burden is proving the marked upper cutoff eventually; obtaining a regular completion merely makes the geometry of the information explicit.
 
+## Square-height sampling is enough
+
+The same equivalence requires testing only x=j² for all sufficiently large integers j. The forward direction is unchanged. Conversely the square-height cutoff bounds each unrounded class error at both j² and (j+1)². The uncentered class counts are monotone, so at any intermediate x the two endpoint estimates sandwich it with an additional error at most (2j+1)/g on either side. This is O_q(sqrt(x)), smaller than the allowed cap bound; the Mellin argument then applies unchanged. Thus on this discrete test sequence the host size is O_q(j log³(2j)), with no need to build a board at every integer height. This is an all-eventually-square test, not a claim that an arbitrary sparse subsequence is enough.
+
 ## Exact finite checks
 
 For a cyclic group use additive residue labels in the following replay. It verifies full regularity and the compression factor without floating point beyond exact small integer division.
