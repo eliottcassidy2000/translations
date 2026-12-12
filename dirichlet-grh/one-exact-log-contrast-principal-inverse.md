@@ -1,0 +1,29 @@
+# A single exact log contrast retains the principal mode
+
+**Translation:** [riemann-hypotheses](https://github.com/eliottcassidy2000/each-problem/tree/main/riemann-hypotheses) → a balanced linear read of an exact centered marked-tournament residue snapshot. No additional sampling in time. The [chronological inverse](./chronological-inverse-and-principal-mode.md) and [missing-class window inverse](./coarse-principal-mode-jacobsthal-and-noise.md) apply in larger signal classes. Here the extra arithmetic input is that each pulse at a prime power p^k has its exact weight log p.
+
+Fix q>2 and a known window of allowed integer times W. Split the φ(q) reduced classes evenly and assign signs σ(a)=±1. Such a split exists because multiplication by −1 pairs the classes. At each permissible prime power in W, allow either no pulse or its prescribed log p pulse; this includes the true prime-power stream as one pattern. Let u_a be the cumulative weight in residue a and z=u−mean(u)1. The exact read y=Σ_a σ(a)z_a equals Σ_a σ(a)u_a, and
+```
+exp(y) = A/B,
+A = product over p of p^(number of chosen positive-sign powers of p),
+B = product over p of p^(number of chosen negative-sign powers of p).
+```
+Use the rational in reduced form. For each p write v=v_p(A/B). The signs σ(p^k mod q) can change with k. Therefore **a single signed read with arbitrary signs does not in general recover the principal mass**: opposite signs at two powers of the same prime can cancel. The exact repair is to use a split **on prime-base residues**, not on arrival residues, or to track prime powers separately. For a genuinely single read of the ordinary arrival-residue snapshot without adding marks, use the following unconditional prime-only version.
+
+## Prime-only version on the ordinary tournament residue snapshot
+
+Build the tournament observer from the Chebyshev θ weights (only primes). Then exp(y) has at most one signed valuation per prime. Factoring it recovers every selected prime, each residue total, and the principal mass log(AB), even if every residue class occurs. For the actual prime stream the effect of omitting higher prime powers is O(√X log² X) up to height X: there are at most √X times the number of exponents 2≤k≤log₂X, each weight at most log X. This is harmless at the Dirichlet GRH exponent 1/2+ε for fixed q. Equality of exact contrasts implies equality of the prime-supported input, including the principal term, by unique factorization. No Schanuel-type independence is used.
+
+## Full prime-power snapshot: the exact collision criterion
+
+For each prime p not dividing q let n_(p,a) be the number of its chosen powers in residue a. From the exact centered snapshot, factor exp(z_a−z_b) as a reduced rational for one fixed reference class b and all a. Its p-valuation is n_(p,a)−n_(p,b). Thus *all* ambiguities are exactly the independent shifts n_(p,·)→n_(p,·)+k_p·1 allowed by the bounds 0≤n_(p,a)≤m_(p,a), where m counts the available powers in the window. Different choices of powers with the same multiplicities also alias, but do not change the residue totals. In particular the principal mass is uniformly identifiable on optional-pulse inputs **iff each prime base misses at least one reduced class in the window**. If the condition fails, add one power from each class of that prime to the empty stream. This gives the identical centered snapshot and adds φ(q) log p to the principal mass. For a noncyclic group of reduced residues the condition always holds, because every prime's powers stay in a proper cyclic subgroup. For a cyclic group it fails precisely when a prime whose residue is a generator has at least φ(q) of its powers in the window (for an interval of times, the available exponents are consecutive).
+
+The full centered information can itself be packed into one exact scalar without changing the arrival-residue observer. Number the d=φ(q) classes 0,…,d−1, let K be the maximum available powers of any single base in the window, and take an integer B>2dK+1. Set c_i=d B^i−Σ_j B^j, so Σ_i c_i=0. The p-valuation of exp(Σ_i c_i z_i) is Σ_i B^i(d n_(p,i)−Σ_j n_(p,j)). Each signed digit has magnitude ≤dK<B/2, so elementary balanced radix recovery reads all digits, hence all pair differences. This does not recover the per-prime constant shifts when they are genuinely invisible. In the prime-only case the ±1 split is a far smaller scalar observer.
+
+## Prime-only precision and a full-ψ falsifier
+
+Put M=# allowed primes in W and L=Σ_{p∈W,p∤q} log p. If M≥1, the 2^M possible readings are distinct and live in an interval of length L because each signed pulse is independently optional. Thus some pair is separated by at most L/(2^M−1), and their principal masses differ, again by unique factorization. Uniform principal recovery from noisy scalar data must fail at half that pair's separation. Conversely any two distinct readings satisfy |y−y′|≥exp(−L): the quotient of their reduced fractions, after cancellation, has coprime numerator and denominator both at most exp(L) since each prime occurs at most once. For integers C>D, log(C/D)≥(C−D)/C. Uniform recovery by exhaustive nearest-neighbor search consequently works below noise exp(−L)/2. These are bounds on precision, not claims of a sharp minimum gap.
+
+Cheapest full-ψ falsifier: q=3, sign + on 1 and − on 2. The optional pulses at 2 and 4 have equal weight log 2 and opposite signs. Taking both or neither gives exact same contrast, but different principal masses. This is also an ambiguity of the full centered snapshot, not of chronological inversion. The prime-base repair removes it at the cost of changing the observer.
+
+**What does not transfer:** a polynomial-scale bound on the contrast is not access to its exact real value or its exact rational exponential. The inverse gives no ζ bound from a growth estimate and no new prime cancellation.
