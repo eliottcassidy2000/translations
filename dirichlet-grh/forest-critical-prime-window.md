@@ -14,7 +14,7 @@ where |s_n|=O(log n), the omitted principal matrix has
 ```
 ‖ΔQ_(n+1)‖ = (C*+o(1)) exp(−κ s_n).
 ```
-In particular a fixed s leaves a nonzero, tunable residual. With X_n=exp(α*n)n^(−b), the error tends to zero for b<1/(2κ), stays at C* at equality, and diverges for b>1/(2κ). Here κ≈0.344 and 1/(2κ)≈1.45. This is an absolute truncation statement in this chart, not positivity of the forest test.
+In particular a fixed s leaves a nonzero, tunable residual. With X_n=exp(α*n)n^(−b), the error tends to zero for b<1/(2κ), stays at C* at equality, and diverges for b>1/(2κ). Here κ≈0.349335 and 1/(2κ)≈1.431290. This is an absolute truncation statement in this chart, not positivity of the forest test.
 
 ## Uniformity and proof
 
