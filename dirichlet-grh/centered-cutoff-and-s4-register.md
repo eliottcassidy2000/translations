@@ -2,7 +2,7 @@
 
 [Raw prime-knot cutoff](prime-knot-to-forest-cutoff.md) · [Small proper orbit criterion](dedekind-positive-small-orbit-register.md) · [Full proof](https://github.com/eliottcassidy2000/math/commit/135105c1c93ad8f4ef66625de1d2e6ad261ee3ce)
 
-Before forming the Cayley–Toeplitz forest register, replace the omitted prime-power tail of the negative logarithmic derivative by its continuous main term h X^(1−s)/(s−1), where h is the number of principal zeta factors. This is an explicit Cayley-Gamma/Laguerre convolution, not a sign estimate. For each fixed conductor or product of number fields the remaining norm decays at the old threshold by a factor exp(−c√log X). Any fixed polynomial saving in X is possible, as is a sufficiently small fixed multiple of √n in log X.
+Before forming the Cayley–Toeplitz forest register, replace the omitted prime-power tail of the negative logarithmic derivative by its continuous main term h X^(1−s)/(s−1), where h is the number of principal zeta factors. This is an explicit Cayley–Laguerre convolution, not a sign estimate. For each fixed conductor or product of number fields the remaining norm decays at the old threshold by a factor exp(−c√log X). Any fixed polynomial saving in X is possible, as is a sufficiently small fixed multiple of √n in log X.
 
 **Frobenius transport:** From the same marked cycle data, the kth local prime-power coefficient is the fixed-point count of Frobenius to power k times log p. A cycle of length d splits into gcd(d,k) cycles at this step. The one-sided knot criterion and strict Toeplitz forest criterion therefore read the same permutation product without needing general Artin holomorphy.
 
