@@ -1,0 +1,5 @@
+# Exact chronological inverse, including the principal mode
+
+**Status: exact inverse, not a stable estimate.** At one height, the [permutation relay](permutation-bank-and-palette-contrasts.md) projected off constants drops the principal scalar. Across all consecutive heights and for φ(q)≥2, differencing the rows recovers one named prime-power pulse at a time. Its unique positive coordinate reveals the full mass, recovering the principal total. First differencing on the [unweighted card tower](unweighted-chan-pak-three-cards.md) likewise recovers named prime pulses; the two full histories determine one another.
+
+A bounded nonprincipal magnitude estimate still does not bound the principal discrepancy: equally interleaved synthetic residue pulses have bounded centered rows and a linear total discrepancy. [Proof and limitation](https://github.com/eliottcassidy2000/math/blob/e04c5744c6c92d74c3ff8b6cc5be10ff7e76404d/research/heraclitus_grh_time_inversion_principal_mode_exact_not_stable_20261212.md).
