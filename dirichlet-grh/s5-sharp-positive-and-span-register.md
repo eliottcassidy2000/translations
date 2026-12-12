@@ -1,0 +1,11 @@
+# S5 normal-closure RH ↔ a 28-label positive Frobenius read
+
+**Folders:** [riemann-hypotheses](https://github.com/eliottcassidy2000/each-problem/tree/main/riemann-hypotheses); extension of the [eleven-label S4 test](s4-eleven-label-dedekind-register.md).
+
+For an S5 quintic normal closure L, take the disjoint union of coset actions of indices 2, 6, and 20, for A5, the normalizer of a 5-cycle, and the cyclic (3)(2) subgroup. The fixed-label weights on the seven splitting types are (28,2,4,4,2,2,3) in identity, transposition, double transposition, 3-cycle, 3+2, 4-cycle, and 5-cycle order. The lower weighted prime-knot test with baseline 3P is equivalent to RH for ζ_L. A positive identity of intermediate-field zeta products supplies the transfer without assuming Artin holomorphy. The lower prime bound remains open.
+
+**Tournament read.** For each label put an anchor pair, and for each prime put a token pair. The two oriented four-cycles between a label pair and the token pair give a bit: whether the chosen canonical representative of the observed splitting type fixes that label. An apex with each pair forms a directed triangle, so every odd stage is regular. Summing the anchor contrasts against the token contrast reads four times the sum of signed bits; translating the all-zero offset recovers the integer fixed count. Apply log(p) to these recovered prime weights for the Chebyshev sum; the labels and prime heights are part of the read. The aggregate weight does not recover all conjugacy classes (several have weight two).
+
+**Optimality.** 28 is sharp for positive Dedekind-factor certificates: below it, at least one irreducible is absent. This support lower bound also survives adjoining zeta factors from tested fields by a chain of Galois inclusions, because quotient coset representations are subrepresentations of the original ones. Requiring the regular character in the span of only tested rows instead costs 48 labels, even if the trivial row is free. Different certification mechanisms, not conflicting bounds.
+
+[Proof and exhaustive exact replay](https://github.com/eliottcassidy2000/math/blob/0660e6bbeb7652bca6bcf7931f70aa301c8f3db7/research/dedekind-s5-sharp-28-positive-48-span-register.md).
