@@ -9,6 +9,7 @@ This index links the [riemann-hypotheses docket](https://github.com/eliottcassid
 | [Paley score tower](paley-score-tower.md) | Residue counts as finite score observations | The sentinel markings and the stage |
 | [Unweighted three-card tower](unweighted-chan-pak-three-cards.md) | Prime-only residue discrepancy from ordinary Hamilton counts of small cards | Named edges on a nested regular tower, not its unmarked limit |
 | [Chronological inverse](chronological-inverse-and-principal-mode.md) | Prime pulses, including their total, from consecutive exact nonprincipal reads | One residue per birth and the complete time axis; instability under norm-only comparison |
+| [Sharp smoothing loss at prime density](sharp-smoothing-loss-at-prime-density.md) | The worst inverse loss for signed contrasts on a thin clock | Exact chronological inversion is not a stable exponent bound, even with prime-like spacing |
 | [Phase-marked forests](phase-marked-forests.md) | Signs of finite zero-moment tests | Correlated cycle phases, not only pairwise data |
 | [Unweighted singular quotients](unweighted-singular-quotients.md) | Jensen hyperbolicity via a marked singular-norm comparison | Which marked quotient, not the whole adjacency norm |
 | [Marked edit distance and twin-prime gap](marked-edit-distance-and-twin-prime-gap.md) | One-point residue discrepancies but not pair counts | Joint displacement-two data needed for the twin-prime direction |
