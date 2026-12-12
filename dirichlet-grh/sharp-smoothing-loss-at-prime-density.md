@@ -1,0 +1,3 @@
+# Sharp smoothing loss at prime density
+
+Extends [the one-arrival-per-integer model](sharp-repeated-smoothing-loss-and-signed-cancellations.md). With total Li(X)+O(1), the worst r-fold signed inversion from an X^β bound is X^((r+β)/(r+1))/(log X)^(r/(r+1)). Sharp examples have prime-sized gaps, avoid every fixed prime eventually, consist of composites, and hide the loss in a single specified real character. This does not estimate the actual primes. [Proof](https://github.com/eliottcassidy2000/math/blob/9377f3a25d80691c2cbc7f0a5aad3953fa5f8cd8/research/heraclitus_prime_density_sharp_signed_smoothing_loss_20261212.md).
