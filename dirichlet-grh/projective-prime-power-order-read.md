@@ -1,0 +1,13 @@
+# Signed torus traces recover the order with one fewer binary probe
+
+The [projective signed quadratic table](./projective-signed-quadratic-register.md) identifies the projective type of a Frobenius element g from Q(g)=tr(M_g²). Within a fixed projective torus type, the same table gives a sharp nonadaptive budget for finding the exact order with marked power traces. This is an order observer, not a test for arbitrary conjugacy classes or a prime-cancellation proof.
+
+Condition on the element lying in a torus of known cyclic order N; for PSL₂ over F_q the split and nonsplit choices have N=(q−1)/2 and (q+1)/2. Allow any query Q(g^k), with k a positive integer fixed in advance, and assume the order can be any divisor of N. Write N=2^a ∏_(p odd) p^b_p. Then the exact number of queries needed is
+
+    ceil(a/2) + Σ_(p odd) b_p.
+
+For an order d, the query distinguishes d|k (identity), d∤k but d|2k (involution), and all other values (a noncentral element of the same torus type). The sign of Q in the first two cases is essential. Thus for each odd p, compare its unknown valuation against j=0,…,b_p−1 by using k=(N/p^b_p) p^j. This fixes every other valuation at its largest possible level, so each query gives one sharp threshold. For 2 use k=(N/2^a)2^j, which resolves the three cases v₂(d)≤j, v₂(d)=j+1, v₂(d)≥j+2. Taking j=0,2,4,…, stopping as soon as the last boundary is covered, resolves all a binary boundaries in ceil(a/2) queries.
+
+To prove minimality, for each prime restrict to the chain of divisors of N with every other prime at its maximum valuation. Any adjacent pair in this chain must be separated. An odd-p query can distinguish only one of its boundaries: if the other odd primes divide k to their maximal powers and k has enough binary valuation then only the test v_p(d)≤v_p(k) changes. A query relevant to an odd-p chain must be deficient at that p and at no other odd prime; it therefore cannot distinguish any boundary on another chain, including the binary chain. A query relevant to the binary chain must have every odd valuation at maximum and can distinguish at most two adjacent binary boundaries. This proves the lower bound allowing arbitrary fixed exponents.
+
+This counts every requested trace, not a setting where Q(g) has already been supplied for free. It also conditions on membership in a single known torus, including its identity and involution if present. For the arithmetic application the same original Frobenius action produces all power queries; there is no need to find several primes. Without the signed involution channel, ordinary fixed-point counts require a separate query for each binary boundary.
