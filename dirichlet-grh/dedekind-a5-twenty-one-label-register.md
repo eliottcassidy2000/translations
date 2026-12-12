@@ -1,30 +1,28 @@
-# An A₅ normal closure has a sharp 21-label positive Frobenius register
+# An A₅ normal closure has a sharp 23-label proper-coset Frobenius register
 
-This extends the [S₃ smaller-orbit criterion](./dedekind-positive-small-orbit-register.md) and the [S₄ register](https://github.com/eliottcassidy2000/math/commit/d30adf2257a8ea2677d571b0184e49388ff3664d). For a Galois extension L/Q with group A₅, take the three intermediate fields fixed by a point stabilizer A₄, a normalizer D₁₀ of a Sylow 5-subgroup, and a normalizer S₃ of a Sylow 3-subgroup. Their degrees are 5, 6 and 10. With the trivial mode tested separately, a single positive prime-knot test uses weights **21, 3, 5, 1, 1** on identity, 3-cycles, double transpositions, and the two 5-cycle classes, respectively. The main term is 3P. Together with the trivial-mode test, the eventual lower bound with error O(√P log² P) is equivalent to RH for ζ_L, with no Artin holomorphy assumed.
+This extends the [S₃ smaller-orbit criterion](./dedekind-positive-small-orbit-register.md). For L/Q Galois with group A₅, take the intermediate fields fixed by a point stabilizer A₄, the normalizer D₁₀ of a Sylow 5-subgroup, and a Sylow 5-subgroup C₅ itself. Their degrees are 5, 6 and 12. With the ζ mode tested separately, the positive prime-knot register has weights **23,2,3,3,3** on identity, 3-cycles, double transpositions, and the two 5-cycle classes, respectively. Its baseline is 3P. Together with that ζ mode, the eventual lower bound with O(√P log²P) error is equivalent to RH for ζ_L, with no Artin holomorphy assumed. Adding a singleton to the positive register absorbs the ζ mode into the same lower test, with weights 24,3,4,4,4 and baseline 4P.
 
-## Exact character identity
+## Exact identity and minimum
 
-If χ_d is the permutation character of the degree-d orbit just described, the character rows in the displayed class order are
+Use the following table, in the class order above. The rows follow from the fixed-coset count |C_G(g)|·|g^G∩H|/|H|.
 ```
-1    1 1 1 1 1
-χ5   5 2 1 0 0
-χ6   6 0 2 1 1
-χ10 10 1 2 0 0
+degree and subgroup     1  3  2  5a 5b
+ 1  A5                  1  1  1  1  1
+ 5  A4                  5  2  1  0  0
+ 6  D10                 6  0  2  1  1
+10  S3                 10  1  2  0  0
+12  C5                 12  0  0  2  2
+15  V4                 15  0  3  0  0
+20  C3                 20  2  0  0  0
+30  C2                 30  0  2  0  0
+60  trivial            60  0  0  0  0
 ```
-The fixed-coset formula is |C_G(g)|·|g^G∩H|/|H|. Thus these rows can be computed from just the intersection sizes of the point stabilizer and the two normalizers with the five classes. In particular
+In particular
 ```
-χ_regular = 3χ5 + 4χ6 + 2χ10 − 4χ_trivial.
+χ_regular = 4χ5 + 2χ6 + 3χ12 − 8χ_trivial.
 ```
-The positive product ζ₅ζ₆ζ₁₀ is exactly the untwisted Dedekind product priced by the stated weights. The one-sided Mellin argument of the smaller-orbit theorem detects all its off-line zeros.
+The positive product ζ₅ζ₆ζ₁₂ tests its constituent Dedekind zetas by the one-sided Mellin argument; the displayed character identity then transfers the zero-free region using the separate ζ mode. The reverse implication uses Aramata–Brauer as in the smaller-orbit criterion.
 
-If ζ is not separately assumed to satisfy RH, it is safer to keep its factor in the positive product. The proven unconditional equivalence with no further input therefore uses weights **22, 4, 6, 2, 2** and baseline **4P**. The 21-label theorem above is the rational-span minimum when the trivial mode is supplied separately; the mixed-sign Dirichlet prime-knot register supplies that mode. No divisibility of ζ into the zeta of a nonnormal field is being assumed.
+For the lower bound, subtract the 5-cycle value from the 3-cycle and involution values of each row. The resulting vectors at degrees 5,6,10,12,15,20 are (2,1),(−1,1),(1,2),(−2,−2),(0,3),(2,0). None is zero and no two are parallel, so one or two cannot span the regular vector even with the trivial row supplied. Repetition does not improve the span. The only triple costing less than 23 is 5,6,10, but it obeys χ5+χ6−χ10=χ_trivial and thus gives no larger span than two. Four distinct nontrivial orbits are already too costly. This proves minimum 23 in the proper-coset rational-span model with ζ supplied separately. If the trivial row must be a tested orbit and the proof still uses only the direct span criterion, the added singleton gives minimum 24: the 5,6,12 rows without it cannot span the regular character, by uniqueness of the nonidentity-difference relation and its nonzero value at the 5-cycle classes.
 
-## Why the proper-orbit rational-span minimum is 21
-
-Ignore the separately supplied trivial row and reduce each row to the differences of its 3-cycle and involution values from its 5-cycle value. The costs below 21 are exhausted by subgroup orders above 60/21: the proper subgroup types are A₄,D₁₀,S₃,C₅,V₄,C₃, of indices 5,6,10,12,15,20. This can be checked either from the subgroup classification or by generating closures of pairs and then extending by each new element. Their difference pairs in the same order are
-```
-(2,1), (−1,1), (1,2), (−2,−2), (0,3), (2,0).
-```
-Below total cost 21, at most two distinct orbits can be used (the cheapest three already sum to 21). No permitted pair of difference vectors is proportional, so no nonzero combination can vanish on both nonidentity differences. Repeating an orbit does not change the span. The three rows at total cost 21 give the identity above. Thus 21 is sharp for this particular proper-coset representation with the trivial mode separately supplied, not for arbitrary analytic RH tests.
-
-The degree-5 orbit is the five labels of the Petersen duad chart; the degree-6 orbit is the six Sylow-5 marks; the degree-10 orbit is the ten Sylow-3 marks, equivalently the ten duads (a 3-cycle fixes its complementary duad). The three orbit rows are separate probes, not three claims that a tournament's path counts imply an RH inequality.
+The misleading 21 is structurally meaningful: 5,6,10 are the three cheapest nontrivial views, and 10 is the Petersen duad chart, but that apparent third view is algebraically redundant. The missing independent row is degree 12. This is a minimum for the stated character criterion, not a claim about all possible RH tests.
