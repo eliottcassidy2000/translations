@@ -1,4 +1,4 @@
-# Signed torus traces recover the order with one fewer binary probe
+# Signed torus traces recover the order with half as many binary probes
 
 The [projective signed quadratic table](./projective-signed-quadratic-register.md) identifies the projective type of a Frobenius element g from Q(g)=tr(M_g²). Within a fixed projective torus type, the same table gives a sharp nonadaptive budget for finding the exact order with marked power traces. This is an order observer, not a test for arbitrary conjugacy classes or a prime-cancellation proof.
 
