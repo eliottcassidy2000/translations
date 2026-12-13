@@ -1,0 +1,7 @@
+# A203069 frontiers and the exact 64-row additive seam
+
+[A203069](https://oeis.org/A203069) is the greedy odd-composite-sum permutation. A displacement cap gives a finite, parity-balanced frontier of holes and overshoots. That does not give a clock-periodic permutation: [a phase that skips a smaller eligible value would produce an all-prime arithmetic progression](https://github.com/eliottcassidy2000/math/blob/49cde1824a29508f91b8e345c1096e5b70d128dc/research/a203069_aperiodic_offsets_and_additive_seam_displacement.md). This is an analogy about finite-frontier bookkeeping, not an implication from the sequence to additive seam repair.
+
+For the exact 64-row seam, fixing one binary direction contracts the addresses into 32 two-row fibers. Four-comparison parity makes the clean-fiber quotient a useful finite object. A putative better-than-224 assignment would force a nearly extremal six-partite graph on 28 good fibers; the quadratic lift constrains each part to at most two fibers, which is impossible. The optimum is 224; every optimizer has opposite halves of 48 errors each and 128 cross-errors. The upper witness is a pullback of finite-field inversion and trace over F₈, and averaging raises the error density floor to 1/9 on larger affine ranks.
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/c7794eb18faa408b5916a983f2a584f21e92742c/research/additive-seam-64-exact-224-direction-pair-quotient.md).
