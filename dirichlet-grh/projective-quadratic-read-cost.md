@@ -1,0 +1,11 @@
+# The exact coefficient budget for projective quadratic reads
+
+The [projective quadratic completeness theorem](https://github.com/eliottcassidy2000/math/commit/63f175d56341c122b61f302b7c2aa04520f24c4d) says that one signed Paley frame can encode every Frobenius class weight. Its coefficient cost is also explicit. Write U(g)=M_g⊗M_g for the lift-independent tensor action on the projective chart. Given f=Σ_χ a_χχ a class function, with χ the irreducible characters and coefficients a_χ, ask for the smallest Hilbert–Schmidt norm of a coefficient operator B satisfying tr(BU(g))=f(g) for every g. If d_χ is the irreducible dimension and m_χ its multiplicity in U, then the exact squared cost is
+
+    Σ_χ (d_χ/m_χ) |a_χ|².
+
+An optimal B is Σ_χ (a_χ/m_χ)P_χ, where P_χ is the orthogonal isotypic projector. For necessity, average B by conjugation, preserving its score and not increasing its Hilbert–Schmidt norm. In the χ block the result is I_(dχ)⊗C_χ. Its contribution to the read is tr(C_χ)χ, so tr(C_χ)=a_χ, and Cauchy–Schwarz gives d_χ‖C_χ‖²≥(d_χ/m_χ)|a_χ|², with equality at a scalar C_χ. This proves the budget also if noninvariant coefficients were allowed at the start.
+
+On the full PSL₂(F_q) chart, P⊗P ≅ P⊕Ind_T 1, with P=1⊕St. Using the split-torus fixed-space dimensions in the completeness theorem, the ratios are 1/2 (trivial), q/4 (Steinberg), (q+1)/2 (principal series), (q−1)/2 (ordinary cuspidal), and (q−1)/2 (exceptional half-degree). For q≥7 with q≡3 mod 4 the principal series occurs. Thus for a class weight normalized to have group mean-square norm one, the largest minimum coefficient norm is exactly sqrt((q+1)/2). The formula extends to subgroups with their actual multiplicities, not the full-group table.
+
+For rational-valued class weights the optimal coefficient matrix is rational as well: the projectors are the usual character averages with rational matrices, and Galois conjugation permutes the summands, their coefficients and multiplicities compatibly. This is a norm bound, not an integral denominator bound or a statement about sparse coefficient support. It controls amplification of Hilbert–Schmidt errors in the lifted comparison table, not the missing weighted prime cancellation.
