@@ -110,3 +110,16 @@ for(let a=2;a<=32;a+=2)for(let b=2;b<=32;b+=2){
 if(JSON.stringify(result)!=="[[2,4,5,4],[4,2,6,3],[6,2,-1,2],[6,4,-1,-1],[6,6,3,2]]")throw Error("pulse table");
 ```
 For the global remainder, cluster by fixed consecutive gap 64. The fixed-tuple upper-bound sieve bounds the total size of clusters of at least four primes by O(X/log⁴ X): every such cluster contains its size minus three consecutive quadruples of bounded diameter, and each affected index or comparison lies within a bounded enlargement of a cluster. Counts of any of the displayed triples contaminated by a fourth prime are likewise absorbed. This uses the same [fixed-order pulse principle](https://github.com/eliottcassidy2000/math/commit/71bab4f14282e13f96e37b68770b8a67b18dfa0d) but makes the third-order coefficients explicit.
+
+
+## What the greedy word identifies, and a one-symbol triplet detector
+
+In the synthetic veto model, fix a synchronized initial prefix and an output word. Let A be the set of adjacent sums actually chosen; let B be the sums with the same predecessor and a smaller, unused, opposite-parity candidate. The output word is produced by exactly the veto sets containing B and disjoint from A. Necessity follows from the rule; conversely induction on position gives the identical choice under any such veto set. In particular every subset of the never-tested sums can be changed without altering the word. This works for infinite words as well, and distinguishes an intrinsic ambiguity from merely losing a count.
+
+For example the gap-(6,6) three-prime cluster is observationally identical to its two outer vetoes. The middle prospective prime is never tested. On the other hand the occurrence of a signed displacement −6 is a directly observable triplet statistic:
+```
+#{n≤X : a(n)−n=−6} = T_(4,2)(2X) + O(X/log^4 X).
+```
+No subtraction of singleton or pair counts is required. The replay in the third-order section, augmented to count −6 offsets before taking inclusion–exclusion, gives one at (4,2) and zero at each other admissible triple; the isolated pairs never produce −6. The same separated-gap and bounded four-tuple sieve arguments give the stated remainder. The reflected (2,4) triple does not generate the same offset. This reveals a directed arithmetic signature in the *word*, even though some other triple vetoes are invisible to the entire word.
+
+The quadratic displacement sum also has a directed signature. Write Q(X)=½ Σ_(n≤X)(a(n)−n)², which equals the summed [frontier debt](https://github.com/eliottcassidy2000/math/commit/98dc31b4ec8613693769c7c3ea9bbbb637e802e6) up to bounded cutoff terms. It has singleton coefficient 4, pair corrections 8,8,−4 on gaps 2,4,6, and third-order coefficients (8,16,−8,−8,4) in the order of the preceding table, by tallying (x−n)²/2 in the same replay and subtracting the lower orders. All other third-order corrections vanish in that replay. These coefficients and the one-symbol detector were also found independently in background work for this thread. No claim is made that prime triples themselves occur with their conjectural asymptotic.
