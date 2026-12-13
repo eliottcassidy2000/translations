@@ -1,0 +1,3 @@
+# Additive binary seam → affine half codes
+
+**Exact necessary translation.** Summed hyperplane-pair excess determines the Walsh spectrum of direction counts. Keeping both affine halves separately adds degree information. At 222 errors the corrected linear code is a length-47 simplex plus a repeated point, and the affine lift would require a variance violating pairwise independence. The known pullback gives the exact 224 minimizer. This is an example in which the marginal linear code alone is feasible but its affine lift is impossible. [Proof](https://github.com/eliottcassidy2000/math/blob/205657bb2085ade8b1a9c272f71db2e87059e680/research/heraclitus_additive_seam_exact_224_affine_divisible_code_20261213.md).
