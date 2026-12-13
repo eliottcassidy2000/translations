@@ -1,0 +1,9 @@
+# Boxed Gilbreath precursors ↔ labelled walks and transfer matrices
+
+This translation complements the [Gilbreath common-core docket](https://github.com/eliottcassidy2000/each-problem/blob/4a604eb05b542b2c4182fc728b0b26d22bf3a1c1/problems/gilbreath-common-core-lucas.md). In the cap-three model a literal precursor is exactly a walk on four vertices labelled 0,1,2,3, with allowed stay-put steps and edge label |x-y| from x to y. The lower row is the sequence of edge labels. A walk with time labels preserves the *entire* upper row, whereas the lower row generally does not determine its precursor.
+
+For a fixed proposed lower row, use matrices M_a(x,y)=[|x-y|=a] and diagonal box masks D_j. The number of precursors is 1^T D_0 M_(a_0) D_1 … M_(a_{n-1}) D_n 1. Over the Boolean semiring this tests reachability. Over the min-plus semiring replace the diagonal masks by per-symbol costs and the allowed edges by zero-cost edges; this returns the weighted minimum and supports witness recovery. The same order-sensitive product enforces both boxes; replacing it by the sizes of the individual supports is not equivalent.
+
+For variable lower rows with fixed parity, the Lucas window test is an automaton coupled to the walk, not an independent score: carry the last nonextreme position and the XOR of completed windows as well as the current upper letter. Keeping the literal emitted labels permits multiple neighboring cuts to be tested on one trajectory. The actual proof burden remains to constrain prime-generated cones and show that they miss the hot terminal states. The translation does not imply a uniform cap-three theorem.
+
+[Worked two-cut proof and exact gate replay](https://github.com/eliottcassidy2000/math/blob/fa05e72f77940e9c32f26d7b5430aef9f711fe89/research/gilbreath_two_cut_parity_distance_and_named_cap_gates_20261213.md) (distance 8 without a precursor and 13 with both recorded caps).
