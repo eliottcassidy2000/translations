@@ -1,0 +1,5 @@
+# Replace sparse probe cancellation by reverse arms
+
+A degree-three basis star can stop any incoming incidence. A degree-four circuit star can stop an outside incidence, but otherwise continues through a parent circuit edge. Two reverse arms may merge: continue toward the root exactly when their combined circuit parity is odd. The number of edited rows is bounded by the lengths of those arms even after merging. This turns the absence of hidden sparse edits into a breadth-first geometry restriction with quantitative degree-excess penalties.
+
+For binary three-bit quotient probes this yields closed sharp rates for all fixed sparsity budgets. It also bounds how many ordinary rows lie outside the prescribed low-root shells when a bank is within a bounded number of queries of its leading rate. The replacement is linear and only applies to differences from a known baseline, not to odd-prime zero/nonzero flags. [Full proofs and explicit cyclic packets](https://github.com/eliottcassidy2000/math/tree/e0c5d353d8156ac8e506e4a4e8f77ed05c63f622/research/additive_seam_four_transverse_edits_sharp_rate_20261213).
