@@ -1,0 +1,7 @@
+# Reflected seam rank ↔ congruence clocks with three retention levels
+
+**Forward.** In the marked low-bit reflection model both endpoints have high coordinates in one block of length 2^(r−1). Their high sum plus one is w. Put a=2w+1. At rank r, the attainable a are precisely the odd values from 3 up to the cutoff X excluding 1 mod 2^(r+1). The lifted sum N has gcd(a,N)=gcd(a,2^(h−1)−1).
+
+**Inverse for the predicate.** The prime values of a force exactly the orders of 2 at included primes. Each included composite has at least one included prime factor because the excluded residue 1 is multiplicatively closed. The exact clock for keeping every prime (or the full prime-power depth) is obtained by adding any relevant prime (or prime power) that occurs in an included multiple. If it is excluded on its own, the first possible included multiple is three times it. Compute the appropriate LCM; its residue class h≡1 is both necessary and sufficient. See the [rankwise theorem and exact replay](https://github.com/eliottcassidy2000/math/blob/75fae5317ffc247afb0e7bda8c2eff38a14c69f3/research/ramanujan_a203069_rankwise_inherited_prime_power_clocks_20261213.md).
+
+**Loss.** These clock reads do not recover the endpoint marks or recognize noninherited factors. With four high blocks at rank three the inherited clock first permits h=61; all sums are already composite at h=9. Neither certificate implies that a pair is an actual greedy successor. The unrestricted 64-row repair optimum remains 224.
