@@ -61,3 +61,17 @@ This is a conditional local description of what happens at such clusters, not an
 For a direct replay, translate P to −1 and n to 0. Mark every negative label as used; the previous value is −1. At each step j≥0 try unused numbers of parity j in increasing order, rejecting exactly sums −1 and −1+g. For g=2 the first five outputs are 4,1,2,3,0; for g=4 they are 2,3,4,1,0. At g=6 the single-prime pulse emits 2,1,0,3: its consecutive sums are 1,3,1,3, thereby bypassing the second veto sum 5. For g≥8 the first pulse synchronizes before the second natural veto step and its modified sums are 1 and 3, below the second veto. Applying the same one-prime rule again gives disjoint reversals. The bounded guard ensures all inspected sums in these short samples have exactly the assumed prime/composite status.
 
 The surprise is the gap-six case: the second arithmetic obstruction costs no additional comparisons, because the first pulse already re-routes the step that would have met it. Gap two instead grows the lag of one reversal; gap four changes five displacements but has the same seven inversions as gap two. Thus even the next-order exceptional term has distinct count and arrangement axes. This suggests testing the interaction of two named seam defects before counting them as additive, rather than assuming every nearby prime or affine-half defect spends its budget independently.
+
+
+## Second-order inversion and displacement counts read different prime-pair combinations
+
+Let N_g(Y) count prime pairs p,p+g with p≤Y (using p+g≤Y instead changes only O(1)). Write I(X) for the inversion count among the first X positions and D(X) for the number of displaced positions there. The exact two-prime table gives
+```
+I(X) = 3π(2X) + N₂(2X) + N₄(2X) − 3N₆(2X) + O(X/log³ X),
+D(X) = 2π(2X) − 2N₂(2X) + N₄(2X) − 2N₆(2X) + O(X/log³ X).
+```
+Here the finite-width reset, and the supplied bounded-displacement result used to get it, remain the inputs; no prime-pair asymptotic is assumed.
+
+For the proof, cluster primes by consecutive gaps at most 64 and guard each cluster by the clean reset. Clusters of one or two primes have the local inventories above. Each larger cluster has as many as its size minus two consecutive prime triples fitting in width 128; summing sizes over these clusters costs at most three times the number of such triples. The same fixed-tuple upper-bound sieve gives O(X/log³X) for all the finitely many patterns of this bounded width (inadmissible patterns have at most finitely many hits). Since the displacement and inversion lags are bounded, only O(1) positions and inversion edges per prime in these exceptional clusters need be discarded; any pair statistic at gaps 2, 4 or 6 excluded from the calculations also lies in such a cluster. End effects have the same bounded-width guard, so only O(1) terms are lost at a finite cutoff. The corrections above are the differences from two isolated pulses: seven versus six inversions at gaps 2 and 4, three versus six at gap 6; two, five and two displaced positions respectively versus four.
+
+In particular I(X)−D(X)−π(2X) = 3N₂(2X)−N₆(2X)+O(X/log³X). The gap-four signal disappears when these two registers are subtracted, while the gap-six cancellation survives with the opposite sign. These are statements about count translations, not statements about which prime-pair counts themselves admit asymptotics.
