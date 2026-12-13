@@ -10,7 +10,7 @@ Including a free orbit would trivially reduce the budget to p^r. With no free or
 
 The character set of E/H is the annihilator W=H^⊥ in the dual F_p^r. Each proper subspace W costs |W| labels, and coverage means their union is the whole dual. Take a largest observed U of size A=p^d. Every other W has |W∩U|≥ |W|·A/p^r by the projection to the quotient by U. To cover the p^r−A points outside U thus costs at least p^r among the other subspaces. Total cost is at least p^r+A.
 
-A second bound counts nonzero points: each subspace has at most A points and therefore contributes at most a fraction 1−1/A of its cost as nonzero points. Total cost is at least (p^r−1)/(1−1/A). If d≥ceil(r/2), the first bound suffices. If d<ceil(r/2), the second bound is strictly above p^r+p^ceil(r/2): writing B=p^ceil(r/2), one has A·B≤p^r and B>A, so (p^r−A)/(A−1)>B. Thus no register below the displayed cost covers.
+A second bound counts nonzero points: each subspace has at most A points and therefore contributes at most a fraction 1−1/A of its cost as nonzero points. Total cost is at least (p^r−1)/(1−1/A). If d≥ceil(r/2), the first bound suffices. If A=1, no nonzero character is covered. Otherwise, when d<ceil(r/2), the second bound is strictly above p^r+p^ceil(r/2): writing B=p^ceil(r/2), one has A·B≤p^r and B>A, so (p^r−A)/(A−1)>B. Thus no register below the displayed cost covers.
 
 ## Construction: the complementary subspaces are multiplication graphs
 
