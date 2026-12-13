@@ -1,0 +1,9 @@
+# Translation-invariant covector seams ↔ polynomial direction functions
+
+[Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/cb9868ce57724effc35d5868baa5d700ce4ceac1/research/fermat_translation_invariant_seam_cubic_quadratic_20261213.md). Compare the [unrestricted binary all-rank theorem](https://github.com/eliottcassidy2000/math/blob/6966bb0372208cef3291c9da204542fc7a703689/research/hardy_additive_seam_all_ranks_after_gap_seed_20261213.md), which does not assume this invariance.
+
+**Carrier.** A marked covector field z(x) on an F_p address space and the registered edge scalar \(E_z(x,y)=(z(y)-z(x))\cdot(y-x)\). Require the entire scalar to be fixed by simultaneous translations.
+
+**Dictionary.** The kernel of the edge map is constants plus alternating linear maps. Translation invariance says each finite difference of the covector field is in that kernel. The second-difference tensor is forced simultaneously symmetric and skew under different transpositions. Over F₂ its alternating three-tensor survives as a squarefree cubic. Over odd F_p the sign forces it to vanish, so the direction function is homogeneous quadratic. The binary bad direction set is the support of a third-order Reed–Muller word taking value one at zero. At odd primes it is the zero set of a quadratic form. Weight and zero-count formulas then give eight parallel flats in the binary case and p² parallel flats in the odd-prime invariant scalar case.
+
+**Loss test.** Plane parity sees pairs of equal directions but not the degree of the direction function. A quartic monomial passes every binary affine two-plane and still cannot lift to covectors. Its fourfold finite difference detects exactly the missing datum. Testing only zero versus nonzero at odd p gives a weaker translation requirement for which this dictionary does not claim completeness. Neither the odd-prime unrestricted model nor analytic absolute shtukas follow from this finite classification.
