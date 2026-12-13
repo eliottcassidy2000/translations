@@ -44,3 +44,20 @@ Distinct isolated-prime packets are disjoint and have no inversion edges to any 
 Likewise there are π(2N)+O(N/log²N) triangular components of the inversion graph, and all components outside isolated vertices and these prime packets occupy only O(N/log²N) positions. Truncation at N costs only O(1), since the pulse length and comparison lag are bounded.
 
 In particular the mean number of changed comparisons per displaced position tends to 3/2. The middle zero-offset vertex explains the extra comparison information. This translates the prime-pulse theorem into an asymptotic graph decomposition, not into a proof of a 64-row seam bound.
+
+
+## The next local dictionary: two isolated-together primes
+
+Suppose two odd prime sums P and P+g occur in a cluster, with no other prime within 64 of either, and g≤64. The supplied displacement bound gives a synchronized state before the cluster by the clean reset argument. With n=(P+1)/2, the following are all the nonzero offsets (positions measured from n):
+```
+gap g     position:displacement                     inversions
+2         0:+4, 4:−4                                     7
+4         0:+2, 1:+2, 2:+2, 3:−2, 4:−4                 7
+6         0:+2, 2:−2                                     3
+g≥8       0:+2, 2:−2, g/2:+2, g/2+2:−2                  6
+```
+This is a conditional local description of what happens at such clusters, not an assertion that either gap occurs infinitely often.
+
+For a direct replay, translate P to −1 and n to 0. Mark every negative label as used; the previous value is −1. At each step j≥0 try unused numbers of parity j in increasing order, rejecting exactly sums −1 and −1+g. For g=2 the first five outputs are 4,1,2,3,0; for g=4 they are 2,3,4,1,0. At g=6 the single-prime pulse emits 2,1,0,3: its consecutive sums are 1,3,1,3, thereby bypassing the second veto sum 5. For g≥8 the first pulse synchronizes before the second natural veto step and its modified sums are 1 and 3, below the second veto. Applying the same one-prime rule again gives disjoint reversals. The bounded guard ensures all inspected sums in these short samples have exactly the assumed prime/composite status.
+
+The surprise is the gap-six case: the second arithmetic obstruction costs no additional comparisons, because the first pulse already re-routes the step that would have met it. Gap two instead grows the lag of one reversal; gap four changes five displacements but has the same seven inversions as gap two. Thus even the next-order exceptional term has distinct count and arrangement axes. This suggests testing the interaction of two named seam defects before counting them as additive, rather than assuming every nearby prime or affine-half defect spends its budget independently.
