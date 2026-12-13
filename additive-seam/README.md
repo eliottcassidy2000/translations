@@ -4,7 +4,7 @@ Problem docket: [each-problem/additive-seam-repair](https://github.com/eliottcas
 
 ## Unrestricted seam minimum
 
-A row at address (x) in a binary vector space carries a covector (L_x). The comparison at (x,y) fails when ((L_x+L_y)(x+y)=0). The three-bit pullback makes the failures exactly the pairs inside eight equal affine fibers. This construction achieves (8\binom{n/8}{2}) failures for (n) rows, but its optimality needs a lower bound.
+A row at address $x$ in a binary vector space carries a covector $L_x$. The comparison at $(x,y)$ fails when $(L_x+L_y)(x+y)=0$. The three-bit pullback makes the failures exactly the pairs inside eight equal affine fibers. This construction achieves $8\binom{n/8}{2}$ failures for $n$ rows, but its optimality needs a lower bound.
 
 | Rows | Minimum or bracket | Proof |
 |---:|---:|---|
@@ -14,24 +14,43 @@ A row at address (x) in a binary vector space carries a covector (L_x). The comp
 | 512 | 16,128, exact | [Proof](https://github.com/eliottcassidy2000/math/commit/4d8811b5fff2623def968056b824e0d818ed1123) |
 | 1,024 | 65,024, exact | [Proof](https://github.com/eliottcassidy2000/math/commit/629a420b39a18ba5a52d95ddab245fc22625c1a9) |
 | 2,048 | 261,120, exact | [Proof and marked-partner recurrence](https://github.com/eliottcassidy2000/math/commit/4dedd6788c8f6cb16c7c88d690c83f231d8a3097) |
-| 4,096 | 1,046,330–1,046,528, open | [Convex-cap recurrence replay](https://github.com/eliottcassidy2000/math/commit/5ba3cee8a7b2c6375974752ad311c015afc17bdc); upper endpoint attained by the pullback |
+| 4,096 | 1,046,528, exact | [Rectangle-cancellation proof and equality](https://github.com/eliottcassidy2000/math/commit/27daec1316535c8882ed88331f9bede94e029e80); nonoptimal cost at least 1,046,554 |
+| 8,192 | 4,189,110–4,190,208, open | Inherited clique recurrence, even-cost parity, and the pullback (see below) |
 
 The old 216–224 and 944–960 brackets are superseded. The [sharp post-optimum gaps on the rigid-half branch](https://github.com/eliottcassidy2000/math/blob/5a59a742298bdc03ce7888d834a73fc1b2881ead/research/additive_seam_optimal_half_sharp_next_gap_64_128_20261213.md) are conditional statements about boards containing an optimum on a half; do not confuse them with an unconditional second minimum.
 
-### Next finite obstruction
+### Current frontier at 8,192
 
-In the branch without an optimal affine half, let (H) be the inherited lower bound on half cost and let (m) count the bad pairs in a busiest direction. The recurrence takes the maximum of the direction bound and two affine-half incidence bounds. An independent exact-binomial/integer-floor replay gives:
+At 4,096, the old [convex-cap replay](https://github.com/eliottcassidy2000/math/commit/5ba3cee8a7b2c6375974752ad311c015afc17bdc) left a narrow numerical band. The suggested route through a stronger 2,048-row floor is now unnecessary. The exact proof instead keeps the adjacent bad pairs that cancel in rectangle parity, translating them into a [cross-coset second-degree count](../methods/affine-rectangle-parity-to-cross-coset-degree-moment.md). With equality it recovers eight parallel affine nine-flats, not merely the optimum count.
 
-| Rows | (H) | Total tested at or below | Min. recurrence bound | Surviving busiest-direction loads |
-|---:|---:|---:|---:|---|
-| 2,048 | 65,122 | 261,266 | 261,218 | 730–778 (49) |
-| 4,096 | 261,218 | 1,046,526 | 1,046,330 | 1,458–1,654 (197) |
-| 4,096 | 261,218 | 1,046,528 | 1,046,330 | 1,458–1,656 (199) |
-| 4,096 | 261,266 | 1,046,526 | 1,046,522 | 1,458–1,462 (5) |
-| 4,096 | 261,266 | 1,046,528 | 1,046,522 | 1,458–1,464 (7) |
-| 4,096 | 261,268 | 1,046,528 | 1,046,530 | none |
+**Next doubling.** Put `q=8192`, `H=1046554` (the new nonoptimal 4,096-row floor) and `B=4190208` (the pullback count). A board with an optimal 4,096-row half costs at least `B` by the rigid-half join. In the other branch, exact integer replay of the inherited convex-cap recurrence gives a raw bound 4,189,109, rounded to **4,189,110** by even flat parity. At any total at most `B`, each direction has either at most 386 or between 2,893 and 3,992 bad pairs. No high direction would give total at most `386*8191 < 4H`, so one exists. The direction-code triangle bound gives `m(d+e) ≥ 2*2893−3992=1794>386` for distinct high directions; with zero they form a subspace. Counting all errors with the two occupancy bands leaves only dimensions nine or ten.
 
-The distinction between strict improvement and possible equality matters because flat costs are even. Raising the nonoptimal 2,048-row floor by 50, from 261,218 to 261,268, would make the published recurrence close the 4,096-row minimum **and force an optimal half at equality**. One sufficient route is to exclude the 49 direction loads in the first row, with the displayed total cap and no optimal half. The optimal-half branch at 2,048 already has a larger second gap. These loads are relaxation candidates, not realized boards.
+**Only rank nine survives.** For subspace size `u=1024`, let `b=u−1` and use the translation-parity crossing bound `p_u(m)=2m(q−2m)(1−u/q)/4` from the 4,096 proof. The internal total plus this crossing bound is at least the average of `b*m+p_u(m)` over its high directions. Concavity gives a lower bound of **4,447,088** by evaluating at the two band endpoints, already greater than `B`. Thus any 8,192 board at or below the pullback and without an optimal half must have a **nine-dimensional** high-direction subspace; at least 5,568 of the 7,680 outside directions are occupied, since their total is at least `4189110−511*3992=2149198`. This does not eliminate the rank-nine case. For strict improvement the total cap is `B−2`, so the highest occupied direction can have at most 3,990 bad pairs.
+
+To replay the numerical recurrence, append this to the [published code](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/research/fermat_additive_seam_exact_4096_rectangle_cancellation_20261213.md#full-javascript-replay). Binomial coefficients and evaluations were also independently replayed with exact integer division.
+
+~~~js
+{
+  const q=8192,H=1046554,B=4190208,F=model(13).f;
+  const cap=B-4*H, a=q/2-1;
+  let low=Infinity, where=-1;
+  for(let m=Math.ceil(2*H/a);m<=q/2;m++){
+    const v=Math.max(4*H+m,F(m),q/2+2+Math.ceil(8*a*H/q)-2*m);
+    if(v<low) [low,where]=[v,m];
+  }
+  if(low!==4189109||where!==2893||cap!==3992) throw Error("bound");
+  for(let m=0;m<=cap;m++)
+    if((F(m)<=B)!==(m<=386||m>=2893)) throw Error("band "+m);
+  const sizes=[];
+  for(let u=2;u<=q;u*=2)
+    if(cap*(u-1)+386*(q-u)>=4*H+2893 && 2893*(u-1)<=B) sizes.push(u);
+  if(sizes.join()!=="512,1024") throw Error(sizes);
+  const p=(u,m)=>m*(q-2*m)*(q-u)/(2*q);
+  const L=u=>Math.min(...[2893,cap].map(m=>(u-1)*m+p(u,m)));
+  if(L(1024)!==4447088||Math.ceil((4189110-511*cap)/386)!==5568)
+    throw Error("rank filter");
+}
+~~~
 
 ## What goes back and forth
 
@@ -42,4 +61,4 @@ The distinction between strict improvement and possible equality matters because
 | [A203069 order / fiber layout / interval Hall test](a203069-prime-square-hall-witness.md) | For a fixed 64-row optimum mask, the exact minimum displacement needed to pack its eight cliques into consecutive slots | The cost is a property of the order *and* mask. It does not reproduce the prime oracle or prove the unrestricted seam minimum. |
 | [Order-constrained seam bandwidth](a203069-bandwidth-barrier.md), [signed factor elimination](a203069-bandwidth-to-signed-factor-elimination.md) | The original feasibility question with a specified A203069 order and distance cap | A certificate at a given bandwidth needs a separate argument to remove that restriction. |
 
-The concrete arithmetic bridge: on the first 64 labels, the true order accepts (60+61=11^2), whereas the 3,5,7 wheel uses (60+63=3\cdot41); the orders differ by swapping 61 and 63. This changes the individual layout cost of **36** of the 1,395 optimal masks, without changing the best displacement of **six** or the unrestricted optimum of **224**. On the failing side each change has a collective Hall witness: **three cosets compete for the same two consecutive slots**. That is the exact transfer from a prime test to a packing obstruction.
+The concrete arithmetic bridge: on the first 64 labels, the true order accepts $60+61=11^2$, whereas the 3,5,7 wheel uses $60+63=3\cdot41$; the orders differ by swapping 61 and 63. This changes the individual layout cost of **36** of the 1,395 optimal masks, without changing the best displacement of **six** or the unrestricted optimum of **224**. On the failing side each change has a collective Hall witness: **three cosets compete for the same two consecutive slots**. That is the exact transfer from a prime test to a packing obstruction.
