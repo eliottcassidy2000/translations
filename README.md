@@ -9,3 +9,11 @@ Representations of problems in [each-problem](https://github.com/eliottcassidy20
 - [Dirichlet GRH ↔ one lower tournament read at identity-class primes](dirichlet-grh/one-sided-identity-prime-knot.md): a Landau pole-sign argument retains the whole Dirichlet family, even though the finite read does not reconstruct every residue class.
 
 - [Dedekind RH ↔ positive Frobenius registers](dirichlet-grh/dedekind-positive-small-orbit-register.md): compress free orbits into smaller character views, with a [sharp A₅ example](dirichlet-grh/dedekind-a5-twenty-one-label-register.md).
+
+## Reusable bridges from the GRH work
+
+- [Prime-knot register](dirichlet-grh/prime-knot-and-midpoint-register.md): a centered triangle energy and one signed principal bound suffice at prime knots alone.
+- [Zero-multiplicity cone](dirichlet-grh/zero-multiplicity-cone.md): finite certificates for what a proved lower bound would imply, without assuming irreducible Artin holomorphy.
+- [Projective quadratic read](dirichlet-grh/projective-signed-quadratic-register.md) and [coefficient budget](dirichlet-grh/projective-quadratic-read-cost.md): translate Frobenius observables into signed tournament comparisons.
+- [Dual-direction covers](dirichlet-grh/elementary-abelian-minimal-proper-coset-cover.md): positive proper-coset tests, finite-field spreads, and the odd-rank common-line seam. A [rank-five obstruction](dirichlet-grh/odd-rank-spread-mixed-obstruction.md) separates projected arrangements from actual lifts.
+- [Power-fading principal observation](dirichlet-grh/dedekind-power-fading-principal-mode.md): the Mellin shift is exactly the loss in the principal zero-free boundary.
