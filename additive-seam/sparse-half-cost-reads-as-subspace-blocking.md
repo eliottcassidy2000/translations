@@ -1,0 +1,5 @@
+# Sparse named half-cost reads ↔ projective blocking
+
+**Exact for the first informative response.** At the promised second seam cost, exceptional named normals are the nonzero points of span(K⊥,d), a four-space. At the third cost they are K⊥ minus zero, a three-space. Outside that space the paired-cost response knows only the already-given edited row. Thus a query bank guaranteed to encounter exceptional data is exactly a point set blocking all spaces of the corresponding dimension. A codimension-three or codimension-two query subspace attains the respective sharp first-hit bound q/8−1 or q/4−1.
+
+**What is lost.** A bank that misses its space cannot identify the underlying partition and covector, even with the edited row revealed. Hitting once is not full reconstruction; the different exceptional response types are needed to invert the mask. See [proof, reconstruction bounds and replay](https://github.com/eliottcassidy2000/math/blob/005fc751e5f19b08163055c1d350693cbf5079b5/research/ramanujan_additive_seam_named_half_first_hit_query_budget_20261213.md) and the [full named decoder](second-cost-affine-half-spectrum.md).
