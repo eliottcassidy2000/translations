@@ -1,4 +1,4 @@
-# Directional parity raises the 64-row lower bound to 206
+# Directional parity raises the 64-row lower bound to 208
 
 Start with the [204-error hyperplane lower bound](./additive-seam-sixty-four-lower-bound.md). In a 64-row additive seam with fewer than 224 errors, let B be the total and write 100+2E_a for the sum of the internal errors in the two halves of the nonzero linear functional a on F₂⁶. Each E_a is nonnegative because each 32-row half has at least 50 errors. Their total S=(31B−6300)/2. For a nonzero direction v, let D_v count erroneous unordered pairs with difference v, and put W(v)=Σ_(a(v)=1) E_a. Then
 ```
@@ -9,3 +9,12 @@ Indeed exactly the directions with a(v)=0 contribute to the internal error count
 The total B is even by flat parity. For B=204, S=12. Each W(v) is a nonnegative multiple of 8 and at most S, so W(v) is zero or eight. Since Σ_v W(v)=32 S, there are exactly 48 odd quotients W(v)/8. But their parity equals D_v mod 2 by the displayed identity and B even. A linear form on 64 points has either zero or 32 odd values, not 48.
 
 This excludes 204, establishing **B≥206**. As before, averaging all affine 6-flats transfers the ratio 206/2016 to every higher dimension. This improvement uses that a direction class sums all row covectors once, while the hyperplane argument alone treats those directions as independent.
+
+
+## A divisible-code residual excludes 206 too
+
+At B=206 the multiset of nonzero dual columns a, repeated E_a times, has length S=43. Its evaluation at v has weight W(v). The identity and the parity of D_v show W(v) ≡ 8L(v) mod 16 for one linear form L. If L≠0, append eight copies of that nonzero column L; if L=0, append nothing. This gives a binary linear evaluation code with all word weights divisible by 16, and with no zero coordinate column, of length either 51 or 43.
+
+Neither length is possible, by a short residual argument. A code with no zero coordinate column of length n has mean word weight n/2, so has some word of weight at least n/2. Delete the support of a chosen word of weight w. For any word x, twice its remaining weight equals weight(x)+weight(x+chosen)−w, so the residual has divisibility half as large. Its retained columns are still nonzero.
+
+At length 43 take a maximum word, necessarily 32, leaving length 11 at divisibility 8; there take weight 8, leaving length 3 at divisibility 4, impossible. At length 51 the maximum is 32 or 48. The latter leaves 3 at divisibility 8; the former leaves 19 at divisibility 8, where the maximum must be 16 and again leaves 3 at divisibility 4. All contradictions use only the displayed bound on mean weights and the residual identity. Hence the exact established bracket is **208–224**. The higher-dimensional error fraction is at least 208/2016=13/126 by averaging affine six-flats.
