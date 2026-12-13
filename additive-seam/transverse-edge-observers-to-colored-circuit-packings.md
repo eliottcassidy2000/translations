@@ -1,0 +1,7 @@
+# Transverse edge observers ↔ colored circuit packings
+
+[Exact seam bank](https://github.com/eliottcassidy2000/math/blob/13c144d0a649299068fe1a7e564431cf2ea2cc3e/research/fermat_transverse_edit_exact_direct_probe_banks_20261213.md). A probe on an edge is one local linear measurement at each endpoint; its color is the difference of their F₂³ quotient addresses. A known undisturbed optimum lets observations be read as XOR changes. The cover requirement on each star is local rank three. The only cross-star collision allowed by geometry is a shared singleton edge, which is also precisely what a pair of edits could cancel.
+
+The useful integer construction packs rank-three bases at low stars and affine four-circuits at high stars. A high-star signature has even weight, whereas low stars are independent. Degree counting gives 12q/7, and small color-balanced remainders remove rounding losses. This dictionary does not extend to two cheap edits with a larger fiber dual, to unknown baselines, or directly to three faults: three stars can have a path of signatures with two different shared edges.
+
+Contrast [exact four-point tomography](https://github.com/eliottcassidy2000/math/blob/89db6df1b6c161b841c6693e473ea7188581ffb8/research/additive_seam_four_point_affine_tomography_20261213.md): that uses exact sum readouts to recover arbitrary pair weights, whereas this bank relies on the sparse defect and fixed baseline to read far fewer coordinates. The operations and their information guarantees differ.
