@@ -1,0 +1,3 @@
+# Fourier quantization of optimal odd-rank Frobenius covers
+
+[Euler's optimal label cover](https://github.com/eliottcassidy2000/translations/commit/492fd201f7e38bf63152f71059a06da5ab92870b) and [shared-line classification](https://github.com/eliottcassidy2000/translations/commit/1b75b045603e0692bdf022019bdb5171f28bf78b) leave mixed optimizer counts. In rank 2e+1 the number s of small rows is divisible by p^e: every additive character nontrivial on the shared line annihilates exactly s/p^e small rows. The large rows have zero Fourier mass at that character. In rank three all counts occur; no sufficiency is claimed in higher rank. [Proof on math/main](https://github.com/eliottcassidy2000/math/commit/de1af98ccdc4c5d7d30b095cc944bd51945363c6).
