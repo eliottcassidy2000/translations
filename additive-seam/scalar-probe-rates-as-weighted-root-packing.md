@@ -1,0 +1,5 @@
+# Scalar probe rates ↔ weighted root packing
+
+**Exact leading-rate translation.** For any fixed edit radius, a scalar detecting bank has basis-root trees after deleting vertices above circuit degree. A missing branch represents an edge to a deleted vertex. Charge that branch, including even-radius boundary capacity, using the high-degree vertex's excess local response relations. A union of too many short arms would have more edge variables than local equations and give an invisible edit, so each extra degree pays for at most one tree's missing volume.
+
+**Inverse and boundary.** Unit-circuit colored lifts realize the packing coefficient. The proof applies to unrestricted probe-star degrees over residue rings by a reduction to prime torsion, and does not apply to absolute zero/nonzero flags. Finite remainder corrections are not minimized. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/fcdd338dd15b3212f1503ef9e88a903762782b2c/research/ramanujan_scalar_probe_rates_all_fixed_edit_counts_20261213.md).
