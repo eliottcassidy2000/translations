@@ -5,7 +5,7 @@
 * **infeasible** at w<=16;
 * feasible from **w=17**, with minimum **224 bad comparisons** for every 17<=w<=26.
 
-Therefore a hypothetical improvement on 224 in the unrestricted bracket [216,224] must contain a bad comparison spanning **at least 27 positions** in this arithmetic order. This does not establish a stronger unrestricted numerical lower bound; it rules out band-local searches. In the natural numeric order the least feasible width is seven: the ordinary eight-fiber pullback gives that width, and the separated balanced six-set of addresses (0,7,14,21,32,60) forces an error at width six. Small consecutive jumps and small repair bandwidth are genuinely different.
+Therefore a hypothetical improvement on 224 in the unrestricted bracket [216,224] must contain a bad comparison spanning **at least 27 positions** in this arithmetic order. The bandwidth computation alone does not improve the unrestricted lower bound; the [separate unrestricted theorem](https://github.com/eliottcassidy2000/abstract-structures/blob/d58609aa2a9cc8085690b3619314a679f8d6d2f8/matrix-tournament/additive-seam-64-clique-geometry-218.md) has since shown 224 is exact and classified the optimum masks. In the natural numeric order the least feasible width is seven: the ordinary eight-fiber pullback gives that width, and the separated balanced six-set of addresses (0,7,14,21,32,60) forces an error at width six. Small consecutive jumps and small repair bandwidth are genuinely different.
 
 ## Why the number-theoretic ordering is well defined
 
@@ -66,4 +66,31 @@ if(solveBand(P,16)!==null)throw Error("width-sixteen obstruction");
 const out=[];
 for(let w=17;w<=26;w++){const S=solveBand(P,w);if(!S)throw Error("not feasible");out.push([S.maskDim,...spectrum(S)]);}
 if(String(out)!=="1,224,2,1,224,2,2,224,4,3,224,8,4,224,15,4,224,15,4,224,15,8,224,15,12,224,15,18,224,15")throw Error(String(out));
+```
+
+## Exact displacement to an optimal block order: six
+
+The [complete unrestricted equality classification](https://github.com/eliottcassidy2000/abstract-structures/blob/d58609aa2a9cc8085690b3619314a679f8d6d2f8/matrix-tournament/additive-seam-64-clique-geometry-218.md) shows that every 224-error graph consists of the eight cosets of a three-dimensional binary address subspace. An ordering realizes bandwidth seven for such a mask exactly when each coset occupies one consecutive eight-place block.
+
+Starting from the restricted A203069 order, the least maximum displacement needed to reach **any** such block order is exactly **six positions**. To see the upper bound, use the kernel {0,1,2,3,4,5,6,7}, order its cosets by the natural numeric blocks, and keep the greedy order of members within each coset. Their respective maximum displacements are (4,6,2,5,2,0,3,6).
+
+If five positions were sufficient, the original maximum span of each coset would be at most 7+2·5=17. Enumerating the 1395 three-spaces leaves only two kernels at that bandwidth: {0,1,2,3,4,5,6,7} and {0,1,6,7,8,9,14,15}. For either fixed coset and target block, order-preserving matching minimizes the maximum displacement: uncrossing two assignments on a line never raises it. In the first candidate kernel the coset containing address 8 requires displacement at least six to fit *any* block. In the second candidate the coset containing address 16 requires at least nine. Hence five is impossible. This is a distance between the greedy permutation and optimal repair layouts, not a restatement of the permutation's own displacement from natural order.
+
+The following short add-on to the replay checks the kernel and block figures:
+```js
+const pos=P.map((_,x)=>P.indexOf(x)), seen=new Set(), viable=[];
+for(let a=1;a<64;a++)for(let b=a+1;b<64;b++)for(let c=b+1;c<64;c++){
+ const K=[0,a,b,c,a^b,a^c,b^c,a^b^c].sort((x,y)=>x-y), key=String(K);
+ if(K[1]===0||seen.has(key))continue;
+ seen.add(key);
+ if(pos.every((p,x)=>K.every(v=>Math.abs(p-pos[x^v])<=17)))viable.push(K);
+}
+function cost(K,x,j){
+ const p=K.map(v=>pos[x^v]).sort((a,b)=>a-b);
+ return Math.max(...p.map((s,i)=>Math.abs(s-(j*8+i))));
+}
+if(seen.size!==1395||String(viable)!=="0,1,2,3,4,5,6,7,0,1,6,7,8,9,14,15")throw Error("kernel census");
+const slots=Array.from({length:8},(_,i)=>i);
+if(String(slots.map(i=>cost(viable[0],8*i,i)))!=="4,6,2,5,2,0,3,6")throw Error("upper");
+if(Math.min(...slots.map(i=>cost(viable[0],8,i)))!==6||Math.min(...slots.map(i=>cost(viable[1],16,i)))!==9)throw Error("lower");
 ```
