@@ -1,0 +1,5 @@
+# Zero-mask invariance and orthogonal ovoids
+
+Changing an observer from full nonzero scalar values to just zero/nonzero can lower the minimum. Embed the covector graph as singular points (1,x,z(x),x·z(x)); orthogonality is precisely a zero pair. The largest dimension with no zero pair is the zero-free ovoid threshold. In the invariant projective flag sector, the zero directions block every subspace one rank above that threshold. Projection from a maximal disjoint subspace gives the exact minimum and rigidity of equality; pullback of a zero-free chart attains it.
+
+In characteristic three the threshold is exactly three, by a Thas–Kantor complete square and a rank obstruction on the entrywise square. Thus over F₃ the exact mask-level optimum is 27 parallel flats, rather than the nine for full scalar invariance. Over extensions, mark the dilation assumption separately. [Full derivation and replay](https://github.com/eliottcassidy2000/math/tree/7cf0ab636fd1560f596a04ae5ab8e3cee1445fcf/research/ternary_seam_zero_mask_ovoid_optimum_20261213).
