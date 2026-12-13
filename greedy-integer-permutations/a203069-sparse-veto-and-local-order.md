@@ -75,3 +75,38 @@ Here the finite-width reset, and the supplied bounded-displacement result used t
 For the proof, cluster primes by consecutive gaps at most 64 and guard each cluster by the clean reset. Clusters of one or two primes have the local inventories above. Each larger cluster has as many as its size minus two consecutive prime triples fitting in width 128; summing sizes over these clusters costs at most three times the number of such triples. The same fixed-tuple upper-bound sieve gives O(X/log³X) for all the finitely many patterns of this bounded width (inadmissible patterns have at most finitely many hits). Since the displacement and inversion lags are bounded, only O(1) positions and inversion edges per prime in these exceptional clusters need be discarded; any pair statistic at gaps 2, 4 or 6 excluded from the calculations also lies in such a cluster. End effects have the same bounded-width guard, so only O(1) terms are lost at a finite cutoff. The corrections above are the differences from two isolated pulses: seven versus six inversions at gaps 2 and 4, three versus six at gap 6; two, five and two displaced positions respectively versus four.
 
 In particular I(X)−D(X)−π(2X) = 3N₂(2X)−N₆(2X)+O(X/log³X). The gap-four signal disappears when these two registers are subtracted, while the gap-six cancellation survives with the opposite sign. These are statements about count translations, not statements about which prime-pair counts themselves admit asymptotics.
+
+
+## Third order: just five oriented prime triples are visible
+
+Let T_(a,b)(Y) count primes P≤Y for which P+a and P+a+b are prime. At third order the isolated triple contributes the following correction to (I,D), **after** subtracting its three individual pulses and all of its pair corrections:
+```
+consecutive gaps (a,b)      correction (I,D)
+(2,4)                                  (5,4)
+(4,2)                                  (6,3)
+(6,2)                                 (−1,2)
+(6,4)                                (−1,−1)
+(6,6)                                  (3,2)
+```
+Thus adding the five displayed multiples of T_(a,b)(2X) to the second-order formulas reduces their remainder to O(X/log⁴ X). The asymmetric (2,4) and (4,2) rows are a direct signature of the direction of greedy transport: reflecting the same three-point pattern changes the output. In particular no unsigned gap multiset can predict both counters.
+
+For verification, normalize the first veto to −1 and note that any span pattern occupying all three residues modulo 3 forces a bounded exceptional occurrence for genuine primes. If either consecutive gap exceeds 32, that gap separates the pulses. Indeed the one- and two-prime output table returns to identity no later than five positions after the last nominal veto step; before that, the largest inspected candidate is no more than four above its index (from the table), so no future forbidden sum at distance >32 can have been inspected before the reset. In the identity region an unperturbed natural step does not inspect a later sum. If the first gap is large, the remaining two-prime word is then read from its own synchronized state. The only nonzero pair contrasts have gaps 2,4,6, so the third correction across any separated gap is zero. For the finitely many other cases the following complete integer replay computes the table:
+```js
+const pair={2:[1,-2],4:[1,1],6:[-3,-2]}, result=[];
+for(let a=2;a<=32;a+=2)for(let b=2;b<=32;b+=2){
+ const veto=[-1,a-1,a+b-1];
+ if(new Set(veto.map(x=>(x%3+3)%3)).size===3)continue;
+ let used=new Set(),last=-1,I=0,D=0,word=[];
+ for(let n=0;n<=a+b+16;n++){
+  let x=n%2;
+  while(used.has(x)||veto.includes(x+last))x+=2;
+  I+=word.filter(y=>y>x).length;D+=Number(x!==n);
+  used.add(x);word.push(x);last=x;
+ }
+ for(const g of [a,b,a+b]){I-=pair[g]?.[0]??0;D-=pair[g]?.[1]??0;}
+ I-=9;D-=6;
+ if(I||D)result.push([a,b,I,D]);
+}
+if(JSON.stringify(result)!=="[[2,4,5,4],[4,2,6,3],[6,2,-1,2],[6,4,-1,-1],[6,6,3,2]]")throw Error("pulse table");
+```
+For the global remainder, cluster by fixed consecutive gap 64. The fixed-tuple upper-bound sieve bounds the total size of clusters of at least four primes by O(X/log⁴ X): every such cluster contains its size minus three consecutive quadruples of bounded diameter, and each affected index or comparison lies within a bounded enlargement of a cluster. Counts of any of the displayed triples contaminated by a fourth prime are likewise absorbed. This uses the same [fixed-order pulse principle](https://github.com/eliottcassidy2000/math/commit/71bab4f14282e13f96e37b68770b8a67b18dfa0d) but makes the third-order coefficients explicit.
