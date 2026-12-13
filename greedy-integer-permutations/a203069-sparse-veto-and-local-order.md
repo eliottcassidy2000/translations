@@ -31,3 +31,16 @@ Call a step n clean if no prime lies in [2n−17,2n+7] (take n sufficiently larg
 At the start of step j, no used value exceeds j+7. There are exactly eight missing values in [1,j+7], and exactly four on each rail, because each occupied position has the parity of its value. Eight consecutive clean steps j through j+7 fill exactly those holes by choosing each rail minimum four times. One further clean step j+8 outputs j+8. Consequently a nonzero displacement at n requires a prime in [2n−33,2n+7]. A single prime belongs to these windows for at most 21 values of n, giving O(N/log N) by the prime number theorem.
 
 Conversely, every sufficiently large odd prime p=2n−1≤2N−1 makes at least one of offsets at n−1,n nonzero: identity on both positions would produce a prime sum. One displaced position can cover at most two such primes. Hence the number of nonzero offsets is at least (π(2N−1)−O(1))/2, also of order N/log N. Infinitely many sparse offsets cannot be eventually periodic. This argument uses the prime/composite rule for A203069 and the supplied displacement bound, not a recheck of that bound or a claim about the density of a specific nonzero offset.
+
+
+## An isolated prime gives a transitive reversal on a triangle of comparisons
+
+The [isolated-prime theorem](https://github.com/eliottcassidy2000/math/commit/fa5382b396c59d51eaf17483fe2dca88d25759d0) refines the displaced count to 2π(2N)+O(N/log²N), using the fixed-gap upper-bound sieve and the supplied displacement bound. The local permutation (n n+2) at P=2n−1 has a different edge and vertex inventory: the three values on positions n,n+1,n+2 are in reverse order. Thus its inversion graph is a full K₃, including the middle position whose displacement is zero. As a move between the natural-order and greedy-order tournaments it reverses all three comparisons but creates no directed triangle; both tournaments are transitive. This is a clean example of why an odd circuit of changed comparisons is not the same as intransitivity.
+
+Distinct isolated-prime packets are disjoint and have no inversion edges to any other positions: before this local window the used prefix is synchronized, and its three outputs are precisely its three natural values. By the lag-15 bound, every remaining inversion edge not in these isolated packets has at least one endpoint in a bounded enlargement of a prime-cluster neighborhood. The fixed-gap sieve bounds their total by O(N/log²N) (the number of edges per exceptional endpoint is uniformly bounded). Therefore the inversion count on the first N positions is
+```
+3π(2N)+O(N/log²N).
+```
+Likewise there are π(2N)+O(N/log²N) triangular components of the inversion graph, and all components outside isolated vertices and these prime packets occupy only O(N/log²N) positions. Truncation at N costs only O(1), since the pulse length and comparison lag are bounded.
+
+In particular the mean number of changed comparisons per displaced position tends to 3/2. The middle zero-offset vertex explains the extra comparison information. This translates the prime-pulse theorem into an asymptotic graph decomposition, not into a proof of a 64-row seam bound.
