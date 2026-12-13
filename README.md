@@ -17,3 +17,6 @@ Representations of problems in [each-problem](https://github.com/eliottcassidy20
 - [Projective quadratic read](dirichlet-grh/projective-signed-quadratic-register.md) and [coefficient budget](dirichlet-grh/projective-quadratic-read-cost.md): translate Frobenius observables into signed tournament comparisons.
 - [Dual-direction covers](dirichlet-grh/elementary-abelian-minimal-proper-coset-cover.md): positive proper-coset tests, finite-field spreads, and the odd-rank common-line seam. A [rank-five obstruction](dirichlet-grh/odd-rank-spread-mixed-obstruction.md) separates projected arrangements from actual lifts.
 - [Power-fading principal observation](dirichlet-grh/dedekind-power-fading-principal-mode.md): the Mellin shift is exactly the loss in the principal zero-free boundary.
+## Greedy sequences and additive seams
+
+- [A203069 ↔ a marked odd-sum frontier](additive-seam/a203069-odd-sum-frontier-and-empty-direction-closure.md): a reversible used-set chart and a wheel certificate for the sharp bounds; repeated-label consistency provides a distinct proof of the exact 64-row seam minimum.
