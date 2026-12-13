@@ -1,5 +1,5 @@
-# Binary mixed covers ↔ a trace-hyperplane obstruction
+# Binary mixed covers with multiplication hyperplanes ↔ a trace obstruction
 
-At a mixed optimum the large projected maps sum to zero. In rank seven they therefore lie in one multiplication hyperplane of F8. In any binary multiplication chart of this kind, small projected maps must have constant trace after division by the input. Linearized polynomials have disjoint exponent orbits for the nonconstant terms, so the small maps are forced to be multiplications as well. Two distinct lifts of one such map collide. This rules out binary rank seven conceptually and excludes the analogous field-chart route in every higher odd rank. It does not exclude all non-field charts.
+If the large projected maps form a scalar-multiplication hyperplane, small maps must have constant trace after division by the input. The disjoint exponent orbits of a linearized polynomial force the small maps to be multiplications. The two required lifts of one projection then collide. This excludes that field-chart route in every higher odd rank, not arbitrary mixed covers.
 
-[Proof](https://github.com/eliottcassidy2000/math/blob/725160ca66e1796f54a0a262d9ae2a95b89c4296/research/binary_mixed_optimum_trace_hyperplane_obstruction.md).
+**Correction:** The earlier zero-sum inference was invalid. The small projected values cancel in pairs but leave only the sum of the large values, not the whole fiber. The [separate exact-cover replay](https://github.com/eliottcassidy2000/math/commit/79d521d2a456870b13c78f64b94dab2fcb5d8d26) establishes the binary rank-seven result.
