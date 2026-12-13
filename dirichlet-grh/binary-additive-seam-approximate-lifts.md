@@ -1,0 +1,14 @@
+# Approximate additive seams also have a quantitative obstruction
+
+Take the [additive address chart](https://github.com/eliottcassidy2000/math/commit/62ad8693ff075c87f6666baf332a8b9e1f9ed8cd) on E=F₂^e, q=2^e. Choose any covectors l_i on the q rows. An edge ij is correct when (l_i+l_j)(i+j)=1. Let B be the number of incorrect edges. Even without exact feasibility, there is a quantitative gap:
+```
+q(q−D)/(2D) ≤ B ≤ q(q−8)/16  (some choice attains the upper bound, for e≥3),
+D=2e+1 for even e, and D=2e+2 for odd e.
+```
+The lower bound is for every choice and can be rounded up. The upper bound is existential, not asserted optimal. The affine dual squared error is 4B when this chart is used for the projected hyperoval.
+
+To prove the lower bound, take a set of k vertices with every pair correct and choose a base vertex. Translate the corresponding points (i,l_i) in the hyperbolic space E⊕E*. The k−1 remaining vectors all have quadratic value 1 and pairwise polar product 1. The polar Gram rank is k−1 if k−1 is even and k−2 otherwise, so k≤2e+2. At k=2e+2 those 2e+1 vectors span the full ambient space, and their sum is zero: the all-ones vector generates the Gram kernel, which equals the linear dependence kernel because the ambient polar pairing is nondegenerate. But the quadratic value of their sum is (2e+1)+binom(2e+1,2)≡e+1 mod 2. Therefore equality in the clique bound is impossible when e is even. The bad-edge graph has independence number at most D. The elementary greedy random-order bound α≥Σ_i1/(1+deg(i))≥q²/(q+2B) now proves the lower bound; keep each vertex whose random priority is earliest in its closed neighborhood.
+
+For the upper bound, take a valid 8-row additive lift on F₂³ from the [rank-seven local construction](https://github.com/eliottcassidy2000/math/commit/d4a195fd7619bdd239329f824b4d3ad5084ed710). Pull back its covectors along any fixed surjection π:E→F₂³: put l_i=π* l^old_(π i). All pairs in different fibers satisfy the equation, and all pairs in the same fiber fail. Thus the error graph is exactly eight isolated cliques of size q/8, giving 8·binom(q/8,2)=q(q−8)/16. The construction preserves the quotient address relations exactly; it intentionally spends all its error inside fibers.
+
+For the first blocked additive case e=4, this gives 7≤B≤8. The lower bound only uses a correct-clique obstruction and does not establish whether the seven-error case is realizable.
