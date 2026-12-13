@@ -1,0 +1,3 @@
+# Tangent topology histories → weighted literal lifts
+
+For a fixed spine of 3k vertices the shortest saturated topology histories are counted by tangent numbers. Retaining the literal chord at a merge of i and j triple blocks weights the merge by 9ij−1. This yields a square-root derivative singularity, an exact k^(−5/2) normalized coefficient, and a limiting small final-merge side despite macroscopic splits in the unweighted topology model. [Proof, constants, and comparison](https://github.com/eliottcassidy2000/math/blob/3e18a1b3dfe81d4ec9a9fcb4a091ed1c71a06311/research/heraclitus_tangent_walk_literal_lifts_asymptotics_20261213.md). Not a statement about complement-line geodesics.
