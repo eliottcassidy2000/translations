@@ -20,3 +20,7 @@ Representations of problems in [each-problem](https://github.com/eliottcassidy20
 ## Greedy sequences and additive seams
 
 - [A203069 ↔ a marked odd-sum frontier](additive-seam/a203069-odd-sum-frontier-and-empty-direction-closure.md): a reversible used-set chart and a wheel certificate for the sharp bounds; repeated-label consistency provides a distinct proof of the exact 64-row seam minimum.
+
+## Erdős graph problems
+
+- [#1033 → #600: triangle degree sums and book capacity](erdos/1033-triangle-degrees-to-600-books.md): reversible for total marked book mass with both deficits; not reversible for the cap. An explicit family separates the two.
