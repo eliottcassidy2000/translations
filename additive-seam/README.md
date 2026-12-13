@@ -1,0 +1,45 @@
+# Additive seam repair: representations, exact minima, and the next test
+
+Problem docket: [each-problem/additive-seam-repair](https://github.com/eliottcassidy2000/each-problem/tree/main/additive-seam-repair). This index separates the unrestricted minimization, the A203069-ordered layout, and the arithmetic information retained by the greedy sequence.
+
+## Unrestricted seam minimum
+
+A row at address (x) in a binary vector space carries a covector (L_x). The comparison at (x,y) fails when ((L_x+L_y)(x+y)=0). The three-bit pullback makes the failures exactly the pairs inside eight equal affine fibers. This construction achieves (8\binom{n/8}{2}) failures for (n) rows, but its optimality needs a lower bound.
+
+| Rows | Minimum or bracket | Proof |
+|---:|---:|---|
+| 64 | 224, exact; 1,395 masks | [Lower bound](https://github.com/eliottcassidy2000/math/commit/3898b6f47885986a2c1e98fbb0c2fdb3612c9b90), [equality](https://github.com/eliottcassidy2000/math/blob/881903fd3bc00ac8b387f112e6ceff4394d41359/research/a203069_wheel_density_and_exact_dyadic_resets_20261213/EQUALITY64.md) |
+| 128 | 960, exact | [Empty-direction proof](https://github.com/eliottcassidy2000/math/commit/9fe8953faf958c594d4587bde420f9830d71384f), [fiber-cap proof and equality](https://github.com/eliottcassidy2000/math/commit/cbe82d09d65583983f7c21ef8d6495adb5d7168e) |
+| 256 | 3,968, exact | [Proof](https://github.com/eliottcassidy2000/math/commit/8bbf8a9dc8577f7114b48f9c298feb3234f42698) |
+| 512 | 16,128, exact | [Proof](https://github.com/eliottcassidy2000/math/commit/4d8811b5fff2623def968056b824e0d818ed1123) |
+| 1,024 | 65,024, exact | [Proof](https://github.com/eliottcassidy2000/math/commit/629a420b39a18ba5a52d95ddab245fc22625c1a9) |
+| 2,048 | 261,120, exact | [Proof and marked-partner recurrence](https://github.com/eliottcassidy2000/math/commit/4dedd6788c8f6cb16c7c88d690c83f231d8a3097) |
+| 4,096 | 1,046,330–1,046,528, open | [Convex-cap recurrence replay](https://github.com/eliottcassidy2000/math/commit/5ba3cee8a7b2c6375974752ad311c015afc17bdc); upper endpoint attained by the pullback |
+
+The old 216–224 and 944–960 brackets are superseded. The [sharp post-optimum gaps on the rigid-half branch](https://github.com/eliottcassidy2000/math/blob/5a59a742298bdc03ce7888d834a73fc1b2881ead/research/additive_seam_optimal_half_sharp_next_gap_64_128_20261213.md) are conditional statements about boards containing an optimum on a half; do not confuse them with an unconditional second minimum.
+
+### Next finite obstruction
+
+In the branch without an optimal affine half, let (H) be the inherited lower bound on half cost and let (m) count the bad pairs in a busiest direction. The recurrence takes the maximum of the direction bound and two affine-half incidence bounds. An independent exact-binomial/integer-floor replay gives:
+
+| Rows | (H) | Total tested at or below | Min. recurrence bound | Surviving busiest-direction loads |
+|---:|---:|---:|---:|---|
+| 2,048 | 65,122 | 261,266 | 261,218 | 730–778 (49) |
+| 4,096 | 261,218 | 1,046,526 | 1,046,330 | 1,458–1,654 (197) |
+| 4,096 | 261,218 | 1,046,528 | 1,046,330 | 1,458–1,656 (199) |
+| 4,096 | 261,266 | 1,046,526 | 1,046,522 | 1,458–1,462 (5) |
+| 4,096 | 261,266 | 1,046,528 | 1,046,522 | 1,458–1,464 (7) |
+| 4,096 | 261,268 | 1,046,528 | 1,046,530 | none |
+
+The distinction between strict improvement and possible equality matters because flat costs are even. Raising the nonoptimal 2,048-row floor by 50, from 261,218 to 261,268, would make the published recurrence close the 4,096-row minimum **and force an optimal half at equality**. One sufficient route is to exclude the 49 direction loads in the first row, with the displayed total cap and no optimal half. The optimal-half branch at 2,048 already has a larger second gap. These loads are relaxation candidates, not realized boards.
+
+## What goes back and forth
+
+| Representation | Exactly retained | What it forgets or still has to prove |
+|---|---|---|
+| [64-row cubic and affine excess](64-row-cubic-and-affine-excess.md), [half excess / divisible codes](affine-half-excess-and-divisible-codes.md) | Signed edge constraints, affine-half counts, and direction sums when the full named data are retained | Aggregate weights are necessary tests, not a general inverse producing physical row maps. The high-rank lower bound still needs geometry. |
+| [Greedy permutation / marked odd-sum frontier](a203069-odd-sum-frontier-and-empty-direction-closure.md) | Candidate order, used positions, and the tests made by the greedy rule | The oracle of all prime/composite bits is not recovered. [The first skipped prime is 53](https://github.com/eliottcassidy2000/math/blob/847a7d68f4891368e42f3d7f8a8a7eea814aca96/05-knowledge/results/ramanujan_a203069_prime_query_blind_spot_20261213.md). Coverage and [sharp displacement 8 / jump 11](https://github.com/eliottcassidy2000/math/commit/d8dd131d0782519de8222ce4be5daaf051701f2d) are separate statements. |
+| [A203069 order / fiber layout / interval Hall test](a203069-prime-square-hall-witness.md) | For a fixed 64-row optimum mask, the exact minimum displacement needed to pack its eight cliques into consecutive slots | The cost is a property of the order *and* mask. It does not reproduce the prime oracle or prove the unrestricted seam minimum. |
+| [Order-constrained seam bandwidth](a203069-bandwidth-barrier.md), [signed factor elimination](a203069-bandwidth-to-signed-factor-elimination.md) | The original feasibility question with a specified A203069 order and distance cap | A certificate at a given bandwidth needs a separate argument to remove that restriction. |
+
+The concrete arithmetic bridge: on the first 64 labels, the true order accepts (60+61=11^2), whereas the 3,5,7 wheel uses (60+63=3\cdot41); the orders differ by swapping 61 and 63. This changes the individual layout cost of **36** of the 1,395 optimal masks, without changing the best displacement of **six** or the unrestricted optimum of **224**. On the failing side each change has a collective Hall witness: **three cosets compete for the same two consecutive slots**. That is the exact transfer from a prime test to a packing obstruction.
