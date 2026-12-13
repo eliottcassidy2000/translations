@@ -1,0 +1,5 @@
+# The divisible-code recurrence has an exact limiting floor
+
+The [divisible-code recurrence](https://github.com/eliottcassidy2000/math/commit/539957d2a8d8d565c566bf8672338591bf9b9bc6) can be bounded without extrapolating its finite table. Its dyadic-normalized output converges. At a new size q use H for the previous floor and M for the new candidate, with excess-column length A=((q/2−1)M−2H(q−1))/2. Once M is large enough to make A≥0, increasing M by two advances A by q/2−1.
+
+The two smallest allowed-length generators of relevance are q/4 and q/2−1. Write D=q/4. The generators D and 2D−1 are coprime. Already their two-generator semigroup contains all integers ≥(D−1)(2D−2). Thus after crossing A=0 the length skips can cost at most O(q) additional errors. More precisely, a candidate with A≥(D−1)(2D−2) always passes, and the selected minimum is no larger than that first candidate. This gives a controlled O(1/q) bound on each step's extra density and proves convergence of the normalized lower-bound recursion. It does not give a closed expression for its limit, nor a mask attaining it.
