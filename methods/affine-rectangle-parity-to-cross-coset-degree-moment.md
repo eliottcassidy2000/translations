@@ -1,0 +1,11 @@
+# Affine rectangle parity → cross-coset degree moments
+
+[Exact source application: the 4,096-row additive seam](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/research/fermat_additive_seam_exact_4096_rectangle_cancellation_20261213.md).
+
+**Carrier.** A binary edge flag on an affine F₂-space has even parity on the six edges of each affine two-plane. A chosen subspace U partitions the vertices into cosets. An inner direction d and exterior displacement e mark the two opposite inner edges and leave a transverse four-cycle. The graph translation keeps the full exterior edge flags, not merely a single parity bit per plane.
+
+**Operation.** If the transverse cycle has k flagged edges and j incident pairs of flagged edges, its inner-side disagreement is k mod 2, but k−(k mod 2)≥j. Sum over starting vertices, inner directions and exterior displacements. Each pair with the same base vertex and endpoints in one foreign coset is counted eight times. Thus the correction to the naive parity bound is the second factorial moment of cross-coset degrees, divided by |U|−1. The first moment is twice the exterior edge count. Integer balancing gives a sharp moment bound for that first moment alone.
+
+**What survives.** The underlying identity is invariant under affine frame changes. Relabeling a binary matrix of each coset pair by common translations preserves flags, degrees and rectangle incidence. An independently chosen frame for each row generally does not: it changes which two edges share an endpoint in a registered rectangle. This is the same distinction between an actual marked bank and an unregistered matrix chart.
+
+**Failure test.** A rectangle with no bad flags and one with two adjacent bad flags both have parity zero; their degree penalties differ. Conversely, the first two degree moments alone do not determine every rectangle. The A203069 query frontier gives a different failure mechanism: unqueried primality bits do not enter the transcript, whereas the seam's adjacent flags enter but are lost by compression to parity. This transfer uses exact binary parity and registered affine rectangles; no claim for arbitrary p-option palettes or analytic absolute shtukas.
