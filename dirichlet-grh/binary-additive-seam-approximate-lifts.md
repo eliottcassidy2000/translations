@@ -11,4 +11,11 @@ To prove the lower bound, take a set of k vertices with every pair correct and c
 
 For the upper bound, take a valid 8-row additive lift on F₂³ from the [rank-seven local construction](https://github.com/eliottcassidy2000/math/commit/d4a195fd7619bdd239329f824b4d3ad5084ed710). Pull back its covectors along any fixed surjection π:E→F₂³: put l_i=π* l^old_(π i). All pairs in different fibers satisfy the equation, and all pairs in the same fiber fail. Thus the error graph is exactly eight isolated cliques of size q/8, giving 8·binom(q/8,2)=q(q−8)/16. The construction preserves the quotient address relations exactly; it intentionally spends all its error inside fibers.
 
-For the first blocked additive case e=4, this gives 7≤B≤8. The lower bound only uses a correct-clique obstruction and does not establish whether the seven-error case is realizable.
+For the first blocked additive case e=4, this gives 7≤B≤8. A degree-parity invariant excludes seven errors, so the exact minimum is eight.
+
+
+## The first blocked case: exactly eight failures
+
+For e≥2, the parity of the bad degree at i is 1+L(i)+c, where L=Σ_j l_j is a linear functional and c=Σ_j l_j(j). Indeed sum 1+(l_i+l_j)(i+j) over j≠i: the constant contributes one, the l_i term vanishes because Σ_j(i+j)=0, and the l_j term contributes L(i)+c. Thus the number of odd-degree vertices is either 0, q/2 or q.
+
+At e=4 the correct-clique upper bound gives ≤9 for the independence number of the bad-edge graph. A graph on sixteen vertices with seven edges and independence number at most nine must have its edges pairwise disjoint: if two edges share a vertex, that one vertex and at most one endpoint of each of the other five edges cover all seven, leaving an independent set of size at least ten. Seven disjoint edges give fourteen odd-degree vertices, contrary to the only possibilities 0,8,16. Fewer than seven were already excluded by the clique bound. The eight-fiber pullback construction attains eight, so the minimum squared affine-cover error is exactly 32 in this additive chart.
