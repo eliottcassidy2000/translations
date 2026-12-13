@@ -1,0 +1,5 @@
+# Distinguish the path-count frame and the quintic Frobenius frame
+
+[Chan–Pak docket](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/complete-two-rotation-prime-pairs.md). The auxiliary prime/cofactor question is a literal realization problem. The archived two-rotation stratum has just five prime cofactors, all with lower endpoint boards and exact paired witnesses here. Measure: ordered spanning paths. [Masks and replay](https://github.com/eliottcassidy2000/math/commit/d72bbf49b2292bc2b9bd80a458663aed708840de).
+
+In the separate quintic problem the six packets are Sylow-5 subgroups, equivalently complementary undirected pentagon pairs. A linear prime mean of the fixed-packet count distinguishes solvability. The first two moments cannot separate A5 from S5, but the third falling factorial tags the identity and has mean 120/|G|. Three distinct packets constitute a free 120-state frame. Measure: prime Frobenius averages, not path counts or a realization of the Alexander exterior. [Proof and full character table](https://github.com/eliottcassidy2000/math/commit/a28be70892c977f8eff719eefa7a591f6435bfd3).
