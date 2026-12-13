@@ -1,0 +1,11 @@
+# Directional parity raises the 64-row lower bound to 206
+
+Start with the [204-error hyperplane lower bound](./additive-seam-sixty-four-lower-bound.md). In a 64-row additive seam with fewer than 224 errors, let B be the total and write 100+2E_a for the sum of the internal errors in the two halves of the nonzero linear functional a on F₂⁶. Each E_a is nonnegative because each 32-row half has at least 50 errors. Their total S=(31B−6300)/2. For a nonzero direction v, let D_v count erroneous unordered pairs with difference v, and put W(v)=Σ_(a(v)=1) E_a. Then
+```
+W(v)=8(B−200−D_v).
+```
+Indeed exactly the directions with a(v)=0 contribute to the internal error count for a; taking the binary Fourier transform of that identity and inverting gives the formula,  Also D_v mod 2 is a linear function of v: the sum over the 32 pairs in direction v of 1+(l_x+l_(x+v))(v) reduces to (Σ_x l_x)(v).
+
+The total B is even by flat parity. For B=204, S=12. Each W(v) is a nonnegative multiple of 8 and at most S, so W(v) is zero or eight. Since Σ_v W(v)=32 S, there are exactly 48 odd quotients W(v)/8. But their parity equals D_v mod 2 by the displayed identity and B even. A linear form on 64 points has either zero or 32 odd values, not 48.
+
+This excludes 204, establishing **B≥206**. As before, averaging all affine 6-flats transfers the ratio 206/2016 to every higher dimension. This improvement uses that a direction class sums all row covectors once, while the hyperplane argument alone treats those directions as independent.
