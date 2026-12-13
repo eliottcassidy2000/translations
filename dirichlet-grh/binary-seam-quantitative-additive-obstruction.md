@@ -1,0 +1,5 @@
+# Binary Frobenius seams: from local signs to quantitative dual-cover error
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/commit/334a81715a135423a6a436ef26c6d5370370c7d0) · [Affine dual tiling](https://github.com/eliottcassidy2000/translations/commit/714be8301e7530e3bb80ab3db1b3beed060ae4e8)
+
+Additive addresses i+j give an explicit balanced odd witness: any six distinct addresses summing to zero yield an illegal K6 parity check. All affine copies are equally incident to each comparison, so at least 1/15 of the ideal edge comparisons must fail in dimension e≥4. A legal lift must therefore change at least this many actual address comparisons. If only D addresses are altered, four times the positive remainder is a lower bound on the full squared dual affine-cover defect. In the first obstructed case with 16 rows the sharp error is 32; pulling back the eight-row solution realizes eight failures. For e≤3 the exact local fibers have sizes 2, 8 and 64 and, in the alternating bilinear chart, are single gauge orbits. These are conditional constraints on the chosen additive address model, not an exclusion of all nonadditive mixed optima.
