@@ -8,4 +8,7 @@ A single isolated odd prime swaps two nearby labels. A cluster of two primes at 
 ```
 The count of displacements larger than two is 2P_2(2X)+P_4(2X)+O(X/log³ X). This is a forward relation from prime pairs to permutation marks, not a proof that any fixed gap occurs infinitely often or a stable inverse to P_2 alone. In another direction a two-prime CRT proves coverage for every positive exponent in the odd-composite power-sum walk, without proving any bound on its displacement.
 
-[Full proof](https://github.com/eliottcassidy2000/math/blob/7a2449ea84ffc12228b8c101dbf376cfc5c266b9/05-knowledge/results/ramanujan_a203069_second_order_prime_gap_signature_20261213.md) · [65 exact local profiles](https://github.com/eliottcassidy2000/math/blob/4bb4782c43e044dc89a4a717df75f6de61d8e503/research/replays/a203069-second-order-prime-gap-signature.mjs).
+[Full proof](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/05-knowledge/results/ramanujan_a203069_second_order_prime_gap_signature_20261213.md) · [65 exact local profiles](https://github.com/eliottcassidy2000/math/blob/4bb4782c43e044dc89a4a717df75f6de61d8e503/research/replays/a203069-second-order-prime-gap-signature.mjs).
+
+
+**Partial inverse.** At a clean frontier with a(n−1)=n−1, a +4 displacement detects a twin pair exactly. Without that mark, counts of +4 and −4 read P_2 and P_2+P_4 respectively up to the third-order exceptional term. This is a count with a controlled error, not a twin-prime lower bound.
