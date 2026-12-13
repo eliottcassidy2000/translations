@@ -1,0 +1,5 @@
+# Blue/black walks → degree transport and the topology star
+
+**Exact for the converse-merged physical graph, both colors allowed.** Up to converse, a move reverses a Hamilton path and transfers one score unit. Thomassen's extreme-endpoint theorem gives exact distance to the balanced layer, and the independent marginal queues prove the same walk optimal at every radius in triangle count and majorization. [Distance](https://github.com/eliottcassidy2000/math/blob/0dee06b84c470a709851f456c88864135502143a/research/heraclitus_blue_black_metagraph_exact_geodesic_to_balanced_peak_20261213.md) · [All-radius envelope](https://github.com/eliottcassidy2000/math/blob/1d5016725d89893cdf69210b1d488595d531e055/research/heraclitus_blue_black_metagraph_extreme_path_optimal_every_radius_20261213.md).
+
+**What is lost.** The reachability topology has just its first collapse along this geodesic from transitive: the remaining quadratic-length ascent takes place inside the indiscrete core. Neither an arbitrary specified balanced node nor blue-only distance follows. [Reachability translation](physical-lines-and-reachability.md).
