@@ -65,3 +65,7 @@ To replay the earlier numerical recurrence, append this to the [published code](
 | [Order-constrained seam bandwidth](a203069-bandwidth-barrier.md), [signed factor elimination](a203069-bandwidth-to-signed-factor-elimination.md) | The original feasibility question with a specified A203069 order and distance cap | A certificate at a given bandwidth needs a separate argument to remove that restriction. |
 
 The concrete arithmetic bridge: on the first 64 labels, the true order accepts $60+61=11^2$, whereas the 3,5,7 wheel uses $60+63=3\cdot41$; the orders differ by swapping 61 and 63. This changes the individual layout cost of **36** of the 1,395 optimal masks, without changing the best displacement of **six** or the unrestricted optimum of **224**. On the failing side each change has a collective Hall witness: **three cosets compete for the same two consecutive slots**. That is the exact transfer from a prime test to a packing obstruction.
+
+## Signed polar counts and fifth-order query loss
+
+[A203069’s fifth-order query-loss expansion](https://github.com/eliottcassidy2000/math/commit/a6406f3d5af3a8f9cebcc761e1060a53a38d6499) uses a verified frontier restart to isolate 14 admissible quintuple corrections, with unconditional error O(Y/log^6 Y). A test never made in the greedy process differs from a read whose sign is lost on the seam side by keeping only its rank or parity. Neither summary inverts the other.
