@@ -1,0 +1,9 @@
+# Anchored prime charts: eventual congruence is not a height control
+
+**Input and map.** Start with the genuine prime enumeration and the whole situated mod-4 absolute-difference chart. Allow a single increasing tape of prime labels, exact on any prescribed initial prefix but allowed to skip later primes. Compare the labels and gaps in every fixed residue ring *eventually*; keep every individual cell of the mod-4 triangle pinned.
+
+**Exact transfer.** At each positive wall comparison choose a sufficiently large prime in its prescribed reduced class. Spend fractions of that recharge across the following finite run of negative comparisons. The finite sequence of moduli in a block is fixed before the recharge, so only the fixed-modulus prime number theorem in progressions is needed. For example the nested moduli lcm(8,1,…,n) make the label differences and the gap differences tend to zero in the profinite topology, while the exact wall and gaps can exceed any given eventually imposed sequence. [Construction](https://github.com/eliottcassidy2000/math/blob/cec17967284ee3f61fb2442fa37946233678c148/research/heraclitus_gilbreath_profinite_growing_label_and_gap_countermodel_20261214.md).
+
+**What the translation loses.** Eventual agreement for every fixed modulus does not mean agreement at every modulus at a fixed index, and the higher situated charts are not pinned. Most importantly a prime residue observer forgets the order condition “there is no prime strictly between these two entries.” The exact true prefix is never changed. This is a precise instance of a finite/congruence-side register failing to control an ordinary height, not an absolute-shtuka definition or a counterexample for consecutive primes.
+
+**Decisive next check.** Add a quantitative archimedean condition on the selected successor (or a genuine immediate-successor statistic) and test whether the recharge construction can still run. Merely adding another fixed modulus does not help.
