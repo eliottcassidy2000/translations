@@ -1,0 +1,3 @@
+# Correction-pair return paths → admissible cold sign words
+
+Translate a correction path x_i by cumulative drift, producing the offsets 2iM+2x_i. The second differences of the correction path preserve the signed cold changes. Return concatenation preserves the same offset palette and marked boundary. Reduce by each prime dividing M to certify the entire menu from one finite correction set. The translation changes the gap scale and does not preserve prime occurrence. [Grammar and exact return series](https://github.com/eliottcassidy2000/math/blob/0bf2000d0d9173841735e503707fa07054ba47a2/research/heraclitus_gilbreath_all_prime_cold_sign_entropy_120479_return_grammar_20261214.md).
