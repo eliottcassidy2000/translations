@@ -1,0 +1,4 @@
+# Late-bank smooth deficit → logarithmic moment coefficients
+
+From the established smooth optimum, map prime size to its logarithm u relative to the cubic scale. The objective is a clipped affine density integral, the clipping mark being fixed by zero middle log mean. Partial integration gives I_j+j I_(j−1)=M_j/(6b); the denominator's power-series coefficients are j!. Formal division and reimposition of stationarity give the discrete bank's asymptotic coefficients via Hardy's transfer, to every fixed order. At order four, the resumed shift supplies the negative square K²/(2D0''); dropping it changes the coefficient. The procedure is not a new packing construction on an individual corridor, an incidence code, or a rule for selecting hot trials.
+[Proof](https://github.com/eliottcassidy2000/math/blob/1d2bc3560d401801483fe2a5b92c057cd4ef30a5/research/heraclitus_gilbreath_late_anchor_third_log_coefficient_20261214.md).
