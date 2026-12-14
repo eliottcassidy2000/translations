@@ -1,0 +1,3 @@
+# One-predecessor hazard → a union of projected pair graphs
+
+The trusted block identifies a fiber. An old gap is supplied to the decoder and not the checksum encoder. First union the edges for every common legal old gap and the no-prepend case. Then project onto survivors for each known erasure. One bit works precisely when every resulting graph is loopless and bipartite. In the capped 57- and 58-label fixtures the exact named-bit-erasure budgets are seven and six. A whole-gap loss is impossible at both sizes. [Exact witness and replay](https://github.com/eliottcassidy2000/math/blob/9629b5e196ef5ec319bf1be146d2b46651735637/research/heraclitus_gilbreath_one_predecessor_hazard_erasure_exact_taps_20261214.md).
