@@ -1,0 +1,4 @@
+# Total log least-factor mass → the exact anchor count
+
+For a fixed furnished admissible menu, take the conditional joint least-factor sieve limit, then vary its size k. Normalize by λk log H, retain only feasible samples, and sort the factors largest first. In the limiting model the minimum count equals the ceiling of their total mass with probability tending to one, with a constructive first-fit certificate. Continuous centered fluctuations ensure the negligible unfilled space does not usually cost another integer anchor. For integer fluctuation laws retain the fractional part of log(λk)/λ. No implication for a menu selected by the long fold, or for a single bank fixed over many launches.
+[Translation proof](https://github.com/eliottcassidy2000/math/blob/2c69966060e015f26b71337eafedc0d8db1a660e/research/heraclitus_gilbreath_pareto_anchor_exact_rounding_20261214.md).
