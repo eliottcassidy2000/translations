@@ -1,0 +1,3 @@
+# Pell norm coverage → split-prime ideal sum
+
+Map each equal-peak four-ramp mark to its ideal of norm v². Retain splitting: only split primes offer the 2e+1 decomposition choices. Restrict generators to peak ranges less than one positive norm-one unit period, then count the integer caps each peak can cover. This removes one log from the deficit-coverage bound without any assumption of independence between the covered intervals. [Exact mean and cap count](https://github.com/eliottcassidy2000/math/blob/b056ae058b27d4354096138c2edb609e7a4a1330/research/heraclitus_gilbreath_all_norm_orbit_deficit_one_log_sharp_ideal_mean_20261214.md).
