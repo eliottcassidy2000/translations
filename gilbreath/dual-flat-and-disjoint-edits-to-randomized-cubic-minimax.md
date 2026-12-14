@@ -1,0 +1,3 @@
+# Dual affine flat + disjoint edits → exact randomized minimax
+
+Target: approximate one required partial truth table by a privately randomized cubic. Lower bound: average over the 16 words of an odd dual flat. Upper bound: average over the 16 cubics given by disjoint same-syndrome edit sets. The probabilities agree at 1/16. Comparing only minimum-weight edit supports loses the optimum: their packing has capacity 3. [Eight exact certificates](https://github.com/eliottcassidy2000/math/blob/968143cd98d12fa4e11c331f7ba078417fbbf378/research/heraclitus_gilbreath_quartic_randomized_cubic_minimax_one_sixteenth_20261214.md).
