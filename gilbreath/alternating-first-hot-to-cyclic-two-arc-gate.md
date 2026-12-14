@@ -1,0 +1,3 @@
+# Alternating first-hot delay → missing arcs
+
+Translate two alternating full gaps into two label progressions sharing stride 2P. The exceptional last gap becomes one extra point. For primes not dividing 2P, divide by the stride; admissibility asks that the overlap of the complementary arcs be nonempty after removing that one point. For primes dividing P the progressions collapse and can be checked directly. The input is an admissible relative word, not an occurrence in the consecutive-prime tape. [Exact construction and gate](https://github.com/eliottcassidy2000/math/blob/f12d95b7349cec0c5b1f700a18aa7889593a1752/research/heraclitus_gilbreath_primorial_alternating_first_hot_exact_arc_gate_20261214.md).
