@@ -1,0 +1,5 @@
+# Elementary comparison digits ↔ homogeneous defect strata
+
+On the zero augmentation branch first subtract the scalar augmentation, which is already zero at the comparison precision. The surviving equation is U^p=0 modulo that precision. Divide by the largest common p-power of the coefficients: this removes exactly p comparison digits for each coefficient digit removed and leaves a primitive vector with its own bounded defect. Multiplication by p recovers the same finite strata with the stated free higher digits.
+
+With Haar-uniform vectors, valuation depth is geometric and independent of the primitive defect. This gives a rational bivariate generating function and an exact conditional shift in depth; the bare number of finite lifts forgets this joint marking and does not count exact operators. Requires exponent-p clock behavior and zero augmentation. [Proof and count formulas](https://github.com/eliottcassidy2000/math/blob/cd66fdc3bf47b4a90a86a27cf12da3fd8d7522a2/research/heraclitus_rule90_elementary_clock_all_output_digits_and_census_period.md).
