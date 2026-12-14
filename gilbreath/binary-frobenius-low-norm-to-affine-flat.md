@@ -1,0 +1,4 @@
+# Low binary rational Frobenius norm ↔ a single marked affine-flat sign change
+
+For Boolean degree r≥3, norm less than 3 implies the sign phase is affine except on one dual codimension-r flat. Conversely such a flip has real convolution norm 3−2^(2−r), supported on a translate of the annihilator r-flat in physical coordinates. Forward invariants are the top Boolean degree, common distinguished mode across parallel slices, and affine movement of the exceptional input. Reverse construction uses the finite Fourier transform, retaining the shift basis. The quadratic branch uses the polar rank rather than a unique exceptional flat. This translation concerns elementary rational comparison operators, not arbitrary tournament path architectures or a prime-fold bound.
+[Source](https://github.com/eliottcassidy2000/math/blob/627d3b8647a4e865b1fb94662d4e0d47a2f3f5e4/research/heraclitus_frobenius_binary_rational_all_norm_tiers_below_three_20261214.md).
