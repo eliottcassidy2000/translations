@@ -1,0 +1,3 @@
+# Dyadic raw addresses → signed Pascal predecessor moments
+
+At two levels arithmetic absolute differences become XOR after the first row. Marking the power-of-two addresses gives binary digit parity on the left edge by Lucas's subset formula. An initial raw bit flip complements that edge and yields the signed dyadic product. The order at 1 counts common large-predecessor readings. The translation stops working across the first reflection: a jointly admissible small probe has an immediate 2d separation. [Proof and prime-wheel lift](https://github.com/eliottcassidy2000/math/blob/9d75eca2a2405413a03e686650df6e4ec716ebd7/research/heraclitus_gilbreath_sparse_dyadic_predecessor_delay_admissible_exact_primorial_20261214.md).
