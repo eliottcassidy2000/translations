@@ -1,0 +1,3 @@
+# Marked cold word → short Bonferroni parameter tradeoff
+
+The word and first gap determine the offsets. Charge all loss of residue classes to actual colliding pairs. Use the factorial in both the Bernoulli tail and the **count of CRT intersections**, and use disjoint prime-gap intervals only for the long-first-gap exception. Summing over the marked sign language then gives separate parameter constraints for CRT endpoint error and tail strength. [Proof and two explicit parameter settings](https://github.com/eliottcassidy2000/math/blob/0be8210ec92aade0a50d17aa78d0b2c501cab677/research/heraclitus_gilbreath_cold_run_optimized_bonferroni_constants_20261214.md).
