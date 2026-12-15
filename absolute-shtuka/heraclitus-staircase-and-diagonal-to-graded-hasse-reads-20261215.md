@@ -1,0 +1,3 @@
+# Staircase and diagonal charts → marked Hasse packets
+
+A staircase of places and occurrence counts becomes a tensor Newton triangular comparison. A common cap sees exactly its intersection with the read staircase. A chart tilt is legitimate only if it preserves both upper and test filtrations; equal-weight diagonals are allowed, unequal fixed caps need not respect exchange. [Source-led translation and tests](https://github.com/eliottcassidy2000/absolute-shtuka/blob/bfc7ad1f38045594ec91cdf5cd5a847f7bcc51e4/sources/heraclitus-project11-ferrers-confluent-rank-and-diagonal-charts-20261215.md). No arithmetic grid existence follows.
