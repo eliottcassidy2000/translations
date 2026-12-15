@@ -1,0 +1,6 @@
+# Signed Collatz word → common endpoint → named square bank
+
+**Carrier:** the guarded odd displacement from the common fixed center for blocks A=9/4 and B=3/4.
+**Exact map:** a prefix with i A’s and j B’s has scale 3^(2i+j)/4^(i+j); within this fixed rectangle distinct (i,j) are recovered from the 2- and 3-valuations. The scalar endpoint forgets the step order. The visited sites of a word, ordered by i+j, do recover it.
+**Square comparison:** requesting every order means testing the rectangle, counting a repeated site once. A directed root graph proves joint square-class independence at good primes with a rung-uniform discarded weight, even when two square polynomials share roots. In the 2-by-1 rectangle, one fixed order has density 1/16 at a good prime, some order has density 1/8, and all orders have density 1/64. Per-prime adaptive order does not supply an integer-square path.
+**Proofs:** [mixed guarded blocks](https://github.com/eliottcassidy2000/abstract-structures/blob/c6f1c5324bb71813ba921a5d170f632765c76c23/abstract-concepts/signed-three-fourths-nine-fourths-commuting-rail-twin-wheel.md), [uniform branching sieve](https://github.com/eliottcassidy2000/math/blob/18ff66a316a36fcf26ebcbe31c7ebbf18ff4f3ff/research/heraclitus_mixed_rail_all_orderings_square_density_20261215.md).
