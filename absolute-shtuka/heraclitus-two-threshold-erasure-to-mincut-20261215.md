@@ -1,0 +1,3 @@
+# Signed precision faults → rooted cut with frustration
+
+Each shallow edge detects only whether the marked digit is present at one endpoint; an extra-deep edge also detects equal nonzero signs. The exact edge-fault weight is a rooted cut plus the price of making the active strong graph bipartite. [Proof and parameterized solver](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1bf92c7688a88fe184f741cb0c14c69f511632cf/sources/heraclitus-signless-graph-surplus-read-distance-cut-frustration-20261215.md). The translation uses physical edge reports, not an arbitrary choice of a square minor.
