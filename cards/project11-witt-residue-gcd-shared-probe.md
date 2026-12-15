@@ -1,0 +1,3 @@
+# Project 11 unconditional local read translation
+
+[Proof and original Lean edge](https://github.com/eliottcassidy2000/absolute-shtuka/blob/287c9d2d963aaa551272575f38bd08d93edbbe71/sources/heraclitus-project11-witt-probe-sharp-gcd-residue-budget-20261215.md). A principal-unit norm read to precision p² is a linear Frobenius map from the named embedding counts modulo p to a common finite residue field. When the count checksum is known, minimal probes are g−1 iff the g residue degrees have gcd one, otherwise g. The common eigenspace is the obstruction, including a fixed-space obstruction in the wild representation case. This recovers a read vector at a single unramified prime, not prime selection or descent.
