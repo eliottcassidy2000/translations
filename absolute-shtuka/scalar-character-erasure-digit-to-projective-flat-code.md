@@ -1,0 +1,3 @@
+# Character erasure digit → projective flat code
+
+Fix the identity and digits below p^a. Divide changes by p^a, take Fourier integrality congruences, then sum over hyperplanes through an a-flat. The first nonzero normalized residue is orthogonal to every a-flat. The reverse direction is established on all minimum supports by the integral difference of adjacent flats, not asserted for arbitrary codewords on a prescribed support. [Exact threshold and replay](https://github.com/eliottcassidy2000/math/blob/b596b5e0feb25645503f370737a39faf31a136ab/research/heraclitus_scalar_character_erasure_every_prime_digit_rank_20261215.md).
