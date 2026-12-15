@@ -1,0 +1,3 @@
+# Ulam height translation to Gaussian rank-trace deconvolution
+
+[Exact transfer and sharpness](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eceec754911bcd42eaedc8b7f85b6dbdfb659fff/sources/heraclitus-ulam-common-gaussian-rank-trace-inversion-20261215.md). Fix a finite rank expression and move its thresholds together. CP-108 gives convolution with the added path's known centered Gaussian. The trace inverse follows by analytic continuation, while the finite-jump inverse comes from the number of real zeros of an exponential sum. Integrating to one scalar height discards the inverse, and the exact numerical inverse is not a flag transport.
