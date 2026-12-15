@@ -1,0 +1,3 @@
+# Translation: source Hasse cuts → bounded grid interpolation
+
+Send top Witt digit shifts to translations in separate variables. Replace the raw monomial basis by products of monic coordinate vanishing polynomials times bounded remainders. This preserves every upper weight menu and counts the independent lower-weight comparisons on a full grid. [Proof and 16 checks](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ba16893b7ca29421183f61bc833b3fbd1117556d/sources/heraclitus-project11-cartesian-top-digit-joint-cut-rank-20261215.md). It does not preserve a chosen terminal scalar or apply to coupled lower-digit shifts.
