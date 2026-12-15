@@ -1,0 +1,5 @@
+# Cycle first returns ↔ named ghost projections
+
+[Exact MC3 subfamily](https://github.com/eliottcassidy2000/math/blob/377e5b47f1f7c1d14f67510720a3822412823054/research/mc3-succinct-cycle-division-two-coprime-anchors-hardness.md). The first return of the product of two cycles to a named section yields the gcd-count annihilator behind the determinant-one wedge diamond. Iterating a cycle map is a semiring homomorphism; a named divisor puts a fixed point in its own projected chart, so the ghost equation has a uniquely determined local answer.
+
+These local answers can each lift and agree on the common projected return, without having a shared quotient. With two coprime binary cycle lengths (one fixed to 2), the joint-lift test alone is NP-complete by an exact subset-sum encoding. This is a finite warning about the transfer from matching ghost reads to a common carrier, not an NP-hardness statement about the arithmetic source. The MC3 paper uses explicit vertex size, where the prime-second-cycle subfamily instead has a bounded-knapsack dynamic program.
