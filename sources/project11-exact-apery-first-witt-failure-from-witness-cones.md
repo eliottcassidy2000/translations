@@ -1,0 +1,27 @@
+# Exact first Witt failure from marked witness-cone residues
+
+The [positive witness-cone cutoff](https://github.com/eliottcassidy2000/math/blob/c591d54748fa0f2136981a769d5c03b97dbb4586/research/project11-head-scalar-positive-cone-cutoff.md) gives eventual appearance of each viable certificate tree from the gcd of its scale coordinates. The [divisor-antichain theorem](https://github.com/eliottcassidy2000/math/blob/7ed53a87064894ff6d8ab0811cc2f0174b596099/research/project11-split-head-depth-no-generic-period-cycle.md) then says which prime-power towers can ever fail. Here is an exact test for the **first** failure, including below the conductor. It uses the actual rational coefficient equations of each named tree and not the set of monomial supports alone. The [residue precision card](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/residue-tree-precision/README.md) distinguishes the residue from the first admissible occupancy in that residue; here those occupancies also carry marks for strict cuts.
+
+## Mark the generators of one viable cone
+
+Use the fixed split affine-linear head recursion and its finite list of positive witness trees. Discard trees with inconsistent rational coefficient equations. For a surviving tree write K for the rational cone with all strict tests weakened to weak inequalities and include B>0 among the marked strict tests. The only B=0 point is the origin. Let v_i run through any finite set of nonzero integer generators of K∩Z^J under addition (the closed-cone construction in the cited note suffices). Write b_i>0 for their scale coordinates and M_i for the subset of strict forms positive on v_i.
+
+Every witness address vector lies in K and admits such a decomposition. Conversely a sum of generators satisfies every strict constraint **iff** the union of its masks M_i covers the set S of all strict tests. This follows from nonnegativity of every strict form on K. There is no cancellation of marks, and neither formal addition of coefficient witnesses nor a change of factor label is required: the fixed solvable coefficient system belongs to the tree, not to a chosen decomposition.
+
+## Exact marked Apéry table
+
+Put m=min_i b_i. Use vertices (r,U), where r is a residue modulo m and U⊆S. From any vertex a generator gives an edge of weight b_i to (r+b_i mod m, U∪M_i). Starting at (0,∅), let W_r be the shortest weight to (r,S), with infinity for unreachable. The exact scales supporting this tree are
+
+```
+B is supported  ⇔  B >= W_(B mod m).
+```
+
+A supporting multiset is a walk to the full mask, so necessity follows. For sufficiency, append (B−W_r)/m copies of any scale-m generator to a shortest walk. The full mask remains full. Keeping the shortest path and a multiplicity of that one generator gives a compressed address witness. At equal residue, a generator with weakly higher cost and a subset mask can be removed from the shortest-path graph when dominated by another generator; retain a scale-m generator for padding. A simple shortest walk visits at most (|S|+1)m vertices, since its masks grow by inclusion and it cannot revisit the same residue within a block of unchanged mask. In particular this also gives an explicit bound on finite W entries in terms of a maximal b_i. This is a table for the strict lattice problem, not a replacement by the eventual gcd.
+
+## First prime-power hit without scanning depths
+
+For each tree and each prime outside its coefficient/chart exceptions, generate residues p^j mod m starting at j=0. They consist of a finite transient followed by a cycle. For a transient occurrence test p^j≥W_r at its single exponent. For a cyclic occurrence with first exponent j0 and cycle length L, compute the least integer h with p^h≥W_r (skip infinite entries). The earliest hit for that occurrence is the least j≥max(j0,h) with j≡j0 mod L. Minimize over occurrences and trees, then add 1 to convert exponent to Witt depth. Evaluate h by integer comparisons, not floating logs. If there is no hit, the scalar passes at every depth. The procedure also reports which tree and which marked generator walk give the first failure. Once a witness appears, homogeneous dilation on its actual address vector proves persistence on the tower.
+
+For a toy illustration of why the least eventual period cannot recover the first depth, take two scales 49 and 50 with a single positivity mark on either generator. The projected monoid eventually contains every integer, but along the 7-tower scale 49 is the first hit, at depth 3. Replacing those scales by 343 and 344 leaves the eventual period the same but gives depth 4. These are rational cone address fixtures (nonnegative integer coefficients with B=49x+50y or B=343x+344y), **not** examples of the released Project 11 coefficients realizing those trees. Constructing a genuine delayed prime-power gate in the released split recurrence remains separate.
+
+Checked the graph inequalities against direct reachable-mask dynamic programming on 457,200 pairs (1,200 seeded generator banks with scales 1–21, up to four strict marks, and B from 0 to 380). For replay initialize reachable[0]={∅}; advance each scale by every generator, recording the union mask. Compare presence of the full mask with the shortest-path threshold in that residue. The proof applies to the fixed-input split model; it does not bound the excluded primes uniformly, address nonlinear relations, or show what happens in the original arithmetic claims.
