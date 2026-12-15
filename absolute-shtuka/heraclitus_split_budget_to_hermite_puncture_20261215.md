@@ -1,0 +1,3 @@
+# Fixed-prime deletion budget ↔ terminal Hermite puncturing
+
+Preserve source p, the final polynomial degree D, the names of retained heads, and Taylor order H. Removing heads is a puncturing map, not a mixed-Newton code return; terminal rank at Q distinct heads is min(D+1,Q(H+1)). The kernel on polynomials is the product of the named head factors each to power H+1. The optimized proof reallocates multiplicity so the shortened map remains injective under its degree cap. [Source, proof, exact examples](https://github.com/eliottcassidy2000/math/blob/ca5526d00e14b56b7cf0acf8ee31a06adf720fb8/research/heraclitus_project11_fixed_prime_grid_budget_and_head_rank_20261215.md).
