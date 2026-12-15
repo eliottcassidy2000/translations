@@ -1,0 +1,3 @@
+# A terminal half-defect decodes the penultimate rail
+
+At each meaningful column j of the pinned near-dyadic model the defect v either stays fixed or reflects to 2^(j−1)−v. On z=(v−1)/2 the associated bits are a reflected binary Gray code. The terminal Gray word z XOR (z>>1) gives every move, and its mod-8 defect already marks the earliest possible positive move, regardless of later moves. Exact terminal residue data are separate from obtaining parity from prime gaps. [Proof](https://github.com/eliottcassidy2000/math/blob/57878088d13bbc19817a7dbf74f716d3832293b5/research/gilbreath_penultimate_rail_single_gray_mark_and_short_cooling_20261215.md).
