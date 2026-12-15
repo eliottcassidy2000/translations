@@ -1,0 +1,7 @@
+# A quotient test needs the same representative
+
+[Wheel rank calculation](https://github.com/eliottcassidy2000/math/blob/06ad50b76e43ab762b56b9a3237ca3b28a34b37e/research/heraclitus_gilbreath_mod_seven_all_rank_translation_cutoff_20261215.md): normalize (scale,translation) by the forced common wheel content. The location of the kth translation within its CRT period matters; the first rival is compared on that same ray. Exact all-rank thresholds have a nontrivial period-three correction.
+
+[Project-zeros interpolation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff978a1f237646e8a5b15569578ec1b694ccc4c7/sources/heraclitus-project-zeros-three-node-shared-representatives-small-primes-20261215.md): a labelled row can descend to a finite branch set. Interpolation uses an actual representative function for auxiliary labels, and its split requires the *same* representative function in both terms. Faithful individual labels are a stronger condition. Neither a wheel ray nor the finite branch quotient constructs local-to-global shtuka transport.
+
+Exact statements live in their own carriers. The shared lesson is to keep the choice through the operation, rather than identify equality of scattered summaries with equality of the full comparison.
