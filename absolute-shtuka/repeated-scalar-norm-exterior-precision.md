@@ -1,0 +1,9 @@
+# Repeated scalar multiplication → exact exterior precision
+
+[Proof and pinned Lean boundary](https://github.com/eliottcassidy2000/absolute-shtuka/blob/224b97d988ea6fe80db0feb5969bf7dc36447b3a/sources/project11-box-norm-repeat-multiplicity-exterior-precision.md). [Replay on math/main](https://github.com/eliottcassidy2000/math/blob/207839baf259ab5a34c600663b2760b18b1df2de/experiments/project11-repeated-scalar-exterior-precision.js).
+
+**Forward map.** On a free rank-m block with scalar mark x, the degree-k characteristic coefficient is binom(m,k)x^k (use det(I+ZxI)). Mark the rank's p-adic valuation t. Below or at output precision p^t, knowing exterior coefficients through degree D reveals exactly the residue if D reaches p^(t−n+1) at precision p^n, and nothing otherwise.
+
+**Inverse bound.** At output precision p^n for n>t, the whole polynomial has the same mark information as the trace: x mod p^(n−t). If two lifts differ first at digit s≥1, the first report difference is at digit t+s. Thus the correction for a candidate gluing is to retain the coefficient in the chosen frame before the norm, not to replace the terminal read by a larger symmetric report. The released box determinant is not asserted to be scalar.
+
+**Nearby moves.** [Mixed-precision norm gluing](https://github.com/eliottcassidy2000/each-problem/blob/b5ac9f55c61a2ef5b30fb7aed0d580e64ce701c3/absolute-shtuka/mixed-precision-unipotent-norm-gluing.md) retains actual seam labels. [Released measured shear](released-measured-shear-and-canonical-carry.md) similarly distinguishes retaining compatible labels during composition from reconstructing them afterward.
