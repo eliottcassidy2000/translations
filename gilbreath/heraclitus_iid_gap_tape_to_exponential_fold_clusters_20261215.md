@@ -1,0 +1,3 @@
+# IID exponential tape ↔ mixture over signed cumulative paths
+
+Retain the named difference signs and integrate out the starting height. The density at the folded tape is the sum of path sub-densities exp(n·min−sum)/n. No inverse at a realized output: sign branch and vertical offset are lost. The tail of a long high folded run is dominated by independent minimum covers of the path and costs exp(−floor(n/2)t), not the iid-marginal power. This is an input model, not an actual prime-gap law. [Proof](https://github.com/eliottcassidy2000/math/blob/b5f10173b4e66eeea0fc85a45a5ab532e06f7e99/research/heraclitus_gilbreath_exponential_fold_density_cluster_tails_20261215.md).
