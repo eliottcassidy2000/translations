@@ -1,0 +1,7 @@
+# Independent phase seeds do not make a shared line independent
+
+Two linked triples can each choose their own Frobenius seed and still be incompatible on a common lifted line. Eliminate the seed on each triple first. Comparing the two equations leaves a Wronskian term in the shared slope because a phase shift does not commute with multiplication by the Artin–Schreier coordinate. The slope has a forced high degree which that Wronskian cannot kill on the original clock. In the six-mark case, a 3+3 cut is therefore not an adequate substitute for three linked pairs.
+
+To name a failure rather than recover the line, combine two coefficients of just one named residual. The companion combination on the other residual differs by a fixed nonzero scalar. The first combination annihilates constants, so it is represented by a trace-zero weight. A trace-one retraction cannot substitute: compatible lines for the other triple move this residual by arbitrary constants. Two trace-one reads with a shared baseline can realize the difference read.
+
+[Proof, cut census, and exact read prices](https://github.com/eliottcassidy2000/math/blob/1d0fc614c27b2a2ee1e8aa760986a68e7f8b3d4c/research/project11_two_linked_triples_no_common_witt_line_and_exact_cut_budget.md). This is an original-clock local model and does not identify the Lean-selected residual or show descent of nonlinear products after a growing-clock projection.
