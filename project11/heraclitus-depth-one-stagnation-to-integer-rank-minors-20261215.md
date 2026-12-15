@@ -1,0 +1,3 @@
+# Depth-one old-stage stagnation → modular rank comparison
+
+[Proof and Lean lines](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fe852edeb881559df269dc8700b24ade6b302bde/sources/heraclitus-project11-depth-one-all-stage-rank-certificate-20261215.md). Encode the old sum and the individual factor memberships in a homogeneous raw-coefficient system. The marked output image has dimension rank([A;Π])−rank(A). A rational no-change stage can be forgotten in the compressed recursion only after both of those ranks are certified for the two adjacent charts. Density or height bounds in higher Witt sectors are not transferred.
