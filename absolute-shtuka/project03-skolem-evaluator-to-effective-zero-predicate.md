@@ -1,0 +1,3 @@
+# From term evaluation to an exact zero predicate
+
+[Original call sites and sharp interface](https://github.com/eliottcassidy2000/absolute-shtuka/blob/dbde6c6b85137792e058d4619f34c1e0cad85a31/sources/heraclitus-project03-skolem-assembly-local-zero-aliases-20261215.md). Retain the arithmetic cutoff and period as named inputs. The finite scan of a prefix and one late period is sound with a proved zero-predicate periodicity promise. A periodic modular state does not supply either arithmetic premise, even for the unimodular order-two example. Existence of a bound is not computability of that bound.
