@@ -1,0 +1,3 @@
+# Two marked radii ↔ polar defect and energy
+
+For same-ray radii R≠T, subtract 2R² and 2T² from summed squared distances. The affine interpolation of these two excesses has intercept E (summed squared norms) and slope −2A (summed polar pairings). Inverse: E,A predict the squared sum at every marked radius, but do not recover the individual two distances. A one-radius collision already exists in the Euclidean plane. This exact translation does not turn a cone pairing into a cross-prime coefficient bound. [Source and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/789bdedd48fa3ba1dc2e8afa82a6e499551bb8c1/sources/heraclitus-project11-busemann-two-finite-reads-sharp-pair-defect-20261215.md).
