@@ -1,0 +1,3 @@
+# Strictly dominant terminal inversion ↔ residue-group feasibility
+
+An inverse signed word is equivalent to one endpoint under strict dominance. Passing to the count of selected terms in each equal doubled-residue group preserves feasibility and produces a bounded integer program with one count per group and one modulus variable. The inverse is a binomial-sized fiber. To lift a uniform conditional sign law, weight the projected vectors by that fiber size, rather than assigning a uniform weight to each. [Proof and Hexagon inputs](https://github.com/eliottcassidy2000/math/blob/e2e54050e0346067e9fcd392eb946c3d7bfda270/research/heraclitus_hexagon_grouped_terminal_ties_rank_and_chowla_sampling.md).
