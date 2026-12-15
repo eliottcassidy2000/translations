@@ -1,0 +1,5 @@
+# From the metric midpoint to the signed class coset
+
+The original [M99878 midpoint and steps](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/P/M99878.lean#L19-L32) concern filtered metric data. The [four-flag specialization](https://github.com/eliottcassidy2000/math/commit/e0d57a9f3f3652dd508814a7bdc6f7d4b59bfc0e) adds integral transporters, with attainable determinants being ideal norms in a relative class. For several separately mapped four-flags, requiring those determinant scalars to agree gives a signed word of ideal classes. At the cardinality bound a sign cube is fixed-point-free under complement, so an inversion-stable coset containing a two-torsion class still needs an extra factor. The theorem's upper bound adds a closing class; it does not construct one common map or modify the released proof.
+
+[Exact theorem and finite discriminant −164 check](https://github.com/eliottcassidy2000/math/blob/626a86e653638f0ae848ab41c18dc4e490658aaa/research/project11_signed_class_coset_exact_complement_obstruction_20261215.md).
