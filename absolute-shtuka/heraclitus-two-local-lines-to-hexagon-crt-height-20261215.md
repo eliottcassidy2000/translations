@@ -1,0 +1,3 @@
+# Named local row spaces → sharp hexagon-height CRT obstruction
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0fc6a42769260e74d3933d87ab2755ecadcca2f1/sources/heraclitus-zero-guard-common-row-hexagonal-height-20261215.md). Modulo the fixed evaluation row, local types (0,1) and (1,1) are exactly opposite marked divisibilities of u and u−v, plus the unit test on v. The inverse is explicit: (Q₀,Q₀−Q₁) attains the lower bound and restores the fully marked local lines. The linear recipe is only a CRT comparison for this toy menu. It is not a lift of the original prime-dependent Witt chart.
