@@ -1,0 +1,3 @@
+# Rank-two residue capacities as anchored outsider demands
+
+Translate a cap on any single phase into a lower bound on labels outside it. Choosing f+1 anchor labels deletes all unoccupied phases from the list of active demands, and the remaining demand of a phase is the number of its anchors. The capped counts now compound by 0–1 multicover. [Exact dynamics and binary/dense boundary](https://github.com/eliottcassidy2000/math/blob/00a25f1e7d552291442135cf96d76da49a81927e/research/project11_fixed_erasure_restricted_frobenius_bank_anchor_multicover_20261215.md). This is a reader with supplied availability, not a source proof that the chart realizes those masks.
