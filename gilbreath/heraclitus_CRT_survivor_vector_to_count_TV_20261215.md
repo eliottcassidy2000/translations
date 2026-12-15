@@ -1,0 +1,3 @@
+# Exchangeable named CRT menu ↔ survivor count
+
+For uniform CRT tail residues conditioned on a fixed head menu, take the size of the survivor subset. Inverse Markov kernel: given r, choose a uniform r-subset of the *same named menu*. The kernel recovers the full exchangeable law and preserves total variation between any two exchangeable laws. It does not recover a particular realized survivor set. The law is close to iid Bernoulli with matching marginal by at most n(n−1)(s²−t); n=2 is sharp. Actual prime predecessors need an independent distribution argument. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a7714e9cf5e3f938716d09729420cd029253e1ae/research/heraclitus_gilbreath_named_CRT_survivor_iid_total_variation_20261215.md).
