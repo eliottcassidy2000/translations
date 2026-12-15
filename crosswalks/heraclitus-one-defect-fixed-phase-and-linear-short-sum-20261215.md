@@ -1,0 +1,5 @@
+# Two readings of the same split seed
+
+In the one-defect normalized recurrence, the zero-block collision involution is j ↦ 2x/j. The square roots of 2x are its fixed phases; the same roots, after choosing integer representatives, give the discriminant-root separation D in block coordinates. The finite-field involution remembers whether it splits. A Burgess estimate after factoring the discriminant additionally needs the roots close in the consecutive-block ordering.
+
+[Exact derivation](https://github.com/eliottcassidy2000/math/blob/d38efbb63a0005164e1b7c6c32f1afd6599ea59f/research/heraclitus_gilbreath_one_defect_split_root_burgess_20261215.md). A small separation is independent of the cardinality of the split orbits. No transfer from the artificial residue extremizer to actual consecutive primes is used.
