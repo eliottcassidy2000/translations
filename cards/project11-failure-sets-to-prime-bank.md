@@ -1,0 +1,3 @@
+# From an exception predicate to a reusable prime bank
+
+[Original Lean audit and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f4d2d5aae7b0bae937355a265eb9f68e17ba36f3/sources/heraclitus-project11-fixed-frame-terminal-prime-density-20261215.md). w992336 is an exceptional-set contract; union the explicit lists instead of invoking the final existential corollary. Zero-budget frame existence is pointwise in p; w239044 and w369767 concern the resulting local lift. This translation preserves simultaneous validity of all word comparisons and the final terminal predicate. It does not construct Frobenius maps between different witnesses.
