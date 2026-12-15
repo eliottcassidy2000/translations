@@ -1,0 +1,3 @@
+# Quotient matrix image to marked cancellation
+
+Passing to A/B turns a genuine preimage lift into an ordinary image plus B. The difference from the unsaturated image is the lower endpoint cokernel modulo actual lifts of kernel vectors. This is a map of marked modules: any submodule of the maximal cancellation occurs, via its full kernel preimage. In the [original source crosswalk and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1401301dfa13171dc48dc118a42e86e8e397d2d8/sources/heraclitus-project11-quotient-interval-exact-saturation-defect-20261215.md), equal trace lengths and zero image give D(C) of shapes R/π² and (R/π)². A scalar valuation therefore cannot back-decode the named defect. Local DVR only.
