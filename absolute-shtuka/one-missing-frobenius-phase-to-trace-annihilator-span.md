@@ -1,0 +1,3 @@
+# One missing completed phase ↔ enlarged trace ambiguity
+
+Restriction to the fixed coefficient span forgets all trace-annihilator labels. Allow their hidden-field span to cancel the missing coefficient amplitude, then return to prime-field outputs by quotienting the old annihilator. This translation recovers exactly the surviving space irrespective of which single completed phase is omitted, not the retained space when an arbitrary partial collection is erased. [Source theorem and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e9f3228c570887fcfc66c37ddfbca9be9b018243/notes/heraclitus-project11-all-but-one-frobenius-phase-sharp-interval.md).
