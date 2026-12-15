@@ -1,0 +1,3 @@
+# Marked scalar order ↔ equivariant finite retraction
+
+For maximal split scalar orders, restriction has a unital multiplicative section commuting with all returns iff the stable marks admit a point retraction commuting with the same returns. Primitive idempotents give the inverse, and incoming-path comparison ensures integrality. A clock is said explicitly by its prime and transition. CRT surjectivity alone does not imply this square closes: deleting unequal axes from the unseen corner requires an unavailable retained representative. [Exact criterion, Ferrers example and replay](https://github.com/eliottcassidy2000/math/blob/bd33fdd8983e55bcb10576cd6f7c6ecde3532d0d/research/heraclitus_scalar_frobenius_missing_marks_equivariant_sections_20261215.md).
