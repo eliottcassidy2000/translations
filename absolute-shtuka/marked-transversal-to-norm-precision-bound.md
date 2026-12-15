@@ -1,0 +1,3 @@
+# Marked collinearity to a one-scalar equality decision
+
+Among candidate lines in three labelled slices, matching the first two marked addresses forces the third. Replace the two differences by the anisotropic norm. Zero mod π^(2m−1) is equivalent to both differences vanishing mod π^m, without an inverse map for their values. A primitive top-input-digit edit gives the lower bound for every regular scalar at lower precision. A nonsquare norm for one chosen basis vector lets the leading square class identify a failed comparison in odd residue characteristic. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/248dc4ffb15c77f3d17c346a4e93e6558b50dc2c/research/heraclitus_project11_marked_transversal_sharp_norm_read_precision_20261215.md).
