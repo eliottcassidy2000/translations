@@ -1,0 +1,3 @@
+# Open-graph partial names → directed tournament cover width
+
+[Equivalence, proof and finite census](https://github.com/eliottcassidy2000/math/blob/4358d13170ba9de4d6db120d9b275b5ace30d674/research/heraclitus_oca_directed_rectangle_tournament_width_20261215.md). Keep a sign on each incompatible coordinate of the open-graph encoding. All conflicts for a pair must have the same direction. The retained names give rectangles and the inverse labels each rectangle's sides by 0 and 1; this equals coloring an explicit graph of arc conflicts. Neither switching freedom nor the original OCA forcing proof is transferred.
