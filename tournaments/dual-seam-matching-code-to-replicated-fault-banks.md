@@ -1,0 +1,3 @@
+# Dual ternary seam code → optimal repeated fault bank
+
+Every matching of the dual K6 demands D responses. Average over perfect matchings to get length ≥5D. A star gives one hit to every matching, while an alternating 4-cycle meets a star in at most two edges. These facts build the distance-four and distance-five banks; stacking the full length-fifteen bank raises distance by at least three. The reverse certificate is a particular minimum word with insufficient multiplicity, not a transcript of adaptive reads. [Exact all-load theorem](https://github.com/eliottcassidy2000/math/blob/6ef60aea04d46e8ca8b556e0b3d1b18e779d70d2/research/heraclitus_tournament_ternary_replicated_fault_bank_exact_all_loads_20261215.md).
