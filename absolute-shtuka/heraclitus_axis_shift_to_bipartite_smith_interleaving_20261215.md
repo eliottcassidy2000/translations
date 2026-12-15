@@ -1,0 +1,3 @@
+# Axis monomial ↔ shifted weighted matching board
+
+Preserve physical row and column labels. On the generic strict binomial branches, adding a monomial axis prefactor multiplies the higher graph relation by its pth power, shifting the two cyclic edges in each column. Proper-minor valuation equals minimum matched weight. Inverse from the support alone fails: equal cyclic support up to relabeling, equal total and final exponent, but the ordering of omitted marked rows and columns controls the intermediate Smith ranks. [Proof](https://github.com/eliottcassidy2000/math/blob/0f59610351eee594268f8d3e12a98b876ec8e6ec/research/heraclitus_roth_axis_monomial_shifts_smith_cycle_interleaving_20261215.md).
