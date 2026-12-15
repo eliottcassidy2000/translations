@@ -1,0 +1,3 @@
+# Raw lift family → comparison-support separation → exact folded rows
+
+In the 288-gap mod-100 chart, eight named exclusions allow 124,215 raw lifts. Fixed separators factor the inputs. Individual changed parent supports, rather than geometric light cones, certify that no comparison reads two varying sectors. Two sectors reset and only the middle one affects depth 245. A **strictly larger raw fiber** therefore has the original two folded outputs; the raw reconstruction count is not a guard lower bound. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0135cb8b1de38aac94b73751055423e486e1052a/research/heraclitus_gilbreath_288_mod100_eight_checks_factorized_20261215.md).
