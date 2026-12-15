@@ -1,0 +1,3 @@
+# Restored-width spacings → binary carry cylinders
+
+From width indices n,n+h, subtract the baseline 16h−2 popcount(h) from their separation and divide by two. The result is the carry-out count for adding h to n. An exact count is decided by a bounded set of initial binary digits; the inverse is a finite union of residue cylinders, not a unique n. Free high bits force uniformity of the width modulo every compatible wheel class even within a chosen gap pattern. [Proof and exact block check](https://github.com/eliottcassidy2000/math/blob/cd9c3af806e45bacd9aa57bf9f1c39831a46f6b2/research/heraclitus_gilbreath_restored_widths_modular_independence_of_gap_patterns.md).
