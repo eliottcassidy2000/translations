@@ -1,0 +1,5 @@
+# From grouped activity to a root budget
+
+For a rational recurrence at a fixed period, Galois conjugacy forces each powered irreducible orbit to be wholly present or wholly absent in any nonzero grouped expansion. If the orbit changes activity, each powered root must have at least two original nonzero terms available for cancellation. Thus an orbit of degree d costs at least d original roots to keep and 2d to switch between two residue classes. This allocation distinguishes an actual variation of generated fields from changes in labels that generate the same field.
+
+The least orders are six for two distinct nontrivial active fields, and eight for two incomparable ones. An irreducible original characteristic polynomial cannot exhibit this variation. [Proof and integer witnesses](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8080eb32dfa8c967d67d04ee581c28da919f0ae0/notes/project03-two-nontrivial-active-fields-minimal-orders.md). This concerns the original source's residue grouping, not a Lean proof rewrite or a uniform discriminant bound.
