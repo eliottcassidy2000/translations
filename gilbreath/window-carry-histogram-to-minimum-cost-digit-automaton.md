@@ -1,0 +1,5 @@
+# Shared Gilbreath carry reads ↔ a digit automaton with minimum costs
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0ed26c99ad473da83754d5afdf1b82760a12c461/research/heraclitus_gilbreath_arbitrary_width_carry_histogram_digit_dp_20261215.md). For each physical site and Pascal row, a hidden offset and a marked output start have to add to that site. Carry the bits for addition, the borrow for the row minus the offset, and the borrow for the width bound minus the output start. The eight-entry vector of minimum accumulated borrow counts is a sufficient continuation state. Merge equal vectors while counting the visible prefixes. At the end only the closed-carry state survives, and its minimum determines which precision opens the site.
+
+This maps a named address bank to an exact cost histogram, not to the actual signed fold values. One address can have many hidden paths; counting paths overcounts the bank. A regular language can replace the width-bound comparator for specified scattered starts. This does not optimize the choice of starts or give the prime wall.
