@@ -1,0 +1,3 @@
+# Cross-fold collision ↔ dyadic polynomial obstruction
+
+Named fold edge (t,i,i+ℓ) maps to z^i(1+z)^t(1+z^ℓ) after reducing signed coefficient forms modulo 2. Structural equality implies equal polynomials; between different rows this forces common outer support and dyadic index gaps. The inverse fails because sign chamber information was lost. Sweeping separately by v₂(ℓ) modulo 1+floor(log₂(H+1)) gives generic full rank at depth H; it does not distinguish accidental equal distances on arbitrary prime tapes. [Proof and fixtures](https://github.com/eliottcassidy2000/math/blob/6714f25dd84ffcaa281298ae9e56649fda033923/research/heraclitus_gilbreath_threshold_collision_dyadic_color_sweeps_20261215.md).
