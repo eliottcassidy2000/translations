@@ -1,0 +1,3 @@
+# Correlated raw-value faults → weighted polynomial agreement
+
+Take the cost of a nonzero evaluation at precision a+1 with one axis of separation a. After factoring the fixed a digits, the only affordable root per good row is the value of a common bounded-degree polynomial in the other coordinate. The [exact formula](https://github.com/eliottcassidy2000/absolute-shtuka/blob/af2102f57254cfca513c98e6326caa211d0fc5ff/sources/heraclitus-correlated-ferrers-faults-reed-solomon-agreement-20261215.md) compares that graph optimizer to killing entire rows. This does not preserve the simpler product-distance formula.
