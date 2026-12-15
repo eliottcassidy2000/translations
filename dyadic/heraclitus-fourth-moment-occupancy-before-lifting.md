@@ -1,0 +1,3 @@
+# Translate a fourth power read into a residue occupancy
+
+[Source](https://github.com/eliottcassidy2000/math/blob/6297da4baef5e2f256fe4d14cce410e2d293e50b/research/heraclitus_roth_mixed_moment_six_slot_cutoff_20261215.md). Mod 16 the fourth moment reads the odd count; mod 32 the corrected read P₄−2P₂ also reads the number in residue class 2 modulo 4. Moving the same three marked entries in their fixed classes can lift the exact first three moments while retaining this fourth observation. Twenty-one is sharp for arbitrary compatible targets; do not identify local tape stock with permissible Roth slips.
