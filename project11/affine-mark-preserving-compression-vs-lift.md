@@ -1,0 +1,5 @@
+# Affine mark normalization is weaker than a coherent line lift
+
+A normalized bank of multiplier combinations can preserve all leading valuation marks even where the named line in a multi-coordinate packet fails to lift. For an affine coefficient chart not through zero add its direction hyperplane as one extra forbidden projective point. A bank of b rows uniformly handles h active tests exactly below p+⋯+p^b, provided no test vanishes on the entire chart. The original characteristic-five mixed grid with period 60 illustrates the second issue: its named chord ratio survives reduction modulo 5 but cannot hold modulo 25 in its private degree-4 and degree-5 coordinate charts. A common ratio is forced into the base ring; telescoping trace contradicts that ratio acting on a nonzero chord.
+
+[Proof and two replays](https://github.com/eliottcassidy2000/absolute-shtuka/commit/d773760f29dd532ad97cf5334ff7e860ebbfb88b). The terrain is a marked local Witt chart; the translation does not identify global arithmetic pivots or connect distinct primes.
