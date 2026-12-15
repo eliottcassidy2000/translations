@@ -1,0 +1,3 @@
+# Marked root action → active phase partition
+
+Partition original nonzero roots by torsion quotient. If L kills those quotients, powering to L identifies each class and leaves a nondegenerate packet of powers, one per surviving class. It need not kill all roots of unity in the splitting field. At degrees four and five the exact uniform ultimate-zero period is 120, while the degree-five field-torsion exponent is 2520. The original Lean premise is stronger than its single proof use. [Exact source locations and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/173bbbcb3964d7ee8ebcbc0de417b4be8c1d9409/sources/heraclitus-project03-order-four-five-sharp-period-120-20261215.md).
