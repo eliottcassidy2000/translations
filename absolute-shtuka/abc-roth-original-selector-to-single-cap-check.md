@@ -1,0 +1,3 @@
+# Original abc/Roth selector calls → one joint cap comparison
+
+[Exact original-source crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a0a8d7a0834a76aafeb0fdc7b35134e4eb1cf787/sources/heraclitus-project11-abc-roth-exact-smallest-selector-budget-20261215.md). Preserve chart weights times scale, stage multipliers and the union of avoided prime divisors. The common interval is bounded above by stage slack times the cap. The coordinate and avoidance floors improve with k; the released envelope divided by k gets worse. Consequently the first cap satisfying the former floors is the only one to test. Failure excludes this serialization at the released bound, not every possible common prime.
