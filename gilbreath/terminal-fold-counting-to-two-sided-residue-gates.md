@@ -1,0 +1,3 @@
+# Terminal fold counting → two-sided residue gates
+
+A given first tie supplies a backward arithmetic guard; initial residue and processed drivers supply a forward one. At a cut take the prefix and suffix gcds of M with doubled drivers, then combine the affine classes by CRT. The gate only removes impossible lanes, not heights within a lane. Exact weighted-run counting afterward restores all multiplicities. Mapping backwards from a surviving class alone is not valid. [Proof and hostile huge-modulus case](https://github.com/eliottcassidy2000/math/blob/a9cd754a12d4a84ab21b769870b25c1fa32d7450/research/heraclitus_gilbreath_fixed_modulus_exact_terminal_tie_count_20261215.md).
