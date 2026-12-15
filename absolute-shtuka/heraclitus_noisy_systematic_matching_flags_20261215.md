@@ -1,0 +1,3 @@
+# Systematic carry bank ↔ named matching flags under decreasing noise
+
+Forward: record named edge-inclusion bits, condition independent sparse flags on disjointness, then use the same conditional zero-promoting error law on the systematic syndrome and named pivots. Every decreasing acceptance gate favors the named report. Inverse fails twice: the output basis need not preserve the noise law, and compatible flag counts do not recover signed first-return coefficients. [Proof and two-read counterexample](https://github.com/eliottcassidy2000/math/blob/8e778d16e00a51a64d1535e5441e2e4b1dfec438/research/heraclitus_witt_systematic_noisy_downset_matching_readout_20261215.md).
