@@ -1,0 +1,3 @@
+# Pascal prefix codes: digit groups as small Reed–Solomon cosets
+
+Pairing by the high bit generalizes to a group of p sites. Complete low Pascal blocks give independent degree-bounded polynomials per group. A nonzero leading digit forces degree q, and the cheapest possible support is obtained by placing its q roots at the costliest sites. This gives exact weighted distance and a min-sum decoder at fixed prime p. Complement widths remain dual on the same depth labels by digitwise orthogonality. Only the binary Pascal code automatically models the signed integer Gilbreath observations. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/98227f0aa42c78438a33a6464a868dc3f3ad2300/research/pascal_prefix_codes_odd_prime_weighted_distance_and_min_sum_20261215.md).
