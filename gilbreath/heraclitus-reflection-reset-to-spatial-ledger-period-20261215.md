@@ -1,0 +1,3 @@
+# Folded address quotient → spatial period
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/39b054cae37061931977a4934576cedab30e449a/research/heraclitus_gilbreath_nonperiodic_fold_driver_spatial_period_20261215.md). Reverse the selectable height reset to obtain the chronological address-precomposition word. A marked seed on folded residues modulo 2g generates the appended ledger exactly; later driver order is forgotten, not initial seed or starting ceiling. Conversely repeatedly using the maximum center reads the rank quotient through a symmetric emitted word. This is about the hole ledger, not the apex height.
