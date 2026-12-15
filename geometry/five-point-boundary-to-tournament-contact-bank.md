@@ -1,0 +1,3 @@
+# Five marked boundary divisors ↔ tournament arc pairs
+
+Map the pair divisor {i,j} to the arc address {i,j}; a boundary intersection becomes a product read on disjoint arcs. On a connected contact bank the inverse recovers the tournament up to converse. For cyclic quotients the integer cycle-return predicate is separate: C3 can reset at its fixed divisor while C5 must pay its mod-five winding charge. Per-edge costs yield a discrete minimal interface bank; they are not Euclidean perimeters or gauge-theoretic signs. [Source ledger and proof](https://github.com/eliottcassidy2000/math/blob/0401e2af4074e7b82c18d2ae841c621597a50f19/research/heraclitus_five_mark_boundary_petersen_transfer_and_tournament_contact_code.md).
