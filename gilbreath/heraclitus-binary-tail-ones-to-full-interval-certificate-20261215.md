@@ -1,0 +1,3 @@
+# Binary tail → a full-interval, rather than one-apex, certificate
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2becaf4d74249627a81c84a5ec594aa353e0377c/research/heraclitus_gilbreath_sparse_suffix_majorant_ten_million_20261215.md). Keep the actual sparse right edge, the consumed center sum, and the suffix-envelope excess. The remaining ones must pay the greater of the unpaid excess and missing half-gap coverage. This is exact for those two sufficient conditions, not necessary for the true apex. The first settled midpoint and the first settled interval need not occur at the same depth.
