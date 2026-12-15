@@ -1,0 +1,3 @@
+# Two-axis cap tie ↔ a single residue-class remainder test
+
+Keep named donor pair, both axis orders, and the power of the form in the modulus. Subtract the forced low piece of Q after fixing the nonzero coefficient λ of f^k, then solve one finite remainder system. The inverse returns P and the unique multiplier line. Inverting the form erases the thickening, so a fixed-output rational tangent does not give this translation. [Exact proof](https://github.com/eliottcassidy2000/math/blob/d52f2c88521a0f629659c093d92ad85b7527761c/research/heraclitus_roth_zero_price_tie_unique_named_multiplier_20261215.md).
