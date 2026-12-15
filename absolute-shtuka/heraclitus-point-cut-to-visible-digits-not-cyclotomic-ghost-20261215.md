@@ -1,0 +1,3 @@
+# Translated point cut → visible Witt digits, not a Fourier seam
+
+[Original source converse](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c24e41659fb1ede9c17906b368f9bb63c840f5fd/sources/heraclitus-project11-exact-marked-precision-converse-20261215.md) and [independent cyclic fixture](https://github.com/eliottcassidy2000/math/blob/66f66039a245dc563c106281c8c4c63327582de8/research/heraclitus_cyclotomic_integer_point_observability_and_ghost_20261215.md). The visible-point inverse sends a translated ideal to its positive-weight truncated point; a marked difference power witnesses failure. Integer evaluations on the cyclic polynomial ring instead factor through a smaller Newton quotient. There is no inverse to the cyclic ghost on that family of point maps.
