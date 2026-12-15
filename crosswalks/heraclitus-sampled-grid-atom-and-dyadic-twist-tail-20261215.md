@@ -1,0 +1,6 @@
+# Passing from finite samples to full comparisons
+
+- [Project 11 axis](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a180da99140416841a88673ca0ff4de3ac3be7b3/sources/heraclitus-project11-frame-window-grid-atom-budget-20261215.md): magnified finite comparisons only sample Z[1/p]. In a diagonal chart the small-boundary limit exactly retains atoms on the grid, so a finite nonzero atomic mark can spoil a vanishing-error argument.
+- [Local quadratic twists](https://github.com/eliottcassidy2000/math/blob/bf29bf3e3da5ae130eb0c497b96e5513fbe44570/research/heraclitus_connell_dujella_local_twist_selected_dyadic_moments_20261215.md): prime counts at every fixed dyadic depth are arithmetic, not enough for an unbounded moment. The smaller-order rule supplies a determinant-aligned tail cap and actual log-moment convergence. A finite global twist menu loses that ability on an entire splitting locus.
+
+Exact within each lane. The shared distinction is the remaining limit error; nothing identifies a grid atom with a prime or a torsion class.
