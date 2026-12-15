@@ -1,0 +1,3 @@
+# Initial divided carry → all-depth marked leading coefficients
+
+For the specialized third frame, the one divided-head carry and the common linear positive digits determine each first distinguishing higher-digit coefficient. Shift the ordinary degree by p−1 per rung, and multiply by the negative (p−1)st power of the preceding linear digit. Inverse recovery of the initial carry is possible at a supplied chart point with nonzero product; if any factor is zero the leading coefficient can vanish. This does not reconstruct the full quotient or the global pivot. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7f1c97303c79fa15e6bb647e6aa798a87cfc43c4/sources/heraclitus-project11-witt-head-split-carry-exact-delay-at-every-digit.md).
