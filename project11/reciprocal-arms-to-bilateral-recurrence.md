@@ -1,0 +1,3 @@
+# Two reciprocal arms ↔ a signed bilateral recurrence
+
+The nonnegative indices read the normalized reciprocal of P at zero. Starting from index −n and moving left reads minus the normalized reciprocal of the reversed polynomial. Between the two indices place n−1 fixed zeros. This map is invertible on the two supplied coefficient blocks. Hamming disagreements are preserved by sign and insertion of known zeros, but not by inversion back to polynomial coefficients. Two candidate heads give an annihilator of degree 2n with unit endpoints. [Bound and sharp sign witnesses](https://github.com/eliottcassidy2000/math/blob/main/research/project11_two_reciprocal_arms_signed_recurrence_fault_distance_20261215.md).
