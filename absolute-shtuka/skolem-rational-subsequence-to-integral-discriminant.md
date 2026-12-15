@@ -1,0 +1,3 @@
+# Rational subsequence vs original integral lattice
+
+Powering roots and grouping equal bases preserves the selected subsequence; it need not preserve the generated field. The roots ±√2 power to the single rational base 2. The original integral tuple instead gives a degree-filtered lattice via monomials and an upper bound on the field discriminant by Hadamard and the lattice index. Only this latter mark pays the local discriminant bill, without changing the zero estimate or period. [Source ledger and exact inequality](https://github.com/eliottcassidy2000/absolute-shtuka/blob/00c7a70101c3f442d96be02ec06ce5252db28bff/sources/heraclitus-project03-integral-generator-discriminant-shortcut-20261215.md).
