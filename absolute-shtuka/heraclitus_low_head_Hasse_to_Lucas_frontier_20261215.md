@@ -1,0 +1,3 @@
+# Low Witt head read ↔ Lucas-maximal residue
+
+On head-supported input the Witt Taylor coefficient is the ordinary Hasse coefficient. Divide exponents by the marked p-power lane lengths. A single low order reads a nonzero powered-head polynomial iff it is an existing residue maximal digitwise in base p. This preserves the quotient block and computes its exact weight. Coordinatewise maximality is only sufficient. Tail inputs and the source's earlier determinant descent are not covered by the anisotropic extension. [Original call sites and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a726caa34fa60c929d9e66ae6454bf64ce3626d7/sources/heraclitus-project11-homogeneous-head-lift-Lucas-precision-sharp-20261215.md).
