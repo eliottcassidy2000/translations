@@ -1,0 +1,3 @@
+# Normalized Project 11 exchange ↔ weighted scalar distance
+
+The two exact profile differences are opposite, and their common base disappears. Square and add them to get twice the weighted scalar mean-square deviation. The inverse quantitative statement is the exact Pythagorean penalty for moving the constant split away from the logarithmic mean, not an inverse that produces the geometry. Keep the existing constant when a downstream step needs the exact exchange mark. [Original source](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2b4a35b135c883e750d5bc74e0a9e4544f008ce1/sources/heraclitus-project11-exact-normalized-exchange-and-logarithmic-mean.md).
