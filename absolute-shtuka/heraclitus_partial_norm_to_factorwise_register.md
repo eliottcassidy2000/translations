@@ -1,0 +1,3 @@
+# Partially filled norm block → factorwise injectivity
+
+[Project 04 proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/dc55154705f3bf8e2c5caf2f79818b259491f672/notes/heraclitus-project04-partial-norm-block-comparison-fields-20261215.md). Over Fq^b, all factors of a degree-a comparison algebra have dimension a/gcd(a,b). The power-basis norm on r coordinates detects zero iff every factor sees the chosen subspace injectively, exactly when r is at most that dimension. Full blocks therefore need coprimality, while unused slots can let a split chart pass. The map preserves a zero predicate on a bounded set of named comparison fields; it discards factor values and is not universal base change.
