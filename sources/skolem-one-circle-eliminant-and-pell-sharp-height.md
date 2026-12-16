@@ -1,0 +1,3 @@
+# Stable one-circle harmonic ↔ linear and quadratic signs
+
+[Project 03 source trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/df8f3afeb8fba0ab16bdc2fe2f1985e93269e81d/sources/heraclitus_project03_one_harmonic_sharp_quadratic_stable_torus_cutoff.md). For ax+b+2 Re((ux+v)z) on |z|=1, the full torus condition is exactly ax+b≥0 and (ax+b)²≥4|ux+v|². Eliminating phase keeps the two-index stability condition, not the sign at one prescribed phase. Gaussian-integer near-tie slopes have gap at least 1/(2H), and the Pell slope family attains the sharp constant 2+4√2 in the H² uniform threshold. The output is a specialized stable-chart cutoff, not the general Lean eliminant or a positivity test for every critical diagonal.
