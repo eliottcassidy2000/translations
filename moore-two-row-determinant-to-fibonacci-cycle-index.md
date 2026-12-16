@@ -1,0 +1,3 @@
+# Two erased Moore rows ↔ one Fibonacci determinant
+
+Evaluate the complementary characteristic polynomial only at z=2. Divide by the known factors and restore the constant column direction. The integer product 5F_(3l)² per cycle decodes by primitive Fibonacci divisors. Conversely the cycle type computes that determinant exactly. Four fixed local Smith profiles alone can alias (9,47) and (13,43). The translation does not produce a labeled matching or actual Moore grid. [Proof](https://github.com/eliottcassidy2000/math/blob/427f0eebf5cc90e4268f0239173227ab7c4ce174/research/heraclitus_moore57_one_integer_recovers_two_row_matching_cycle_type_20261216.md).
