@@ -1,0 +1,3 @@
+# Weighted contraction → exact integer-grid type
+
+A fixed rational rectangular module needs two denominator lcms (d_x,d_y), not just its total area. Expansion in an integral box is possible exactly if d_x divides the width and d_y divides the height. Keep the module embedding and separately check congruence; the pair does not encode either. Slicing uses gcd/lcm composition; for each k-tile profile the product of the two lcms divides k!. [Proof and calculation](https://github.com/eliottcassidy2000/math/blob/3d63bb2f0aef0117b3c9e6ddfba93041ba816ffb/research/heraclitus_mondrian_module_grid_type_and_joint_factorial_budget.md).
