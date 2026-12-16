@@ -1,0 +1,3 @@
+# Capped physical rereads → parity cut capacities
+
+At non-dyadic s the shallow coordinates are free and the deeper reads are adjacent parity edges. A repeated read adds edge or pin capacity. A single reversed target causes an odd-terminal cut, so distance d is a minimum capacity on those cuts. Each terminal singleton needs d and each terminal-block endpoint needs an additional resource beyond λ when d>λ. Alternating λ and d−λ capacities on each block, with matching endpoint pins, is the exact inverse construction. [Formula and proof](https://github.com/eliottcassidy2000/math/blob/5ee1e78eebe43366003b39eb7e6e2f643435b616/research/heraclitus_gilbreath_two_depth_capped_reread_exact_fault_distance.md). Faults count replies, not permanent device errors.
