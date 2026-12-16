@@ -1,0 +1,7 @@
+# Cleared ratio chart → coefficient rank → Frobenius digits
+
+[Proof and pinned original declarations](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e5e1d38e032785734b667f345df37334828540ad/sources/heraclitus_bombieri_lang_chart_exact_coefficient_projection_and_frobenius_digits.md). Start with the denominator-cleared ratio polynomial of project-04 M60002. Keep the independent numerator/denominator parameter blocks, the separate variable marking each exponent tuple, and the common nonzero denominator. The scalar projection family is exactly the dual of the finite span of coefficients.
+
+**Exact map.** In characteristic zero that coefficient span is the span of all D-fold products from the chart coefficient space V. A k-basis gives precisely that many independent coordinate polynomials and recovers the original equation by linear combination. This is a minimum for coefficient decompositions, not for arbitrary equations with the same zero set.
+
+**What reduction loses.** In characteristic p, replace each block exponent by its base-p digits. At digit s multiply the corresponding powers of the span of Frobenius-transformed coefficients. A single size-p block on V=span(1,t) keeps just 1 and t^p; the block split (p−1,1) keeps every t^i from 0 through p. Thus equal total degree is insufficient to identify two prime reductions. The correspondence has no global descent or reconstruction claim.
