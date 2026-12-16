@@ -1,0 +1,7 @@
+# A triangular jet's last inverse coefficient is an elliptic-flow coefficient
+
+In the [original Project 13 monomial field](https://github.com/eliottcassidy2000/absolute-shtuka/blob/236fb869f308a4404d77d347b26c0c6958aaf059/sources/heraclitus_monomial_triangle_sharp_inverse_length_and_elliptic_flow.md), normalized chart changes send x to x plus outside terms, y to y plus terms quadratic in outside variables, and each other outside variable z to itself plus quadratic outside terms or y. Work modulo total degree m with no field assumption.
+
+The two clocks are distinct. The source orders individual coefficient comparisons. For iterating the difference of the chart change from the identity, weights (0,3,2) on (x,y,z) give an exact universal nilpotence index of 3m−3 in rank at least three. In rank two the index is m. The inverse is a finite geometric sum. The rank-three extremizer z→z+y, y→y+z² becomes z′=y, y′=z² on the smallest-weight transitions. Therefore the very last coefficient is a derivative of the flow conserving y²−2z³/3. The cubic encodes a coefficient sequence, not the entire arithmetic object.
+
+**Preserves:** truncation, literal marks, exact highest surviving iterate, and polynomial-ring identities over arbitrary coefficients. **Loses:** any archimedean height bound, inter-place transport, and the deformation geometry of the intended shtuka. In small characteristic the particular extremal coefficient may vanish.
