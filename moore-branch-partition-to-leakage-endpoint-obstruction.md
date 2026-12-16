@@ -1,0 +1,3 @@
+# Equal-block transport to a leakage kernel
+
+For each rooted Moore branch, turn the equal-block partition into its centered block-constant real space. Transport preserves the partition exactly when its off-space block vanishes. The Moore quadratic gives A²+A+KᵀK=56I. In the path-plus-pairs case the endpoint kernel carries a local operator squaring to I, incompatible with the Moore operator on that kernel. The inverse from the centered space to blocks is equality of all coordinates; there is no inverse from leakage spectrum to a whole graph. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/13b169b890297d0817596654dfa8fc5a1629fa6a/research/heraclitus_moore57_equal_blocks_at_least_30_broken_matchings_20261216.md).
