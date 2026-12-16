@@ -1,0 +1,3 @@
+# Geometric torsion rank → finite-field fixed counts
+
+**Carrier:** one prime-to-characteristic torsion module with its Frobenius map. Fixed counts at all extension degrees recover the dimension and the weighted primary-block aggregates by eigenvalue order and power-of-ell depth. They cannot recover the comparison map. An actual pair of curves over F_23 has identical 11-torsion counts over every extension but different mod-11 traces. The original geometric product proof does not claim such a comparison. [Source ledger and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ce92e6b06944c7c2c24639d5f47ba2d6c8d01cb4/sources/heraclitus_project03_geometric_torsion_rank_and_frobenius_count_alias.md).
