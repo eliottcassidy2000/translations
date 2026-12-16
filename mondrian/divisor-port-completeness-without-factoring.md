@@ -1,0 +1,3 @@
+# Fixed-area prototype → divisor-list decision
+
+The normalized prototype yields M and an explicit blocked divisor list. Decide whether the list omits a divisor by testing its divisibility-minimal elements for primality; if all are prime, divide their powers out and either find a residual obstruction to completeness or compare the divisor count. It is deterministic polynomial time without factoring arbitrary input. Constructing an omitted divisor can still be factoring-hard for an abstract list consisting only of the endpoints. No geometric realization of every such list is claimed. [Proof](https://github.com/eliottcassidy2000/math/blob/dc7b246fc0545859cdcbd732e3d9478af9da1a5c/research/heraclitus_mondrian_divisor_ports_decision_without_factorization.md).
