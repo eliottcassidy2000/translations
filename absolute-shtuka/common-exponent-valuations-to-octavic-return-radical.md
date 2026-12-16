@@ -1,0 +1,3 @@
+# Common exponent → tight octavic radical
+
+Mark every normalized valuation gap, not one selected coordinate. In the generic octavic model a zero or pole of W creates a gap four times its order, and both orders are even away from 2. This gives an N-dependent support tariff. Using the same height premise on X preserves its coefficient box; using W changes the box but lowers the tariff again. No mixed-exponent transfer is asserted. [Proof and source lines](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2cf09d4e3e664cf47c9ee606dae8684203b95d97/sources/heraclitus-octavic-common-exponent-return-address-radical-20261216.md).
