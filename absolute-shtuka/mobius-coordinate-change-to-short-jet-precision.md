@@ -1,0 +1,3 @@
+# mobius coordinate change to short jet precision
+
+Forward: deform named Teichmüller marks by F, then transform each inverse germ by the same marked local fractional substitution. Inverse uses F⁻¹ and exact germs before truncation. At jet length r≤p, the p-adic loss is r(q−1)k+max(0,(r−1)k−f,(r−1)(k−h)−vₚ(r)). This preserves the comparison carrier but not every precision slot; no identification with an actual source Witt packet. [Proof](https://github.com/eliottcassidy2000/math/blob/27d9a948f3a7d743de45722cd290d4e510444284/research/heraclitus_mobius_teichmuller_short_jet_exact_smith_20261216.md).
