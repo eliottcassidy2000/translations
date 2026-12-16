@@ -1,0 +1,3 @@
+# Translation: exact denominators need one witness in the full coefficient lattice
+
+For split Hermite interpolation the witness is an inverse coefficient row. For Project 07 conjugate polynomial normalization it is the constant coefficient: at a conjugation-fixed place and unit top coefficient, a shift of depth d in both inputs forces depth 2kd in degree 2k. Canceling one marked coefficient is thus insufficient to certify an integral transition. Neither model asserts global shtuka descent. [Source proof and pinned crosswalk](https://github.com/eliottcassidy2000/absolute-shtuka/blob/aa6907a765b71b28af19b8fa6dbdbb1a228fb1ae/sources/heraclitus_project07_conjugate_shift_exact_local_denominator.md).
