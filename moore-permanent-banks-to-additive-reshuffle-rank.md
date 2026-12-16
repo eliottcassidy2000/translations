@@ -1,0 +1,3 @@
+# Permanent banks → additive rational reshuffle rank
+
+A fixed bank makes each row palette into an orthogonal projector on the same support. Removing persistent strips and the shared constant direction lets the two-repeat and 448 overlap caps bound the rank of that bank alone. Rank contributions of disjoint permanent banks then add, so two changing banks require rational rank at least 257. Twelve or more changing colors do not alone imply that the support splits into banks; the reverse transfer needs a named disjoint-support partition. [Proof](https://github.com/eliottcassidy2000/math/blob/988126cbb6031056df37b033dad847c8ac319ce6/research/heraclitus_gewirtz_palette_projector_excludes_small_two_palette_spans_20261216.md).
