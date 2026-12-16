@@ -1,0 +1,3 @@
+# Translation: odd-table zero divisors, clipped aliquot reads, and the CM clock
+
+At a split report node, the relation says two branch coordinates have zero product; the normalized point needs one coordinate actually zero. That extra difference only shows above prime precision. For a unit-height divisor bank the reciprocal interval integral is (N/d−1)/N, so the 2-primary subbank at 20 matches 13/20 while the actual Beal slot bank uses different contributing terms. Geometry gives a separate exact link: the 36-element affine group acts on 3-torsion of the j=1728 curve, and its exponent is 12, not 36. [Unified proof](https://github.com/eliottcassidy2000/math/blob/f6993039995ab1d24f0a94655e5bc039b068c94e/research/heraclitus_beal_odd_table_node_lifts_aliquot_contacts.md).
