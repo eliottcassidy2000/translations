@@ -1,0 +1,3 @@
+# Translation: turn a residue agreement into a first join
+
+Retain the terminal event, not only the residue. A common power landing in two compatible marked cylinders gives the same eventual first terminal time, so an earlier asynchronous intersection is impossible. Reading the shared suffix backward becomes an exact merge tree. This is a finite realization of the ordered-word distinction in the horned-sphere tournament atlas, not an identification of Collatz with wild embeddings or a proof of descent. Switching signs changes the winning phase but not which cylinder banks can synchronize. [Canonical proof](https://github.com/eliottcassidy2000/math/blob/3db6e90ac4a3f326306c5349f7b0cf2535cea2c4/research/heraclitus_collatz_grounded_suffix_joins_both_signed_rails.md).
