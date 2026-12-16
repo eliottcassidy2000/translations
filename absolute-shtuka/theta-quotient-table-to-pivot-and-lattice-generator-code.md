@@ -1,0 +1,3 @@
+# Period counts ↔ sparse projective and quotient codes
+
+Use the first nonzero theta coordinate and one normalized tail to preserve precisely projective equality. In a separate finite encoding, a subgroup of (Z/k)^r lifts to a rank-r lattice; an r-element basis projects to a generating tuple. Both replace enumerators in the source proof, not the height estimate or period crosswalk. The arbitrary finite-alphabet count is sharp, not asserted for theta realizability. [Pinned original declarations and exact bounds](https://github.com/eliottcassidy2000/absolute-shtuka/blob/abf4b85fda5f7359aa62327f1efa14241d6e32fb/sources/heraclitus-theta-pivot-code-and-finite-lattice-overcount-20261216.md).
