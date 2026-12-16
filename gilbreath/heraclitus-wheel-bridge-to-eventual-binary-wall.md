@@ -1,0 +1,5 @@
+# Wheel crossing to an eventual binary Gilbreath wall
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/96d10b93140043be41ea37fbd0a1dc2934d78aab/research/heraclitus_gilbreath_minimal_wheel_bridge_low_wall_return.md). From a marked normalized residue, list all wheel units in order and record the successive gaps times six. Retain the initial gap 4 and require the first later gap to be 6. The last pair of unit addresses across every maximal forbidden run forces a specific edge; its interval interior does not overlap other maximal-run intervals.
+
+The first 10 or 12 rows on the respective 5·7·11 and 5·7·11·13 wheels are integer prehistory, not binary Pascal data. At depths 13 or 15 the physical seam reaches (binary interior, driver 2/4, wall 1/3). The exact future update can then be inverted for the driver given the sibling bit, but not for the wall across a driver-2 reset. Forgetting the prehistory loses spikes of 15 or 21. No lift to actual consecutive primes or the prime-2 wall follows.
