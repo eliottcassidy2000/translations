@@ -1,0 +1,3 @@
+# Clock seam erasures to winding and integral gluing
+
+[Sharp threshold and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/98d76ddcc8a90b25a3f932c04fb6dabe79021fb5/notes/heraclitus_marked_clock_sharp_slit_erasure_threshold.md). A clock-label transversal is a named choice of one vertex per phase. At the sharp seam budget its failure has two preimages: a full slit, which kills winding, or a two-sided split in one phase. The latter has an exact lift to a simple unit cycle by adding one zero-step comparison between the split vertices. The split preserves a named row basis, but the slit does not. For arbitrary edge erasure, separately track vertex connectivity: isolating a minimum-degree vertex can kill the full lattice without killing winding.
