@@ -1,0 +1,3 @@
+# Cap-twelve wheel → actual consecutive primes
+
+A full gap cap of 12 gives 32 admissible longest templates with 165 sites, and exactly 64 start classes mod 61#. The transfer to actual primes is one-way unconditionally; Dickson for a template is sufficient in the opposite direction since extremality forces the entire interior and both endpoint halos composite. An exact progression sieve excludes every 165-prime start below 10^30. [Proof and full replay](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/heraclitus_gap_twelve_165_ceiling_and_64_start_classes.md).
