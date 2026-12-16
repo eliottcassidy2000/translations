@@ -1,0 +1,3 @@
+# Seam decompositions → congruence and integer scale
+
+A closed two-terminal series–parallel module conserves widths. Its deepest pair of single tiles shares height or width, so equal area forces congruence. For globally sliced layouts, each coordinate is a sum of products of subtree-count ratios; the exact universal scale clearing all k-leaf profiles is k!. This does not characterize primitive scales for nonslicing profiles or perfect tilings. [Proof](https://github.com/eliottcassidy2000/math/blob/a21c7c1a1037dc289e9e5a1ee7ea64385a315d11/research/heraclitus_mondrian_series_parallel_congruence_and_factorial_denominator.md).
