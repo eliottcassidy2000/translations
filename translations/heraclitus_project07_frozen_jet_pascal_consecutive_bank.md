@@ -1,0 +1,3 @@
+# Translation: keep a consecutive bank when the valuation weights form a valley
+
+The finite-difference operation that preserves the leading Pascal determinant turns a seemingly large Smith image test into a square, row-scaled integer binomial solve. The analogue with a shared strip boundary in Gilbreath is to keep precisely the necessary neighboring reads; it is not an implication for prime-gap absolute differences. Here integral projection, not rank alone, is the invariant. [Source proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ca5fe86401c887dffd10adcd73a5736b6d737b89/sources/heraclitus_project07_frozen_jet_consecutive_pascal_repair_bank.md).
