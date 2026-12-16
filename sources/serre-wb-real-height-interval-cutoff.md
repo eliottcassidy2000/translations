@@ -1,0 +1,5 @@
+# Serre WB height squeeze ↔ an exact interval
+
+[Original-declaration crosswalk and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2a725e1bed78e1f5c19932e090adb717ee74d869/sources/heraclitus_project04_serre_wb_sharp_real_cutoff_193.md). The interface in Project 04 uses five real inequalities. Eliminate the three auxiliary upper bounds by substituting their maxima. The image inequality is a lower bound on height, and the remaining inequality gives an upper bound once the feedback coefficient is smaller than one. Conversely, any height in the interval lifts back to the real interface by setting the three eliminated quantities to their upper bounds.
+
+This inverse produces real variables, not an elliptic curve, a number field, or local comparison data. An exact counterexample at p>A^192 and contradiction at p>A^193 show 193 is the least integer exponent of this interface. Its asymptotic power is 1200/7 with log correction of order 240. Neither number is a global absolute-shtuka parameter.
