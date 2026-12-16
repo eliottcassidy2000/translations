@@ -1,0 +1,3 @@
+# polarization blocks to balanced smith normalization
+
+Forward: compute alternating elementary divisors, split each valuation as evenly as possible into a diagonal pair and restore the integral change of basis. Backward: the pullback by these blocks recovers the original alternating form, but the balanced Smith multiset does not identify the normalization matrix. All p-adic upper partial sums are optimal; archimedean height is a different test. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c405e755e7dbcbdc4e9adcd88ade90cad63334/sources/heraclitus-balanced-integral-period-normal-form-smith-20261216.md).
