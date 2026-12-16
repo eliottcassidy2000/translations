@@ -1,0 +1,3 @@
+# Original Lean to plain mathematics: Project 04 denominator clearing
+
+`v040221`: reduce a rational fraction. `v537254`: detect a factor whose pole cannot be cleared by any ground multiplier via a derivation-stable valuation. `clear`: combine suitable ground factors to get one scalar-polynomial witness. The exact strengthened rule is max across the branches above each ground factor, with a ceiling after dividing by multiplicity. This does not replace the global descent datum. [Pinned lines, proof and downstream check](https://github.com/eliottcassidy2000/absolute-shtuka/blob/be7f2e13cc2a60304f8f0438720f234bf81ba069/sources/heraclitus_project04_exact_ground_denominator_ideal.md).
