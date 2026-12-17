@@ -1,0 +1,3 @@
+# Capped critical-value profile ↔ a censored coefficient envelope
+
+Known coefficient valuations give the upper bound on the requested profile. Unread terms can be set to zero for that bound or to their first allowed powers for the lower bound. Thus the exact precision decision is whether every lower-bound line stays at or above the known envelope. Keep the domain of caps (integer vs real) and distinguish recovering a value from detecting a tie. [Proof and sharp critical-family example](https://github.com/eliottcassidy2000/math/blob/c55cf524de85ff4f00544a0be8ee89a79af5af03/research/heraclitus-skolem-censored-resultant-precision-envelope.md). This is working resultant precision, not input precision or a recurrence theorem.
