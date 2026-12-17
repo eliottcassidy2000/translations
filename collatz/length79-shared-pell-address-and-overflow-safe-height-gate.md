@@ -1,0 +1,3 @@
+# Shared-phase square joins through length 79
+
+The fixed Collatz reverse compiler now exhausts length 79 at the sole remaining landing by sharing one Pell exponent in every prime read. Replacing a large product comparison by the equivalent exact quotient avoids signed overflow without altering the strict height test. The existing first edge and ternary class forbid two odds in the leading inverse positions, bounding the raw coefficient. [Counts and patch](https://github.com/eliottcassidy2000/math/blob/f689ea44fb5edf177f70039449396fcc5c529021/research/heraclitus_collatz_third_square_join_exclusion_79_whole_initial_ascent.md). No claim is made about all trajectories.
