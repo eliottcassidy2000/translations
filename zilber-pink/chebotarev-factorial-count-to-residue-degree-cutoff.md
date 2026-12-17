@@ -1,0 +1,3 @@
+# Chebotarev prime choice: factorial ↔ residue-degree budget
+
+[Source proof](https://github.com/eliottcassidy2000/math/blob/e2818d2ddd31cce9f0fecc1ee9d8f9e85826710a/research/heraclitus-chebotarev-source-lesser-degree-prime-cutoff.md). Split unwanted ideals into degree-one ideals above divisors of the marked integer and higher-degree ideals above rational primes at most the square root of the cutoff. The number-field degree identity translates the second group to at most half the degree per rational prime; it does not remove the Chebotarev hypothesis. The new norm cutoff is 16384 T²(1+log T)^4 for the same witness.
