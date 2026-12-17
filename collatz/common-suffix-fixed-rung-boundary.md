@@ -1,0 +1,3 @@
+# Common suffix at a fixed rung ↔ two-adic boundary checks
+
+A shared seven-move ending gives the same normalized carry modulo 128. The first two anchors impose the five-move 01011 seam; at 3k−2 the fixed seed residue selects one seven-move refinement, and at 3k−1 none survives. This is a pointwise local rule when the rung and ending stay shared. Different endings, independent rungs, and odd-prime or integer source tests are not identified. [Proof and table](https://github.com/eliottcassidy2000/math/blob/10fc99ca7ea99a826966c6b1a74dd09ff8005f16/research/heraclitus-collatz-common-suffix-fixed-rung-dyadic-boundary.md).
