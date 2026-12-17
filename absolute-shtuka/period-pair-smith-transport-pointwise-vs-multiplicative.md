@@ -1,0 +1,3 @@
+# period pair smith transport pointwise vs multiplicative
+
+A normalized determinant-zero period-pair model gives a rank-one Smith seam diag(p^s,1). Matching determinants recovers one coefficient while leaving min(s,k) hidden digits mod p^k. Componentwise transport is pointwise onto, but admits a group section only at k≤s; above that, orders distinguish source and all lifts. This translates finite existence into an explicit failed functorial lift, not a claim that the published Lean proof requires such a section. [Audit and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/65548fc86eed254eb68ec980bc1cdb797006a788/sources/heraclitus_project06_determinant_zero_transport_nonsplit_at_next_digit.md).
