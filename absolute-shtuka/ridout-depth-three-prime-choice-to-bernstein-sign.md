@@ -1,0 +1,3 @@
+# From a uniform prime quantifier to an exact switch line
+
+Clear the original depth-three Witt counts into quartics in the prime. For comparing prime 2 against every odd prime, the cross difference has one sign above a ceiling line of slope 11/3. Below it the Bernstein coefficients at prime 3 give the opposite sign. The digit residue and cutoff-two exception shift the line by one. This decides exactly where prime 2 is worst; it does not select the worst odd prime below that line or supply global descent. [Proof and exact coefficients](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md).
