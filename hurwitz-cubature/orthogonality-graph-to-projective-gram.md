@@ -1,0 +1,3 @@
+# Unlabeled Hurwitz orthogonality ↔ squared angle matrix
+
+On the fixed 72-line carrier, every orthogonality graph isomorphism to the canonical carrier preserves the squared Gram matrix. Fixing a long-shell frame leaves precisely the eight projective sign flips, because four-sign lines constrain the short pair signs and the added lines are then forced. Thus zero incidence is an exact inverse to squared-angle data on this carrier, modulo relabelling, not to signed representatives or arbitrary geometric realizations. [Proof](https://github.com/eliottcassidy2000/math/blob/a3148adf8c407616fba64fc5d7613562744fab60/research/heraclitus-hurwitz-144-orthogonality-recovers-entire-projective-gram.md).
