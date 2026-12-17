@@ -1,0 +1,3 @@
+# One marked square on an expanding adjacent arm
+
+Three different carriers: odd seed x, its reversal L, and its final meeting M. An odd-seed shift asks for a dyadic square class; reversal needs a mod-64 peak address and a 3-adic square; meeting needs only the 3-adic square. The least shifts are 2, 3 and 2 respectively. CRT gives honest square roots and arbitrarily late first joins, but this does not put all squares on the same trajectory or replace either fixed-Pell raw-square condition. [Proof](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/research/heraclitus_collatz_expanding_adjacent_rail_fixed_shift_square_classification.md).
