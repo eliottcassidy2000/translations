@@ -1,0 +1,3 @@
+# Separate shifted-square marks versus one integral Pell orbit
+
+Two marks on the 19-step adjacent reversal individually admit infinitely many starts. Requiring the same start gives an integral norm equation together with 81|Y. Every local completion admits both marks, but the two reduced global unit orbits both miss the divisor 9. The missing information is a global integral orbit, not an additional local digit or a different seed. [Exact example](https://github.com/eliottcassidy2000/math/blob/6ebdcfea0e572c6dafe94d9e81f9f03cf861c54b/research/heraclitus_collatz_joint_shifted_seed_reversal_integral_pell_obstruction.md).
