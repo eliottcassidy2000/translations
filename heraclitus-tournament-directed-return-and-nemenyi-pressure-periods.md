@@ -1,0 +1,9 @@
+# Directed return tests ↔ pressure periods ↔ registered binary products
+
+**Map.** Keep the intermediate state along a walk in a tournament whose arrows carry invertible maps. Rebracketing retains the same list of states (Mac Lane); following a closed walk then reads its ordered return (holonomy). For finite named states, take the binary permutation matrix of each map; ordinary registered matrix multiplication reads its composite exactly, not just whether an entry is reachable.
+
+**Exact inverse in the interval tournament.** Orient successive edges forward and all other edges backward. Gauge the successive edges to identity. Each remaining edge is recovered by its one directed interval return; the returns through length L leave a coordinate factor of rank (n−L)(n−L+1)/2 in the additive model. Alternatively compare each rooted signed triangle, allowing reverse traversal: these give a complete gauge test.
+
+**Physical source and failed reverse.** Assign three still-hidden coordinates to paths around the three holes of the independently verified Neményi net. The pressure periods give three linearly independent real functionals. On seven vertices every directed loop through length five has identity return, yet those periods have not vanished. An arbitrary marked matrix connection does not, conversely, reconstruct an elastic field; these are selected graph routes in one fixed net and not an embedded planar tournament. Coherence, directed loop coverage and physical realization are separate conditions.
+
+[Proof and finite binary realization](https://github.com/eliottcassidy2000/math/blob/9a2931ff54421774a7140c53a9a1c7d827db558e/research/heraclitus-tournament-long-holonomy-after-coherent-pentagons.md) · [Neményi period source](https://github.com/eliottcassidy2000/math/blob/55323e9ec797480056f27359de1d94a88b983b16/research/nemenyi-three-hole-pressure-period-rank.md)
