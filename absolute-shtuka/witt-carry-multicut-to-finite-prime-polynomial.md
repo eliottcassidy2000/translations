@@ -1,0 +1,3 @@
+# Witt carry register to a finite all-prime check
+
+For fixed weight, depth and separate strict slot cutoffs, eventual prime polynomiality follows from bounded digit compositions with affine endpoints. The only surviving information is the internal and cross-carry register; no Frobenius-compatible global object follows. Interpolate the tail at ordinary integer bases, then use the sign of the strict difference and a rational root bound. The fixed-degree limit keeps the largest-weight coordinate discrete. [Source proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a082312e6fd6b499e675de6b297087d7965c07f3/sources/effective-ridout-all-depth-eventual-prime-polynomial-and-exact-gate.md).
