@@ -1,0 +1,11 @@
+# Marked peg geometry ↔ a signed four-corner response matrix
+
+Docket: [square peg](https://github.com/eliottcassidy2000/each-problem/tree/178a5dafc5112a1e1c78e2b33a98cc7ec6dc8414/square-peg). Proof: [optimal rectangle response](https://github.com/eliottcassidy2000/math/blob/3fb5a364f6e8acbcbef9dcf2bfc3940db2514941/research/heraclitus_rectangle_optimal_transverse_strip_width.md), extending the [square case](https://github.com/eliottcassidy2000/math/blob/8beb74603e15b50a1145bd296802573966605d20/research/square-peg-optimal-strip-crossing-certificate.md).
+
+**Carrier and marks.** Four ordered corners z_j of a model rectangle of sides a,b, with marked tangent directions and corresponding normal directions. Preserve corner order, aspect, model scale, longitudinal endpoints and independent normal bounds. The similarity kernel of displacements is (A+Bz_j)_j with A,B complex.
+
+**Exact dictionary in a transverse chart.** Mod out this kernel and express the four linear constraints as t+D n=0. With the chart retained, a zero is equivalent in both directions to a directly similar placement. Disjoint strips at one adjacent pair exclude zero scale. The matrix alone is not an inverse for the underlying four arcs, endpoint positions, or their individual parameterizations.
+
+**Worst-case test.** Four crossing arcs with common half-length h and independent normal bound ε have a matched peg for every such choice exactly when ε times the greatest absolute row sum of D is at most h. One direction is the cube face theorem. For the other, use four constant normal shifts whose signs align with a maximally exposed row; they give no matched peg when the bound fails. The optimal common width over chart directions is h sqrt(a²+b²)/(a+b): h/√2 at a=b and 5h/7 at 3:4. The optimal matrix has no self/opposite response; both neighboring responses remain, and their signs matter when the shifts are correlated. This is a local linear signed graph, not an equality with a Hamiltonian-path count.
+
+**Missing global step.** A general Jordan curve would have to supply four simultaneous marked arc crossings at a nonzero scale, or a different argument that avoids those hypotheses. Failure of one chart is not failure of the curve to contain a square. The strip theorem does not infer crossings from approximate shape or from a finite tournament projection.
