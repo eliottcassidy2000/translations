@@ -1,0 +1,5 @@
+# Shared Collatz suffixes: height feasibility vs verdict ordering
+
+The slope of a common formal inverse word depends on its odd count. The two second-spill endings force deficits four and five, giving different sharp height cutoffs, while the actual early landings cannot share a full integer word with two odd inverses. [Formal height and ternary boundary](https://github.com/eliottcassidy2000/math/blob/615f29c06a077e2cef57a88740b1e7e043f24954/research/heraclitus-collatz-second-spill-two-colors-exact-formal-height-cost.md).
+
+On the full width-83 emitted population, a verdict permutation prices an unchanged rejection set. A first-use fee on the ternary register makes the order with both dyadic gates first optimal at an exact threshold. Conditional ordering retains the odd-count label; it does not change which leaf passes. [Exact order census](https://github.com/eliottcassidy2000/math/blob/1d7c1792d946d31dced7319abe6b4e31f5e3007b/research/heraclitus-collatz-full-width83-optimal-coarse-gate-orders.md).
