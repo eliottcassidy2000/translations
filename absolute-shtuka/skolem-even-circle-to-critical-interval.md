@@ -1,0 +1,3 @@
+# Even Laurent phases ↔ interval critical values
+
+For inversion-symmetric rank-one support, the map u=(w+w⁻¹)/2 sends the unit circle onto [-1,1] and preserves the minimum exactly. The reciprocal discriminant is a product of two endpoint factors and a squared interior discriminant, yielding the smaller degree bound 2DE. Keep the symmetry hypothesis and eventual-stability input. A cosine value cannot reconstruct the orbit phase, and a generic real-on-circle form can have sine terms. [Source comparison and proof](https://github.com/eliottcassidy2000/math/blob/356757a203530e2f253cc3c3342508ab509559a0/research/heraclitus-skolem-even-rank-one-discriminant-half-degree.md).
