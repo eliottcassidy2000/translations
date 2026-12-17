@@ -1,0 +1,3 @@
+# 31# parity wall ↔ one exact interleaved time-period read
+
+Read the full cyclic gap parity at spatial stride 32,768. Two sampled folds land at the first recurrent row. The sampled time-period and global divisor bound force 65,536(2^1620−1), in both the tail and the whole row. Starting at the same spatial address and retaining both the step size and the true prefix hypotheses are essential. This is not an inverse reconstructing all discarded gaps, or a transfer to the true primes. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/394e510203966c24a42366663c89ec4e713d8dab/research/heraclitus-gilbreath-31-primorial-exact-maximal-time-period.md).
