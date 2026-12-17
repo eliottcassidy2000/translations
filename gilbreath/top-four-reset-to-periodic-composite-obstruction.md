@@ -1,0 +1,3 @@
+# Top-four reset choices to eventual periodicity
+
+At the fourth endpoint, the reflected strict-prefix update has an exceptional leading zero region. The finite local screen peels the genuine branch components down to cycles; the apparent binary branch instead yields a fixed-length profile after stripping zeros. Its five-entry graph has no infinite path, and smaller profiles are periodic. This yields the arithmetic composite obstruction from any complete seed, not a conclusion about the true next primes or endpoints farther inside the interval. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/475d179cce6b46a3b0c4f77a6e243c02163fedf5/research/heraclitus_gilbreath_top_four_complete_reset_rails_periodic.md).
