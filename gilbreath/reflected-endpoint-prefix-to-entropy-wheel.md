@@ -1,0 +1,5 @@
+# Reflected endpoint prefix → prime wheel → binary entropy
+
+The four marked phases of the quarter-turn tape interlace reversibly with a quadratic in fine time k, keeping the labels via k mod 4. Modulo a good prime p, project k onto its orbit under k↦−3−k. The orbit is equivalent to the forbidden start residue: distinct orbits have distinct images, but one cannot recover which of two reflected indices was used without the time mark. The prefix therefore sees min(K,(p−1)/2) orbits and one more iff K≥p−1.
+
+Keep the prime labels and the Chinese remainder theorem glues the exact survivor set modulo their product. Forgetting the actual start and keeping only normalized log-survival cost gives the binary-entropy curve, which is not invertible. This yields an unconditional count upper bound for actual prime endpoints but does not imply primality of wheel survivors, consecutivity or Gilbreath's wall. [Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/e3be7732925e898c421abf471cf621c250be921b/research/heraclitus-gilbreath-quarter-turn-reflection-entropy-curve.md).
