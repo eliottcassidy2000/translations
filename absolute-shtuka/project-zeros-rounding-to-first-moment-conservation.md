@@ -1,0 +1,5 @@
+# A phase minimizer ↔ zero drift, with the Project Zeros first moment
+
+On a finite family of clipped Archimedean scalar distributions, choose a common shifted integer grid at the fixed scale Q=p^e. This converts an aggregate metric budget into an exact scalar constraint: every phase minimizing total squared rounding loss has zero integrated signed error. The forward map uses the phase derivative; its downward jumps at atom boundaries cannot support a minimum. The reverse implication is only stationarity in a phase interval, not global optimality. Compare energies over intervals if exact minimization is required.
+
+The original Project Zeros operator carries the conserved sum of first moments to the output and transports known scalar shifts by their sum. [Typed declarations, proof, and worked atom example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4d0ee04ca9a73e5a0d87b264b31f307fdbb45380/sources/heraclitus-project-zeros-mean-preserving-optimal-common-phase.md). Phase choice can alter higher moments, and clipping can already have changed the original mean. Neither a matching Frobenius scale across primes nor a global phase selector is constructed.
