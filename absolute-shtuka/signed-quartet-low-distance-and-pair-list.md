@@ -1,0 +1,5 @@
+# Signed quartets ↔ pair arrays modulo vertex gauges → one-pair lists
+
+The full signed quartet register is exactly the differences of three matching sums on each quartet. Its linear kernel consists of vertex gauges, so it is reversible on rational pair arrays modulo those gauges. Actual local trees occupy a smaller subset. As a result the two smallest nonzero linear distances give genuine named-tree distance gaps only once examples are realized by actual pair or triple collisions.
+
+In the window 2t+e below the second distance, a corrupted report has candidates on one affine pair line, not arbitrary unrelated trees. Keeping the name of the ambiguous pair identifies the part of the tree still missing; merely keeping the list size does not. Each retained quartet that contains that pair distinguishes every possible depth on the line. Counting these matches gives the exact list-size bound. [Proof, actual p-adic examples, and the six-mark exception](https://github.com/eliottcassidy2000/math/blob/af9a8f1c0e38c21695621e1b6b2d6318877a9a2b/research/heraclitus-signed-quartet-code-second-distance.md). This is local fault analysis, not global arithmetic descent.
