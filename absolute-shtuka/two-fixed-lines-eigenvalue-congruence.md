@@ -1,0 +1,5 @@
+# Two fixed lines ↔ a congruence between integral eigenvalues
+
+Normalize two primitive rational lines to (1,0) and (x,N), with gcd(x,N)=1. Fixing both lines is exactly equivalent to the integer carrier with diagonal entries a,b and upper-right entry x(b−a)/N, so reconstructing the carrier from its two eigenvalues is reversible precisely when a≡b mod N. The determinant squareclass remembers only ab modulo squares, not the eigenvalue factorization.
+
+For a carrier that must remain invertible modulo N, the determinant mark is realizable iff it is a unit square modulo N. Exact squarefree determinant is stricter: a signed divisor pair must meet the congruence. Class 11 at bracket 7 passes the squareclass condition, but determinant 11 is impossible and 44 is attainable. If singular reduction is allowed, the local valuation tariff is exact; its minima need not be globally simultaneous under the same fixed marks. [Full proof and height bounds](https://github.com/eliottcassidy2000/math/blob/47a5fe512632362c9e0b7162437e4bb3b88a2beb/research/heraclitus-witt-two-fixed-lines-squareclass-height.md). This is a marked stabilizer calculation, not absolute-shtuka descent.
