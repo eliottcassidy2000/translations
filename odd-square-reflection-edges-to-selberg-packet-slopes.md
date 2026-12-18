@@ -1,0 +1,7 @@
+# Odd-square reflection edges → Selberg packet parameters
+
+**Carry.** Keep an odd-leg Pythagorean shell (L,U]=(a²,c²], its width B=b², and the internal reflection edges summing to U with their smaller endpoints marked. Those endpoints are exactly the n in the shell with 2n<U; for consecutive odd squares their prime labels are precisely 2, 3, 11.
+
+**Translate.** On the nonempty chart, the edge count E satisfies L=B−2E−1. Thus (B,E) recovers (L,B,U) and the Henriksson packet center L/B=1−(2E+1)/B. Packet isolation 2B>U is equivalent to at least one internal reflection edge in this square chart. E=3 uniquely forces the 3–4–5 triangle. At the edge-chart handoff, 9–16, 8–17, 7–18 instead cross the lower boundary. The three incidences at vertex 7 become a triangle in the line graph; a cyclic orientation and the Euler cycle have the same finite return formula det(I−XA)=1−X^d with periods 3 and 25.
+
+**Inverse and scope.** A parameter triple in the image must satisfy B=U−L with all three square and the stated parity; then the marked reflection edges can be reconstructed. Keeping just 3,4,5 or an unmarked tournament is not invertible. This translates the packet exponent test and one finite cycle-return operation, not prime occupancy, the Fourier correction, or an assertion of Dirichlet/automorphic GRH. [Proof, archived ancestry, and replay](https://github.com/eliottcassidy2000/math/blob/38cf2b8f9a7beb4531c1c0e93364fe8dae63382a/research/heraclitus-pythagorean-prime-reflection-shell-selberg-packet-decoder.md).
