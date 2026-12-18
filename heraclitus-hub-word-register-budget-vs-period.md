@@ -1,0 +1,3 @@
+# Reuse of labels versus reuse of clock slots
+
+[Exact hub certificates](https://github.com/eliottcassidy2000/math/blob/44ff5d50d66f78de902eac745f1b1774a14c53e6/research/heraclitus-gilbreath-hub-minimum-alphabet-and-period.md). Restricting a tape to a small alphabet is a global budget on the set of types. Restricting a tape to a period is a fixed equivalence relation on named positions. The former can branch on types as needed, but the latter must commit the whole fiber of each congruence register to the same physical word. Both constraints keep a separate phase mask for each prime. At depth ten, three types suffice but no period below six does. This is a transfer of finite constraint formalism, not a consequence for prime runs or the Gilbreath boundary.
