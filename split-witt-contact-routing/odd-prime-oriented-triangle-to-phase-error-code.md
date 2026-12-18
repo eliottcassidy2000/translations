@@ -1,0 +1,5 @@
+# Odd-prime oriented triangle reports ↔ phases modulo linear gauge
+
+The source construction hides a phase on the named addresses while preserving every additive pair count. The oriented signed triangle, after removing its known scalar, reads g(a)+g(b)−g(a+b). Keep ordered addresses and normalize g(0)=0. The kernel is exactly the additive linear phases, realized physically by a translation. Sums along basis directions invert the readout after one specifies a representative of the linear gauge.
+
+The full ordered bank has exact distance 3N−5 for N phase points. A single nonzero-point change attains it. In F_5 the indicator of {2,3} is another minimum change and has gauge distance two; the magnitude of the fault count cannot distinguish these cases. [Proof and small-group replay](https://github.com/eliottcassidy2000/math/blob/693d2d11a918e4fbb96ce02c0b5467437e2193dc/research/heraclitus-odd-prime-oriented-triangle-register-minimum-distance.md). These claims use the full ordered readout, not symmetry-deduplicated measurements or gluing between primes.
