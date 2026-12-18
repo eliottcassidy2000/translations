@@ -1,0 +1,5 @@
+# Two-hole parity face → Walsh classes → four-row plane
+
+A partial parity-face code with pairwise distance at least four leaves designated uncovered rows. On a proper coordinate character with t names, open neighborhoods multiply each sign by d−2t, so the hole moments are determined by the signed center moments. For balanced holes, orienting a correlated pair identifies four discrepancy rows. These rows form a binary affine plane and every coordinate restricts nontrivially.
+
+On that named plane, equality of the linear parts of two outside coordinates is equivalent to nonzero correlation of their original columns: their pair and fourth moments differ by 8 exactly in that case, while equal admissible moment values are forced to be zero. This recovers the outside correlation partition, not the entire code or the periods of its phases. Pairwise orthogonality gives no plane to start with. The conclusion is the even two-/three-class restriction, not a general completion theorem. [Proof and d=16 endpoint](https://github.com/eliottcassidy2000/math/blob/4b5b565dded6e682d8ed1265a3d171b9767dc053/research/heraclitus-witt-balanced-two-hole-three-walsh-classes.md).
