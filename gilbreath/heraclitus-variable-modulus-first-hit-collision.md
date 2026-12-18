@@ -1,0 +1,3 @@
+# Full residue triangle ⇏ unsigned first-zero time
+
+[Prime windows and formula](https://github.com/eliottcassidy2000/math/blob/ea90fdaca819654aa61fd224f80562f97a08556a/research/heraclitus-gilbreath-unbounded-template-mod33-prime-collision.md). The family moves +m from the second to the sixth half-gap of (3,4,2,3,3,4). The complete unsigned residue triangle modulo m, input multiset and total span coincide. The first left zeros have depths 4 and 3, and the moved destination is outside both cones. The example is realized by consecutive primes at m=33. The prime wheel forbids just two parameter residue classes modulo 3 and 5; that is not an unconditional occurrence theorem. The leading prime-2 boundary is not covered.
