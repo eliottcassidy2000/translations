@@ -1,0 +1,3 @@
+# Run deletion ↔ weighted seam packing
+
+A run’s weight is its length, but its dependency footprint is a single patched gap. Restoring earlier deleted indices aligns the two local charts; an exact parity read replaces any blanket maximum over a ray. [Proof and literal replay](https://github.com/eliottcassidy2000/math/blob/45e32ac15b5ca845de519f6358e81a11282cd025/research/heraclitus-gilbreath-exact-block-seam-12376-omissions.md).
