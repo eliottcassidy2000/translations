@@ -1,0 +1,3 @@
+# Span tags → report-specific mask intersections
+
+Pairwise span conflicts constrain tag coloring. A pairwise-bipartite graph only guarantees some decoding with enough cells. For a budget of two fresh reads with one erasure, require two globally separating sites in each noisy report. A span path forces equal tags at the ends; a prime-realized triple in that common tag has one common separating coordinate. The finite upper constructions use local two-covers rather than graph color alone. [Proof and witnesses](https://github.com/eliottcassidy2000/math/blob/bb5ecaedd10283c92d24a4b5848643e08c4d7c8c/research/heraclitus-gilbreath-width-seven-erasure-span-tag-pareto.md).
