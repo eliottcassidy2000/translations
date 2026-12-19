@@ -1,0 +1,3 @@
+# Doubled cylinder to two signed seam reads
+
+[Detailed proof](https://github.com/eliottcassidy2000/math/blob/dc0b45e1100d09143e34ff7d0ba304f35601d1a0/research/heraclitus-signed-cycle-double-cover-marked-fiber-product.md). Present each physical shore by the height-window polynomial on named boundary ports. At scalar seams the cover is the fiber product along the common binary quotient. At a swapping seam the two sector reads still give every compatible pair, with one optional hidden diagonal order-two class. The port labels and integral torsion matter; determinants or independent abstract copies alone do not retain the map.
