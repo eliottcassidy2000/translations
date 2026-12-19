@@ -1,0 +1,3 @@
+# Matched sparse cooling → cyclic binary feeder
+
+[Proof and phase census](https://github.com/eliottcassidy2000/math/blob/bb311a51b83668a7672c8658bb075c8b976e7bef/research/heraclitus-gilbreath-nondyadic-matched-clock-binary-feeder-period.md). Preserve the boundary phase. The whole capped moving strip at width q cools at the (H−1)-st spaced pulse; the first slot alone attains this. Restricting the first q−1 slots to binary changes the problem to D^(q−1)x=b and gives exact feeder period Pq/d with d=2^v₂(q), P the least dyadic number at least q−1+d. At q=2ʳ+1 all phases have density one half, so one cannot use them to price the unrestricted integer worst case. No prime-word realizability follows.
