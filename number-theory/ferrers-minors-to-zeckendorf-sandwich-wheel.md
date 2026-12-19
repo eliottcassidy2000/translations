@@ -1,0 +1,3 @@
+# Ferrers minors → Zeckendorf addresses → fixed-rank wheel
+
+Interleaving row and column lists encode unit minors. Complementing their stretched positions turns the lists into unique nonadjacent Fibonacci addresses, with minor order determined by digit count. Guarded equal-weight toggles then realize all residues of any fixed wheel without changing that count. Weighted determinants retain more arithmetic than order; same-parity sandwich requests pass the finite wheels but are not asserted to yield infinitely many prime translations. [Proof](https://github.com/eliottcassidy2000/math/blob/8b1270a8ae2a0fd4d5695651825624871f33d97c/research/heraclitus-zeckendorf-ferrers-minors-and-fixed-rank-twin-wheel.md).
