@@ -1,0 +1,3 @@
+# Two marked gluing tests
+
+[Ternary clone proof](https://github.com/eliottcassidy2000/math/blob/cc563cec6153aa371bb5e2215cdd0ad6bb2da940/research/heraclitus-graphic-charge-ternary-clone-stabilization.md): preserve outside legality by realizing each new aggregate charge in the old subset sums. [Ordinary join budget](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c688f2bfb83de973db066b042cd74497c3dc3543/sources/heraclitus-project-zeros-join-tree-overlap-cancellation-budget.md): preserve integral indices by retaining the diagonal intersection quotient discarded under saturation. The common lesson is to keep what crosses the join; these are different mathematical mechanisms, and neither supplies global Frobenius descent.
