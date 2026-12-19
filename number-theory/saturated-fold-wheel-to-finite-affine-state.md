@@ -1,0 +1,7 @@
+# Saturated fold wheel → finite affine min-plus recurrence
+
+**Carrier.** Retain the ordered full signed-box crease word, initial separation d, exact radius, and wheel. For each prime, its signed sumset determines whether a root class survives. Joint survivability on a finite wheel is the separate local tests plus CRT. This forgets the actual prime successor and does not reconstruct prime histories.
+
+**Exact transfer for d=3 and wheel 3·5·7.** At 7, near-capacity words are reduced to counts of the sign pairs ±2, ±3 and ±1: at most three nonzero; at two just two normal or one normal and one double; at three all normal. Together with the 3 and 5 tests, these counters and the radius residue mod 105 give a finite state; per state the least radius quotient dominates the others. Each legal transition replaces q by 2q plus a carry from the two named residues. The original ordered residue word and the list of greedily chosen crease lifts recover the actual minimizing packet, but the minimum alone forgets that word.
+
+**Check.** At five folds the 3/5 wheel allows span 214; the additional 7-wheel requires 268. For all k≥5 the joint minimum is 210·2^(k−4)−152. The finite state is certified by affine lower bounds on every edge and equality witnesses at every state, not by a fit to examples. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a34332ee027f300754a2b2645744fb8a8a8043a3/research/heraclitus-gilbreath-saturated-fold-near-capacity-and-three-wheel-span.md).
