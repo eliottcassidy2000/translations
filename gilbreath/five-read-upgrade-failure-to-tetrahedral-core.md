@@ -1,0 +1,3 @@
+# Five-read upgrade failure → tetrahedral incidence
+
+A two-read optimum and noncontaining four-read optimum recover the outside read and its partner. Missed pairs force the six tetrahedral masks; compatible additional masks cannot alter the optimizers. This translates the smallest abstract nonnesting case exactly, not any particular larger prime-window bank. [Proof](https://github.com/eliottcassidy2000/math/blob/8f392f3b22e756f442051c0363629cf4609deb34/research/heraclitus-five-read-multicover-obstruction-classification.md).
