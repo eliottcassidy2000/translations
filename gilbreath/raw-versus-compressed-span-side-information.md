@@ -1,0 +1,3 @@
+# Raw versus compressed span at a partial-information tag encoder
+
+The decoder trusts the full parity word, but a binary tag encoder may inspect only specified positions. Raw half-span equals twice compressed span plus the odd-gap count. Hence the two spans carry different side information if encoder parity access is restricted. At two fresh reads allowing an erasure, one selected parity position suffices with raw span, versus two with compressed span. [Exact wheel certificate](https://github.com/eliottcassidy2000/math/blob/e0f7c6295effab97682bc9ca006cf43e0c8e735b/research/heraclitus-gilbreath-erasure-span-tag-minimum-parity-mask.md).
