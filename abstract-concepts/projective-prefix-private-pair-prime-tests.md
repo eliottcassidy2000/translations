@@ -1,0 +1,3 @@
+# Projective split ↔ prime test’s private witness
+
+The first digit in a projective p-adic chart turns each collision into a forbidden original rank-two basis. An irredundant failing family needs each prime to own a pair rejected nowhere else in that family. The smallest mandatory prime consumes at least B slots, and all other mandatory small primes can share its consumed slots while using only one new pair each. [Exact formula, construction, and scope](https://github.com/eliottcassidy2000/math/blob/96cc3292704209c1c11cb7148fb10ea3469f4474/research/heraclitus-rank-two-prescribed-small-prime-obstruction.md).
