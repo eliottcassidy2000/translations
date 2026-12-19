@@ -1,0 +1,3 @@
+# A powerful-block exception as a marked quadratic twist
+
+[Detailed translation](https://github.com/eliottcassidy2000/math/blob/ad1ca85b0366abc3b4f44012d3a5108934dfb60a/research/heraclitus-erdos-367-935-congruent-twist-exception-count.md). A triple's singleton and high odd-prime registers multiply to the squarefree twist D. The curve point remembers the start via x/D−1; arbitrary integral points need not come from triples. Adjacent windows add a separate hitting constraint: each triple must have a high odd-prime witness along a fixed-fraction exceptional sequence. Scope: unconditional counting and necessary restrictions, not a full proof of #367 or #935.
