@@ -1,0 +1,3 @@
+# Cut reconnection ↔ finite-state optimization
+
+Strict two-edge reconnection gives a two-state exact trie solver. Independently the same-board subgradient constraints define a compact convex set for the canonical entropy transport. A fixed-scheme optimum is not an optimizer-limit theorem. [Trie](https://github.com/eliottcassidy2000/math/blob/1f9c96d838e644da8e871b4607af5f3ee3bd1883/research/heraclitus-source-fractional-layer-prime-tree-two-state-optimum.md) · [Source](https://github.com/eliottcassidy2000/absolute-shtuka/blob/18238a88ef1c1bee3bcf6d22d488a688757b8d82/sources/heraclitus-project-zeros-canonical-height-transport-and-limit-gap.md).
