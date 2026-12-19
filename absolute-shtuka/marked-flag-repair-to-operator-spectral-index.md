@@ -1,0 +1,3 @@
+# Ordinary flag repair → primary separation → scalar-return descent
+
+For a marked operator-stable lattice require named primary spaces to split. The projection defect factors the least repair index from the within-primary flag costs. For two scalar blocks the defect is exactly the mod-gap image of the cross block. In a finite unramified semilinear situation with scalar fixed-eigenvalue return blocks, trace-one descent preserves the optimal intra-block sections. [Proof](https://github.com/eliottcassidy2000/math/blob/21ee1aa43f3ff8082630b2fe62b72166cd15a5c9/research/heraclitus-absolute-shtuka-operator-compatible-flag-repair-spectral-index.md). A global comparison map is not constructed.
