@@ -1,0 +1,3 @@
+# Labelled rank → exact fixed-column index
+
+Project every candidate onto its own membership atom. Rational independence is exactly finite index cost; reduction mod the uniformizer detects zero-cost choices. The fixed subset cost is the index in its saturation; minimum valuation pivoting recovers a nested list from the original DVR menu. A global determinant gcd can forget the chosen columns and need not be attained by a single global subset. [Worked example](https://github.com/eliottcassidy2000/math/blob/0f68afab478c104d24640130697a0338fe9afab1/research/heraclitus-absolute-shtuka-prescribed-flag-lifts-nested-smith-budget.md).
