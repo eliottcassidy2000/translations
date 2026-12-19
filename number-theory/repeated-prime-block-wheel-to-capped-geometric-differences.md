@@ -1,0 +1,7 @@
+# Repeated prime-block wheel → capped geometric difference triangle
+
+Take L equal gaps per block, p=L+3 prime, and let W be the primorial through L+1. Retain both shared endpoints and the absolute normalized steps c_i=b_i/W. Modulo p the endpoint ratios can be −2 or −1/2 for nonzero steps. Ratios alone do not pin magnitudes.
+
+When 0<c_i<p/2, an orientation switch would require adjacent steps to sum to p. Thus up to reversal, c_(i+1)=p−2c_i exactly, and its signed deviation from p/3 is multiplied by −2. Conversely these integer orbits under the cap, or their reversals, lift uniquely to the mod-p endpoint word once the orientation is chosen (and lift modulo the other wheel primes by choosing any nonzero starting residue). After one absolute-difference row the values double along the row; every further row is a shortened copy, up to reversal. Dyadic replication transports this to depths rL.
+
+Without the cap, orientation changes survive and the geometric conclusion fails. At p=19 the steps (8,11,4,34) pass mod 19 but produce depth-three value 19, unlike every capped packet. The wheel result is sharp locally, but does not give actual next primes. [Full cutoff, proof and replay](https://github.com/eliottcassidy2000/math/blob/3a217ef96ee27b552bdbae662b4d8c171fd213a1/research/heraclitus-gilbreath-repeated-prime-blocks-sharp-height-cutoff.md); [uncapped witness](https://github.com/eliottcassidy2000/math/blob/8d0ef6f11bd1dbf3d637e8fdd3c9a3d87020edf9/research/gilbreath-repeated-block-third-depth-wheel-sign-table.md).
