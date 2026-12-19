@@ -1,0 +1,3 @@
+# Solid pairings → sieved binary norm overlaps
+
+A two-pair tetrahedral slice leaves a sum of two triangular numbers, equivalently a square norm. A single lifted center has relative density Θ(1/√log P). Two different centers impose distinct linear norm forms on the same progression except for an explicit coincident-root case. Averaging the divisor correction proves overlaps of relative size O(1/log P); a square-root-logarithmic bank then covers positive density. [Proof and limitations](https://github.com/eliottcassidy2000/math/blob/ccc852a0419d8db0cf474af4d7f12b858f305763/research/heraclitus-pollock-five-solid-center-bank-sharp-density.md).
