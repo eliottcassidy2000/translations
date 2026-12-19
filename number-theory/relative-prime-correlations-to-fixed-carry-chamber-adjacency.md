@@ -1,0 +1,3 @@
+# Relative prime correlations → fixed carry-phase adjacency
+
+Averaged two-translate Hardy–Littlewood asymptotics plus the first tuple moment imply irrational phase equidistribution by van der Corput and periodic approximation to the singular series. Previously marked CRT omissions then make prescribed prime configurations consecutive in every fixed phase chamber, conditional on those hypotheses. This gives no growing-depth bound or connection to the anchor at 2. [Proof](https://github.com/eliottcassidy2000/math/blob/49141786acbdcdd5e2bf4c9afeac1ab728877797/research/heraclitus-gilbreath-relative-prime-correlation-and-actual-adjacency.md).
