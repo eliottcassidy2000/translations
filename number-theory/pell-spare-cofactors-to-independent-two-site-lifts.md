@@ -1,0 +1,3 @@
+# Pell phases → independent cofactor lifts
+
+Two nonsingular local roots at different primes can be lifted to any prescribed depths. Their prime-to-residue periods must be compatible too, not just the prime-power moduli. In the quintic adjacent-site example periods 16 and 10 share one parity bit and both roots are odd. CRT therefore buys cofactor mass on both sides at cost proportional to the product of the two precisions. [Full proof](https://github.com/eliottcassidy2000/math/blob/e2da881f60b2caf9077f96bf480387d6ca580501/research/heraclitus-erdos367-quintic-two-site-independent-logarithmic-gain.md).
