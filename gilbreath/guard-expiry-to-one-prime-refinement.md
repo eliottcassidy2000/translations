@@ -1,0 +1,3 @@
+# Guard expiry → forced residue deletion
+
+At the first failed mark b of an old prime guard wheel, a delayed one-prime lift preserving all accepted marks is possible only with new phase −b mod p. This is reversible by CRT if no accepted site shares the doomed residue. On an even-offset tape, the next deletion cannot occur until b+2p. This reduces all-prime optimization to a finite test around the next failure of the delete-only-b tape. [Replay](https://github.com/eliottcassidy2000/math/blob/e2b9733b501bd736faa6e106ef59c64351026f12/research/heraclitus-gilbreath-expired-wheel-single-prime-refinement.md). Choosing the same modulus earlier can give a different phase; the transfer does not identify the next genuine prime.
