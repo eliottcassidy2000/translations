@@ -1,0 +1,3 @@
+# Twice-prime kernel to one marked Pell index
+
+[Classification](https://github.com/eliottcassidy2000/math/blob/ca2a1942ce7283a8499fe1877e4c979b38d18002/research/heraclitus-erdos935-twice-prime-kernel-one-remaining-pell-rail.md) and [index roughness](https://github.com/eliottcassidy2000/math/blob/cb3dc9e231e116806451dd713d5a3182e34f3ce4/research/heraclitus-erdos935-pell-companion-index-roughness.md). The three slots admit different squareclass allocations. Coprime companion factors close the odd starts; a marked integral point on a conductor-128 curve closes the reverse even rail. The forward rail retains the moving prime condition despite the fixed-divisor finiteness theorem.
