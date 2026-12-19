@@ -1,0 +1,5 @@
+# Periodic arithmetic readout → deterministic tower state
+
+**Carrier:** shortcut orbit, fixed modulus M, and a single step map on the readout states. For a positive odd a and nonzero odd b in the odd branch (an+b)/2, let d be the part of gcd(M,|b|) coprime to 2a. The coarsening is the orbit of n mod d under multiplication by a; both branches act by 2⁻¹ on these orbits. Every deterministic eventually M-periodic readout factors through this state. The map is exact; its inverse is generally multivalued and loses integer height, branch and first-hit information.
+
+**Obstruction:** at b=±1 the factor is a single point. If the state is a group isomorphism type and the step is actual Aut, a fixed bank of residue marks cannot carry a nonconstant tower. This does not rule out dynamically growing precision, nonperiodic marks or variable iteration. [Proof and independent finite replay](https://github.com/eliottcassidy2000/math/blob/fa0cfc5cbdcc9317dda254a0d24fda87caaede4e/research/heraclitus-collatz-maximal-periodic-deterministic-factor.md).
