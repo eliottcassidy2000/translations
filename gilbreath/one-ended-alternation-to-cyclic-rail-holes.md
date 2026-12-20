@@ -1,0 +1,3 @@
+# One-ended alternating transport → cyclic rail holes
+
+[Exact proof](https://github.com/eliottcassidy2000/math/blob/bfbba9f853c047dbfda58e1f7a1ea6d01326d30c/research/heraclitus-gilbreath-one-ended-alternating-wheel-cost-sharp-scale.md). The half-gap word (b+ε,a,b,…,a) gives two named progressions of m marks plus one endpoint sentinel. Modulo p not dividing a+b, divide by their common step to read two equal cyclic intervals. Admissibility is equivalent to a common hole surviving the sentinel, not just each interval missing a residue. For divisible wheels keep the three marked residues. The exact finite map yields sharply exponential least period sum and primorial witnesses through m=200. No inverse from admissibility to consecutive-prime occurrence.
