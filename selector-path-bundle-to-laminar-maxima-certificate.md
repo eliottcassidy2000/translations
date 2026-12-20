@@ -1,0 +1,5 @@
+# Selector path bundles → sharp laminar certificate
+
+Collapse each internally disjoint path to its total gain and minimum edge price, preserving the ordering for noncommutative gain conventions where applicable. In the proportional-prices model over DVR quotients, a chosen terminal difference maps to one branch of the residue partition tree. The mass of its class is the saved cost, and an independent choice is permitted to maximize each separate layer.
+
+The laminar model remembers only totals, prices and agreement classes, not the location of a moved edge within a path. A terminal difference can be lifted back to consistent potentials by placing each path residual on a cheapest edge. The all-depth worst ratio is 4/3; at most three terminal witnesses yield a certificate simultaneously at all layer prices. [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e47e79f8202e248546c8def19251913ba8288770/research/heraclitus-project11-sharp-all-depth-bundle-four-thirds.md). No inverse to general graph hosts or to the Lean descent problem is asserted.
