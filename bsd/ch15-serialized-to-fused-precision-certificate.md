@@ -1,0 +1,11 @@
+# Chapter 15: serial marker certificate ↔ fused ideal certificate
+
+[Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/454fcaa16982cbea5543211d067387c8136446a8/research/heraclitus-bsd-ch15-fused-kernel-certificate-one-precision-charge.md) · [primary manuscript, Lemmas 15.7–15.9](https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L61300-L61460).
+
+**Carrier.** At a fixed good prime use the ordinary local bracket f, two marked diagonals u,v, and reduction mod q^D. The unpowered field marker belongs to (q,f,u,v^q). The common auxiliary form belongs to (q,Phi_q)^r after either the original rectangle or the cheaper simplex certification.
+
+**Operation.** In the serial representation first power the field marker, compare this to the auxiliary form, then reduce. In the fused representation substitute the unpowered ideal into the auxiliary ideal before taking any powers. One surviving-term rectangle with upper corner (D−1,A−1,B−1,floor((C−1)/q)) suffices. Surpassing its corner total gives membership in the same powered bracket/diagonal ideal mod q^D. There is no second precision charge.
+
+**What transfers.** The auxiliary height, prime set, and ordinary kernel target are unchanged. Using the source's strict exponent margin, the local ordinary certificate needs blocks of length ceil(bnq/10). Reapplying the manuscript’s transfer to the direct block, with its fixed width cost absorbed before taking the limit, would give tenfold leading reciprocal-prime credit. [Riemann’s serial improvement](https://github.com/eliottcassidy2000/math/blob/b4a4ef481f385ae71d0db38716f5e44f5c342b88/research/riemann-bsd-shorten-block-prime-credit.md) achieves seven without changing the transfer stage, and [the anisotropic weight](https://github.com/eliottcassidy2000/math/blob/072d956c0dfd803b8c34291515c4725b87fc2cae/research/euler-bsd-anisotropic-simplex-cut-optimal-height.md) prices a different auxiliary lattice.
+
+**Failure boundary.** The exact corner can survive one exponent below the cutoff in the formal monomial ring. That is not a claim that it survives on the elliptic curve, or that the stated global point-realization and rank equality are independently established.
