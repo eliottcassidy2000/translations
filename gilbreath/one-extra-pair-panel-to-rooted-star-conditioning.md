@@ -1,0 +1,7 @@
+# One-extra-pair inclusion panel → marked unread graph → exact inverse cost
+
+In the synthetic two-name panel, keep the empty report and all but one singleton. A selection of pair reports is exactly a simple graph of **unread** pairs together with the omitted singleton r; this has an inverse by taking the pair complement and retaining r. Removing the mark r is lossy: leaving the same tree but moving the omitted singleton off its center can change the leading norm.
+
+For an unread-edge target, the inverse row is described by an unsigned incidence equation α_i+α_j=1[ij is the target] on unread edges. Feasibility for all targets forces independent unread columns. With n−1 edges, this means one tree together with possible odd unicycles. The conversion preserves all feasible inverse rows once the deletion rate and r are supplied. Optimizing their absolute coefficient sums is a further operation, not a mere rank test.
+
+[Exact uniform result](https://github.com/eliottcassidy2000/math/blob/a1549585c24590783b17d854dddd465fc0b97054/research/heraclitus-gilbreath-one-extra-pair-uniform-spanning-star.md): above the sufficient cutoff n≥65 the rooted spanning star uniquely minimizes the adversarial sup-norm inverse for every 0<p<1. A triangle bank can share the leading constant without exact equality. This map does not transfer to independent-noise estimates, prime gaps, or the unrestricted Gilbreath wall without additional arguments.
