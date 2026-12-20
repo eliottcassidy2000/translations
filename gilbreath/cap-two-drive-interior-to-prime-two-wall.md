@@ -1,0 +1,3 @@
+# Interior cap-two drive versus the prime-2 wall
+
+[Exact reduction](https://github.com/eliottcassidy2000/math/blob/2bfda903bfb26d663697473cc3facc3d1baaf558/research/heraclitus-gilbreath-cap-two-spike-transport-at-prime-two.md): right-hand 1s reset both relative heat registers. A right-hand 2 toggles an odd-prime interior register only on an even left-parity time; it always toggles the normalized prime-2 register. Thus eventual cap two at start 3 makes the prime-2 column a 1/3 process, and recurrence of 3 is equivalent to recurrence of right-hand 2s. The prerequisite cap and full wall remain unproved.
