@@ -1,0 +1,9 @@
+# Gold32 bias switch → monic moment polynomial → exact rational comparator
+
+**Model and marks.** In the marked three-gate comparison-cube picture, a coordinate is fixed with probability q∈(0,1), each value equally likely. The mean reward at pair distance d is g_q(d)=E|S_d| for the lazy walk with step probabilities q/2, 1−q, q/2. The direction of local concavity at d=j+1 is given by p_j−p_(j+1), where p_j is its return probability. Keep the odd index as a mark: even comparisons do not switch.
+
+**Exactly invertible coordinate.** Put x=2(1−q)/q, with inverse q=2/(2+x). The return comparison has the sign of the monic integer polynomial J_n(x)=E[(1−U)(x+2U)^n], U=cos(Θ). For odd n≥3 the threshold is its unique positive root, strictly between zero and one. Thus q_n is irrational; at prime odd n its algebraic degree is n. This is an algebraic encoding of the switch, not a theorem that every three-gate optimum crosses only at these switches.
+
+**Integer reading.** For rational q=a/b, use the central coefficients of (az+2(b−a)+a/z)^n to compare the two return probabilities without rounding. The index is retained, and one exact comparison can distinguish nearby rational activities that a Lambert approximation does not. For q=999/1000, the final reversed odd comparison is at 4,939 and the next odd comparison is positive.
+
+**Scope.** [Proof and recurrence](https://github.com/eliottcassidy2000/math/blob/cd6a6309e22b97cad7ec7807cec752b6bf649ec2/research/heraclitus-gold32-bias-polynomial-rational-no-ties.md); [pinned asymptotic inverse](https://github.com/eliottcassidy2000/math/blob/f7a010c12cf5a9fbd3f65f25c46919f4d365399a/research/shannon-gold32-lazy-walk-threshold-two-corrections-lambert-inverse.md). No reverse inference to rational elliptic rank or global BSD follows from the comparison model.
