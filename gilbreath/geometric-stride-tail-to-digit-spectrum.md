@@ -1,0 +1,5 @@
+# Signed stride tail ↔ geometrically weighted digits
+
+For the five-read stride-three chart, summation by parts turns the signed increment tail into the starting potential minus a geometrically weighted future. The first future digit is restricted by the marked lane, while later digits are free on arbitrary odd-residue tapes. The exact scalar image is the corresponding affine copy of a finite-digit attractor, not just the interval between its extrema. A gap in first-level convex hulls prevents interval coverage; closing every such gap suffices by contraction.
+
+For the sum of the two terminal characters the sharp ratio is 1/3, versus 1/2 for a single character. The scalar image need not recover the trajectory: different states can have the same digit, and above coverage overlaps can lose address data. With actual primes only containment is proved. [Pinned full spectrum](https://github.com/eliottcassidy2000/math/blob/2862c106ecba715133dbf68016d9b3ab75267777/research/heraclitus-gilbreath-geometric-weight-stride-spectrum.md).
