@@ -1,0 +1,3 @@
+# Euler label shape, lane parity, and integer heat
+
+[Proof and prime replay](https://github.com/eliottcassidy2000/math/blob/bc89d841ac20fb7d7dd611b9e40fac25d45eaf17/research/heraclitus-gilbreath-two-missed-euler-repeat-shapes.md). At two missing labels, the repeat shape matters: a single tripled label admits exactly the complement of the Euler voltage code; two doubled labels admit all masks. The integer converse fails even on consecutive primes: the same lane mask 102 occurs in a full Euler window that cools and a doubled-repeat window that never cools. Preserve the multiplicities and actual half-gaps to ask about integer cooling.
