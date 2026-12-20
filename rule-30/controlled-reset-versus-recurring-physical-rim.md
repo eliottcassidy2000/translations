@@ -1,0 +1,3 @@
+# From a reset word to a physically recurring cut
+
+A controlled inverse-stack word synchronizes all entering stack registers, not necessarily any physical trajectory. At a marked rim coordinate the projection of the actual one-seed orbit is finite and periodic. [Exact replay](https://github.com/eliottcassidy2000/math/blob/d8a4a3af368850747148fb64f1f0ab0aab223000/research/heraclitus-rule30-physical-eight-nine-ten-rim-resets.md): the last-bit flip of an optimal ten-layer word occurs at offset 30 on one fixed phase mod 2^23. The same orbit has marked eight- and nine-layer witnesses. Neither direction transports this claim to the stationary center.
