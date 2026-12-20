@@ -1,0 +1,5 @@
+# Finite base-five precision → a positive-dimensional set of Pell splits
+
+The sparse-digit construction need not use an unbounded approximation exponent. A fixed w greater than the charged routing exponent (K+2)L_* already gives |ξ−U/V|s=o(1), which is the exact feature needed to preserve the logarithmic split in exponential Pell sizes. Long zero blocks after reduced base-five truncations supply such approximants. Cover counting gives dimension at most 1/w for the digit condition; free digits between sparse blocks give the reverse bound. This is an exact dimension for the approximation class, not for all ratios satisfying the #367 lower bounds. The CRT map from a valid truncation to an actual consecutive Pell pair is constructive, but the size bounds do not provide an inverse digit expansion or settle the #367 upper bound.
+
+[Proof and quantitative boundary](https://github.com/eliottcassidy2000/math/blob/ac856fc6ae92fd1655f44c5846e9dd315e07850e/research/heraclitus-erdos367-irrational-split-positive-hausdorff-dimension.md).
