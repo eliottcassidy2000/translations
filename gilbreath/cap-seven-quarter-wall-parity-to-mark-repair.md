@@ -1,0 +1,9 @@
+# Finite Gilbreath quarter wall → affine fibers and exact mark repair
+
+Start from the admissible 68-gap words on the alphabet {2,6,10,14}, with named CRT phase. For half-gaps g put z=((g−1)/2) mod 2. The parity of the quarter of the integer difference row at depth d≥1 is the adjacent-XOR row D^d z. This is an exact forward map even when the integer values in that row are not known.
+
+**Receipt and reverse map.** A receipt is the ordered pair (CRT phase, full parity row D^d z). Its known finite fiber consists of initial tapes z. Pivot coordinates of the affine span of that fiber recover z uniquely. For these receipts every fiber has rank exactly ceil(log₂ of its cardinality), so a fixed bank chosen after the receipt attains the information lower bound. If coordinates must work before the receipt arrives, the correct model is a minimum hitting set of all colliding pair differences; at depth 67 this changes seven coordinates to eighteen.
+
+**What it loses.** The inverse is only for z in the finite admissible family. Distinct original gap words can agree on the same initial z, and admissible gap words need not occur on primes. Retaining phase does not restore integer heights or prime adjacency. Consequently no conclusion about the prime-2 wall follows.
+
+[Proof and exact depth table](https://github.com/eliottcassidy2000/math/blob/fa24a2a8d489871198e095e109241f95af7b217a/research/heraclitus-gilbreath-68-quarter-wall-fixed-versus-fiber-mark-budget.md). Compare [quarter-wall collisions](https://github.com/eliottcassidy2000/math/blob/a08e5f8b25f04e4ea15017f3add9a6ce17de425d/research/lagrange-gilbreath-68-gap-quarter-wall-parity-switch-ledger.md) and the [Gold32 gate-erasure translation](https://github.com/eliottcassidy2000/translations/blob/f652bf17c93ebfabd31f03435e4a1011a78dbc90/paley/gold32-marked-gate-routing-to-majority-recovery.md): exact recoverability, a fixed read budget, and reconstruction following a known receipt are different notions.
