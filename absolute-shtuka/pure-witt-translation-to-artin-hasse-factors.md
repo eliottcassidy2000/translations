@@ -1,0 +1,3 @@
+# Pure Witt translation → Artin–Hasse factorization
+
+Keep the named Witt digit and coefficient order. The ghost-coordinate logarithm of that pure translation has only p-power terms. Artin–Hasse factorization identifies its coefficients with an integral polynomial recursion on the power probes in the same digit. In any cap, passing to the power coefficients loses no operator; a non-power coefficient is recovered by the recursion. The map does not identify different power caps, preserve unknown Smith precision data automatically, or construct global descent. [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b31e790ef36547ff5ca8726161381d8c32de9ac7/research/heraclitus-project11-artin-hasse-unordered-pure-probe-generation.md).
