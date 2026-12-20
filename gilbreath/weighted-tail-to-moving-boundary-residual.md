@@ -1,0 +1,7 @@
+# Gaussian weighted curvature tail → moving boundary read
+
+**Forward.** Keep the weighted signed tail at the left tangent and the accumulated power-weighted decline from the tangent to each point in the moving collar. Their signed sum is exactly the off-grid tail as long as no atomic switch is crossed. [Crossing expansion and parity](https://github.com/eliottcassidy2000/math/blob/e86f87b610db4832cd5b77508b1ac81797cf886b/research/heraclitus-gilbreath-tangent-signed-tail-unique-zero.md).
+
+**Inverse and lost data.** On the declining smooth branch the sum is strictly increasing, and its inverse at zero gives the crossing. Fixed cell moments, full weighted tangent totals, both the tangent jet and all tail data at and to the right of phase 1/3 do not reconstruct that inverse. [Smooth perturbations preserving those reads](https://github.com/eliottcassidy2000/math/blob/339054e260c94b5b020398b0674f426574e40786/research/heraclitus-gilbreath-finite-moments-hide-tail-crossing.md) change the integrated decline inside the left collar and backfill the finite moments away from it. For fixed p the marked collar is of phase width 1/k and the requisite uniform error is o(k^(−p−2)) for the integrated tests.
+
+**Non-transfer.** A model-free signed parity observable on actual prime data is not a Gaussian curvature tail. To transfer this crossing one would need actual analogues of both weighted tangent totals and boundary-local decline, with the joint error bound above. No such prime estimate is proved here.
