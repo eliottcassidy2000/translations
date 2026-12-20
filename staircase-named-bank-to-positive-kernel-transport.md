@@ -1,0 +1,7 @@
+# Staircase named banks ↔ finite kernel response
+
+**Forward map.** Keep the named sites and the two parities. Encode every sign moment as a principal minor of M. Expanding products of (1+sign)/2 gives inclusion minors of K=(I+M)/2. A rank-one active response in M is the positive tangent wwᵀ/2 of K. Use monotone kernel transport to bound fixed-bank TV, and retain the actual first-order cylinder derivatives to rank banks.
+
+**Inverse and lost marks.** Finite inclusion probabilities recover the sign law by inclusion–exclusion, and conversely, for the same named bank. The trace forgets the sign law, names and parity-resolved geometry; it has no inverse. A ranked individual area determinant likewise cannot recover the ranked score: five-read runner-ups are A{0,2,6}/I{1,3} for the full score and A{0,2,6}/I{1,5} for area. A feedback transcript needs leafwise named banks and compatibility of branch names, not one kernel from one fixed set.
+
+**Pinned proof and next step.** [Finite transport lemma](https://github.com/eliottcassidy2000/math/blob/a3a369e54b9814214cbd94472d2e33dbb5168eea/research/heraclitus-staircase-five-read-fixed-trace-gap.md); [exact fixed optimum, runner-up, and unbounded-gap verification](https://github.com/eliottcassidy2000/math/blob/8c087149596738c2b33f2e3bbdbdd497c7d23734/research/heraclitus-staircase-five-read-fixed-exact.md). The adaptive optimum at five remains a distinct problem. No translation to true prime adjacency is supplied.
