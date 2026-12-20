@@ -1,0 +1,3 @@
+# From marked arrows to the input of a BSD explicit formula
+
+The [local translation](https://github.com/eliottcassidy2000/math/blob/97829b0246df8e6b9a059561871ba5bf77ceda9f/research/heraclitus-paley-four-mark-elliptic-trace-separation.md) converts exterior arc parities (using root-orbit marks if needed) into good-prime Frobenius traces. In the rank manuscript these enter with a triangular prime-power weight. The translation preserves a coefficient, not the height comparison or rational-point construction. Do not replace joint marked data with its triple marginals: the four-way counterexample has point counts 64 and 96.
