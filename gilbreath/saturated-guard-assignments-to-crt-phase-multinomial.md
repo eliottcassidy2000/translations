@@ -1,0 +1,5 @@
+# Saturated guard board ↔ CRT phases
+
+Keep named even hole offsets, marked offsets, target multiplicities, and a named squarefree bank of odd primes plus the fixed parity bit. A safe maximum residue at each small prime gives a head load vector. At primes above half the span the residue map is injective on holes, so labeling each such prime by its assigned hole is equivalent to specifying its CRT residue. When total capacity equals demand, feasible global phases correspond bijectively to a safe maximal head assignment and a permutation of the named tail primes divided by within-hole permutations. Equality of the modulus or of aggregate head load does not imply equality of the phase count: the multinomial depends on each hole's remaining demand. The cheapest two products differ by the last tail prime only, so that bijection gives equal counts at both products.
+
+[Proof and exact count](https://github.com/eliottcassidy2000/math/blob/0e2a4d063aed7c00732dc7f2e0da54e546e46f81/research/heraclitus-gilbreath-robust-guard-minimum-crt-product.md). This marks possible consecutive windows but supplies no joint primality of the surviving marked sites.
