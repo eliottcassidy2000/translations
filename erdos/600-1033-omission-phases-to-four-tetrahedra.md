@@ -1,0 +1,3 @@
+# Shared #600/#1033 omission host → phase slices
+
+The pair of rational shore slopes and the fixed intercept defect D specify the limiting phase torus. The width-two band becomes four tetrahedra in the phase coordinates. The Fourier sum survives only on coinciding vertex phase values, except for two cancelling coincidences. This gives the exact density table, not a reconstruction of a finite optimal graph. The map is restricted to the shared omission host, not the full problem classes. [Exact exception table](https://github.com/eliottcassidy2000/math/blob/5f37ae0e03f26e239af7d86f5e6d4e867ce13645/research/heraclitus-erdos-omission-rational-shore-exception-density.md).
