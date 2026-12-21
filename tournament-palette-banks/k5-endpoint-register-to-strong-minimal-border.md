@@ -1,0 +1,3 @@
+# K5 endpoint marks → a strong host without a larger nonzero border
+
+Above the fixed five-vertex core, the adjusted top coefficient is computed from the public path-parity matrix; strong connectivity itself depends only on the ordered core strongly connected components and the cross arcs. All nonzero endpoint registers achieve the unconstrained minimum with strong host; the adjusted zero register needs one extra public vertex exactly when the chosen core is not strong. The statement neither recovers the whole Hamilton count nor implies a count-coverage theorem. [Census and replay](https://github.com/eliottcassidy2000/math/blob/7bc4298455101eb4b8b34f1ac8caf122e5803d5d/research/heraclitus-chan-pak-k5-endpoint-strong-border-no-nonzero-surcharge.md).
