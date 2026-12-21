@@ -1,0 +1,3 @@
+# Balanced openings and erasure-safe fixed panels
+
+For a five-probe frame hitting each of the 32 prefixes twice, 32 core pairs need two additional distinctions and 320 need one. The legal mask bank contains seven balanced physical frames. None admits four added masks meeting these demands; the original Euler frame admits five. This establishes ten for the balanced-frame architecture, but only 8–10 without the frame restriction. [Proof and puncture check](https://github.com/eliottcassidy2000/math/blob/0cad1122e8d9f535299ee836c730b651f9a47d90/research/heraclitus-chan-pak-k4-balanced-five-no-nine-erasure-bank.md).
