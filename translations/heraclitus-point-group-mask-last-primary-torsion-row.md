@@ -1,0 +1,3 @@
+# Last disagreeing primary torsion row → exact coefficient fields
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/fa148dec469e87012dfd48b57631ec4f5938dad8/research/heraclitus-abelian-point-group-tensors-exact-finite-field-masking.md). Recover Frobenius cycle structure from fixed counts, split their prime valuations, and compare the corresponding primary torsion rows. Away from the coefficient characteristic, the field masks a difference exactly when its first sampled high row has passed the last disagreeing row (with the odd-power dyadic exception). In the coefficient characteristic, the augmentation graded Hilbert polynomial retains the primary group. Exact isomorphism, not wire rate.
