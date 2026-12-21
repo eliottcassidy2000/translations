@@ -1,0 +1,3 @@
+# Vacancy polynomial → marked dyadic block writer
+
+Use a transitive carrier of order m, one backedge cone, j−2 universal sources, and a second cone. For m≥j+b the result is congruent to 1+2^j(3^m−1)/2 modulo 2^(j+b). Odd/even m realize digits 1 or 0 modulo four, respectively; one shifted gadget repairs the missing three-class and at most two blocks write any digit. The forward map is an exact finite construction; high bits are not read back, so it does not invert the exact Hamilton spectrum. A source-padded final cone preserves the written block and makes the tournament strong. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/3be44be9758facbbaeb733f2375d584572b8c710/research/heraclitus-chan-pak-dyadic-block-compiler-log-saving.md).
