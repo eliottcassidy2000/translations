@@ -1,0 +1,3 @@
+# Roth accuracy → exact square-clock displacement
+
+Given a degree d and source dimension n=K(t+1)^2+2, first scale the full n by the target square-shift factor F, then choose the least t on the same grid with dimension at least nF. This preserves the square clock shift exactly. Rounding the smooth accuracy multiplier first can miss by a tick on infinitely many marks, since it scales K(t+1)^2 but not the +2. The result is an exact source-cutoff comparison, not the construction of a new arithmetic object. [Original declarations and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/820dc84747d7649a3508702e07e5c9df01a7a402/research/heraclitus-project11-roth-square-resonance-exact-rounding.md).
