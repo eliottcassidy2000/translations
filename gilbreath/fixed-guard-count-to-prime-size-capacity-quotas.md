@@ -1,0 +1,3 @@
+# Count constraints → prime-size quotas in a fixed CRT wheel
+
+For a proposed K-guard cover, split the primes at B and sum the j largest safe-class capacities on one side and the K−j largest on the other. If the result misses total weighted demand, exactly j small guards are impossible. For unenumerated large primes use a virtual capacity equal to the weight of one hole, then sort. This keeps allocation across the cut that a global top-K sum loses. The 551-guard raw101 candidate needs 26–68 primes above 4,001 and at most four above 6,007. This is not a converse or a primality certificate. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/7114b710169cfcc6b83060756dc2f2cbe90a5d13/research/heraclitus-gilbreath-raw101-551-guard-prime-size-quotas.md).
