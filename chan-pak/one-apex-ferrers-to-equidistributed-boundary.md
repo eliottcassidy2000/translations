@@ -1,0 +1,3 @@
+# One-apex Ferrers chart → equidistributed smooth-root count
+
+The complete endpoint-gap chart gives marked triples (x,y,z) with a 3N/4-wide score window. In normalized coordinates the marked shift uses the low-bit reversals; J(x)=xR(x)/N+O(log N) isolates them. Freeze residues modulo 2^k, replace the residual terms by bounded shifts, and equidistribute X(y)/2^k with X(y)=y/(1-y/N). Summing the window lengths gives (3/2)N log(3/2)+o(N) marked hits. The map to attained counts is many-to-one, so this becomes an upper bound, not a coverage limit. This is exact asymptotic information in the one-apex class only. [Proof](https://github.com/eliottcassidy2000/math/blob/46ad60328b4d49ebd26e6384fc370dc4cc5666ca/research/heraclitus-chan-pak-one-apex-gap-asymptotic-chart-mass.md).
