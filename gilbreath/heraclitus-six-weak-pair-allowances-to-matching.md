@@ -1,0 +1,5 @@
+# Six weak pair allowances ↔ a capacitated matching
+
+Carrier: the 20 folded row-155 words and their distinct balanced physical XORs. Mark the six weakest pairs, grant each a separate distance-loss allowance, and hold all other pairs at distance 3030. Each nonfree deletion crosses at least two weak pairs, and every exact two-pair choice has at least 127 physical representatives. Below the certified nonweak headroom, convert the allowances to stubs and build a maximum matching joining different shores. Each matched edge gives one removable read; pick different representatives for repeated edges. The translation preserves the optimal savings, not the identities of the masks or the distances of nonweak pairs. An allowance on just one shore is useless even if large. Beyond the certified range the matching upper bound remains valid but a realization can exhaust a physical inventory or harm other pairs.
+
+[Exact result and census](https://github.com/eliottcassidy2000/math/blob/3dfd853c9867c11d2b1a501cfa88a8eea4c29e1b/research/heraclitus-gilbreath-row155-six-named-distance-budgets.md).
