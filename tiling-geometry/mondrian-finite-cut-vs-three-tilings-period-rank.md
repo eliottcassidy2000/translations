@@ -1,0 +1,3 @@
+# Finite Mondrian-style cuts versus a common grid
+
+A finite square–hexagon translation dissection counts displacements. A common infinite grid must preserve each tile's period lattice; the rational span joining the equal-area square, triangle and hexagon requires five generators at minimum, six in a natural alignment. The two counts are not interchangeable. The regular-pentagon direction rank four is a third test, coming from the local rotation also visible at the dodecahedral Petersen seam. [Pinned derivation and source](https://github.com/eliottcassidy2000/math/blob/0ce9f7f614e54efa74204121bf8c1d458dfde5ff/research/heraclitus-mondrian-three-equal-area-period-register-rank-five.md).
