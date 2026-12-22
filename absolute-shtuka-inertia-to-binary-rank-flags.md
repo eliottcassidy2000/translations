@@ -1,3 +1,8 @@
 # Inertia threshold ↔ ordered binary rank flag
 
 Forward exact map: choose independent radicands of the multiquadratic field, record rows (v_p(d_j) mod2) at each marked prime. Reverse: from a full-column-rank binary board with nonzero rows and distinct primes 1 mod4, take the square root of each column product. Basis change is GL_r(F2), not just a permutation of labels. Cutoff chooses rows; subgroup span and character nullspace give the fixed subfield. Equal discriminant and local inertia orders miss the rank profile (two explicit degree-four counterexamples). This links binary row matrices to named arithmetic inertia in the precise source predicate, but does not translate independently labeled tournament tilings into arbitrary inertia. [Exact proof, counts and source](https://github.com/eliottcassidy2000/absolute-shtuka/blob/493d2a01be93fa515d746d1d547896d354543207/research/heraclitus-project03-inertia-above-fixed-discriminant-prime-rank-filtration.md).
+
+
+## Residue-power and decomposition extension
+
+Actual ActsByResiduePower on the algebraic closure forces q=p^a by the interior binomial coefficient test. Its Frobenius coset on the multiquadratic quotient is a times the named Legendre row modulo the inertia coordinate. For complete multipartite Legendre graphs the prime-row XOR on each part determines whether that part is free or rigid; exact Fourier word-sum counts and Gaussian inversion classify all field ranks. The K_(2,2,2) census is 1,11,9,1 at ranks 1 through 4. Local arithmetic result, not global descent. [Source and 157 finite checks](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e138a7870de485d06b1c2c4a2c6a364686d612c4/research/heraclitus-project03-residue-power-gate-and-complete-multipartite-decomposition-census.md).
