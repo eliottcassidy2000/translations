@@ -1,0 +1,2 @@
+# Square-sum Zeckendorf source → strong cyclic two-bin wrapper → one absolute H
+Source count encodes distinct exponents by repeated v2(product−1). Cyclic wrapper makes every source strong while preserving induced original arcs; chosen power-of-two wrapper size is recovered from H bit length. Signed low field and high field recover source H and P. O(log²N) vertices retained, not all new arcs square-sum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb23a591a4f75aa12f54ed6222a5b95953d1f2a0).
