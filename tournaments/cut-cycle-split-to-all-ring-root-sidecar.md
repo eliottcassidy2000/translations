@@ -1,0 +1,2 @@
+# Complete-graph boundary → ring-natural section-price
+Unmarked symmetry forces the normalized cut map with denominator n; at primes dividing n no equivariant section exists. Mark one root and basis e_i−e_r; four orbit types yield free parameters b,d with 2d=0. The star chart corresponds to b=d=0. This exact repair maintains labels; it doesn't establish H invariance on unmarked cycles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da562aa611fbe7f0a51bd1fadeb4e4faebaab54a).
