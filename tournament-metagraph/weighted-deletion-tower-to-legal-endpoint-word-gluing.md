@@ -1,0 +1,3 @@
+# Weighted deletion tower → monomer-trimer language → spanning-tree Smith repair
+
+For the SCC word of singleton and cyclic triangles, weighted face rows are primitive incidence of end-card pair, not arbitrary deletion multisets. Binary start marks read endpoint deletion as ordinary shift; independently reversed end cards reconstruct except for odd alternating words. Gap>=3 excludes that collision. Root loop and spanning tree give an integral inverse minor. [Proof and reconstruction through size26](https://github.com/eliottcassidy2000/each-problem/commit/e1a7522e3395d13eb633cd4dceccebca1d9175bc).
