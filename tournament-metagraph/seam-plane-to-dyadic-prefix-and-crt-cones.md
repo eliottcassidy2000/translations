@@ -1,0 +1,3 @@
+# Tournament seam plane → prefix code → CRT cone
+
+Ported one-arc gadgets act on (H,0,2D). Their normalized matrix gives a dyadic fractional-linear code, with exact ball F(0)+2^v Z2. Order4 has three literal letters partitioning this register; at order5 two suffice. Images over integers are stricter due to odd determinant factors. On each real slope cell, eligible matrices must jointly cover every odd-H residue via adj(B)w=0 mod |det B|. This is a finite certificate for one-step cone descent, not a claim of full Hamilton spectrum. [Proof and exact small-order enumeration](https://github.com/eliottcassidy2000/each-problem/commit/b4e316b7672b5dd6c391af8362c1fb46a19811c8).
