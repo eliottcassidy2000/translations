@@ -1,0 +1,3 @@
+# Primitive abc → projective K4 determinant factor box
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6e0dcf0a2fa7d596752ed7558558bb43ff52b3b2). Three opposite matching products A,B,C satisfy one Plücker relation. Every independent factor split is primitive and realizes a saturated integral rank-two row plane, hence actual primitive columns modulo SL₂(Z). The six minors have product ABC with no added prime. Prime valuation splits are local Ferrers boxes and global effectivity is automatic for this one exterior relation. The affine-potential subclass adds triangle additive relations. The height C/rad(ABC) bound is NOT proved; the exact representation avoids an accidental subfamily restriction.
