@@ -1,0 +1,3 @@
+# First slope contraction → mechanical staircase budget
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/62a174638e1fe4b4f6ab6ad5159f4ac57cd77347). In native accelerated bx+1, surviving linear slopes constrain each prefix valuation total by an irrational Beatty staircase. A positive carry increases in every prefix total; the exact maximizing path is the upper staircase and the minimizing one uses unit increments. This produces an all-word source-payment tariff and an exact phase distribution, preserving the immutable source and checked valuation cylinder. The actual minimum residue of the maximizing word need not lie below the tariff; no convergence is asserted.
