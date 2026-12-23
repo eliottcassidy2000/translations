@@ -1,0 +1,5 @@
+# Carousel arc displacement ↔ binary inverse-doubling register
+
+Exact, reversible on the directed arc support of a labelled regular carousel, not general tournaments. At q=2m+1 use A=P+...+P^m, and over F2 measure A^(2^r), r=1,...,ceil(log2 m). The commuting characteristic-two squaring identity (also the algebra underlying Rule90's dyadic pulses) gives a literal residue mask, whose complement is the bit of the inverse-doubling lift. If M stores these bits, s=-qM mod 2^R in the interval 1..m. For q=2^k+1 transpose is the k-th squaring stage, full orbit period 2k, full register distance two. [Proof and sharp fault budget](https://github.com/eliottcassidy2000/each-problem/commit/16700dd6ea5b8318725b5b5c4fb2f8cad80c5463).
+
+What is not preserved: usual Rule90 has two adjacent spatial shifts, not the whole half-interval; general T is not a single polynomial in P. Nothing here proves a universal Collatz first-return, magic square of squares, or Fermat-prime cutoff. [Original archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S143.md).
