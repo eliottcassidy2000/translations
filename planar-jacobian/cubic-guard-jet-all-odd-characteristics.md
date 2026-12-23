@@ -1,0 +1,2 @@
+# Literal guard states → exact cubic sampling lattice
+The reset-plane orbit gives conceptual four-plane separation modulo every odd prime. Explicit integral basis and 11 maximal minors close the finite radius4 bank, index65536. These are algebraic jet tests, not actual Keller maps or tournament deformations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4920d952a931d3b19cad1172d1b736ea95416cc4).
