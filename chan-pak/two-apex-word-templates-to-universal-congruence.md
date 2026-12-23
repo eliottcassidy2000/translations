@@ -1,0 +1,2 @@
+# Two literal one-apex templates ↔ complementary regular 3-adic phases
+Repeated 01 acts on binary register B↦4B+1, H↦H+B+1. Adding one or two final zeros yields two exponential-linear scalar rays. Their 3-adic quadratic projections each miss one residue but together nonsingular phases cover all. Named index CRT orders are fixed in ascending primes, yielding every local residue at height O(M²), not equality to prescribed count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53991ffc061dcde4b4286bfe872ec361714be42d).
