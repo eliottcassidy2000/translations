@@ -1,0 +1,2 @@
+# Zeckendorf word → strong square-sum tournament
+Encode sentinel and nonadjacent Fibonacci digits via same-terminal six- versus two-seam paths. The native label constraint is preserved; decode H/3 by successive lowest set bit of H/3−1 and exact factor removal. The first missing padding exponent determines the word length. O(log² N) rather than O(log⁴ N) labels. This is an injection, not surjectivity of H. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c870a37af27f6a3378615ed2c4f11095fb47252d).
