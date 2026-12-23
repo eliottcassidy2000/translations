@@ -1,0 +1,3 @@
+# Local fixed-margin zeta → tensor Smith → physical Boolean fiber
+
+[Source](https://github.com/eliottcassidy2000/math/commit/8a87a90e68dec3e74d9b329b64c8207f38154116) → [all-dimension proof](https://github.com/eliottcassidy2000/each-problem/commit/73fb1b4c5a9412def7b2f00340ac19b17f44ab01). Zero-margin differences form the tensor of the two sum-zero lattices. Unimodular sibling splitting supplies exact power-of-two Smith factors, while physical Boolean bounds eliminate high-depth Haar degrees at near-top precision. The penultimate alias atlas is 19 differences, with fully enumerated actual balanced table fibers. This makes a named mixed-cocycle loss checkable without equating it with unrestricted LRC14 residuals.
