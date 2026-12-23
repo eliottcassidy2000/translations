@@ -1,0 +1,7 @@
+# Translation: self-converse tournament → internal pair mixed-degree receiver
+
+[Historical S16 extension](https://github.com/eliottcassidy2000/each-problem/commit/3527e183a1610ff32bf5b530b68c4b363dae243f). Fix anti-involution sigma on 2m vertices. Then H mod4 is fixed at 1. The next bit (H−1)/4 mod2 is parity of sigma-orbits of odd cycles intersecting their images; disjoint pairs cancel against the two-cycle term. At fixed cross-pair arcs its dependence on the m internal-pair orientations has Boolean degree at most m−1.
+
+For the degree-(m−1) coefficient, omit one pair and root its representatives at that pair's first endpoint. Contract all other paired internal arcs to blocks. A 2×2 crossing matrix M_ij[a,b]=[i_(1-a)→j_b] obeys transpose symmetry M_ji=M_ij^T and opposite-corner complement: each is a single-coordinate constraint. A top coefficient counts the ordered block paths whose endpoint constraints leave an odd number of assignments. Constrain the larger index at each internal join, constrain the initial endpoint only at the first pair; exactly one increasing block order survives. Thus unbounded degree is realized.
+
+Lost: full H beyond this bit, isomorphism identity and arbitrary non-self-converse boards. Actual n8 self-converse class counts 82/94 in next-bit classes; balance does not extend the odd-order mod4 theorem.
