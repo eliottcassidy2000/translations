@@ -1,0 +1,2 @@
+# Collatz arithmetic macro-port ↔ typical geometric tariff
+The fixed five-step unit predecessor pair yields distinct binary level endpoints. Polynomial-growth target packing controls their mean and almost-sure branch distance. In Euclidean unit-distance realization the same packing forces exponentially close **nonadjacent** companions at almost every marked endpoint; properness is compatible with crowding at infinity. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/collatz/s140-typical-exponential-stretch-and-crowding.md).
