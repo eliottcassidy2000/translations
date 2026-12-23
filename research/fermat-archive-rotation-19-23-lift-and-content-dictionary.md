@@ -1,0 +1,9 @@
+# Archive turns 19–23: translations from physical carriers to observers
+
+1. [Weighted evaluation gcd](https://github.com/eliottcassidy2000/each-problem/commit/43d5080185c8806f96c2143010081c5e6c63c6e2): ordered path cover Newton coordinates -> integer weighted evaluations. The unitriangular change preserves the ideal; ordinal sum -> product of evaluation registers, then prime-power content is a minimum of factorial-priced coordinate sums.
+2. [Frozen near-join bank](https://github.com/eliottcassidy2000/each-problem/commit/4f9c0a67d388fba113f1f01b4c58c2187a43db8f): a fixed finite collection of dyadic generator rays -> colored partition majorant for arbitrary products. Subpolynomial cardinality does not apply to a growing bank.
+3. [Collatz swaps](https://github.com/eliottcassidy2000/each-problem/commit/74a9e1eef59aaf4f9468583fc9f00eda78d2f5f6): fixed K,L -> affine modular phase translation by unit sumset expansion. Need the native dyadic guard to realize each word; choosing a phase alone does not choose a descent for a given integer.
+4. [Sole exit theorem](https://github.com/eliottcassidy2000/each-problem/commit/0951702364bb70e2e882dbdccb095a0b5c69e66f): backward junction count -> complementary first SCC tests. Each pair of shores contributes a real cover; zero deficit forces exactly one exit.
+5. [One-apex reciprocal bank](https://github.com/eliottcassidy2000/each-problem/commit/9eed2b407925914d350d32642bbad1494154a833): phase-multiset-preserving pair swap -> reciprocal differences -> six-mark binary correction. Absolute path count and order cost are not eliminated by that modular identity.
+
+These are explicit translation maps and restrictions; neither the general Chan–Pak nor Collatz conjecture is solved. Compare Cauchy S77's marked sole-exit half-defect and Gauss S106's five-phase reverse comb.
