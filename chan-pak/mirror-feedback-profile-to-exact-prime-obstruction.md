@@ -1,0 +1,2 @@
+# Mirror cyclic wrapper → exact feedback ideal
+Universal prime divisor iff p divides F_A(r) for all integer r. The five-vertex seeds have ideal3^(2M) and all transitive feedback sizes give exact valuation2M; six-vertex switch has ideal1. Gcd-one is not a prime-producing or simultaneous avoidance theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2c5368482e56b9f9aa7ab7294a93874743af013a).
