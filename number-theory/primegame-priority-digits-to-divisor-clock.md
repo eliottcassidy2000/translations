@@ -1,0 +1,3 @@
+# FRACTRAN priority word → exact divisor trial clock
+
+At 5^k7^d13, split k into quotient and remainder by d. Successful full blocks restore the divisor; failure's deterministic suffix restores d−1 and the candidate counter. The actual named rule histogram yields the exact phase cost, and the finite least-prime wheel gives the asymptotic constant. Conway and Guy share the state-bearing part but differ by D(k−1)−1 resets; their cubic coefficient is identical. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/abe79729629093afd14e7d2146e7a20a3e32f2de). The divisor quotient is sufficient for these phase costs, not arbitrary intermediate configurations; selector modulus must retain reachable denominator prime powers.
