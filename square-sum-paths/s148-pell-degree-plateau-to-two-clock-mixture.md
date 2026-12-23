@@ -1,0 +1,2 @@
+# Square-sum birth degree → event clocks → probability mixture
+The two floor roots generate exact first-difference events. Pell is the exact common event, not a near coincidence. Maximal plateau lengths 4t or2s; noncancelled split phases equidistribute. Uniform intervals give atom plus uniform continuous widths, uniform vertices give atom plus linearly increasing density. Neither determines a Hamilton path. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d385502495fd7a6d6036497b0937a0c6a768ff46).
