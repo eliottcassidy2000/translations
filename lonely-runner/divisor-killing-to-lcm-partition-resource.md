@@ -1,0 +1,2 @@
+# Rational-killer menu → lcm partition
+The 2..14 resonance obligations reduce to seven maximal divisors 8..14. Canonical minimax heights with k=1..7 owners: 360360,910,143,72,40,24,14. Primitive two-owner penalty gives2520,143 rather than792,910. The old 143 triple anchor is credited; this extends to all owner budgets and general asymptotic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9b338b4a6981c451e6ce4097156af868cb1d63d).
