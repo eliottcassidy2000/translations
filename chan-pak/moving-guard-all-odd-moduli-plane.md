@@ -1,0 +1,2 @@
+# Two-vertex A/B guard language → odd-ring elementary action
+D C^-1 and D C^-5 restricted to d=0 give invertible 2×2 maps; their quotient squared is E12(-2). An explicit swap gives all lower shears. A maps a primitive pair into arbitrary canonical scalar, filling the nonunit shore and the entire defect-zero plane. All H residues over odd m, full triples precisely union B^j plane. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f175e73a2266a69e05f63ab2d11637e050b414d7).
