@@ -1,0 +1,3 @@
+# Critical affine cover -> directed gcd contact graph
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/04f9960f3eb166c737807f2dc97d5cd259bc0eb7/lonely-runner/erdos-named-02337-s151-critical-affine-cover-endpoint-register.md). Circle bad sets of total measure1 cover iff signed endpoint atomic measure is zero. Right-to-left endpoint matching maps to a determinant congruence with gcd modulus and an exact gcd contact multiplicity. Preserve phase positions; degree balance alone is a coarser necessary condition. Outside finite exceptional clocks, use rational slow/fast strict joint slack and round t to (j+s)/M to get a physical witness. Unequal slopes and wrap are retained; positive formal marginal mass is not sufficient. General LRC open.
