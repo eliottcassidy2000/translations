@@ -1,0 +1,3 @@
+# Staircase bit chart → additive uniform-strip law → actual Hamilton read
+
+[Proof and S20am source audit](https://github.com/eliottcassidy2000/each-problem/commit/9f0f9575f8aac50f9f5d895af9cb176338a138fe). Exact: regroup marked nonpath bits by diagonal strip, each uniform digit 0..2^k−1; Y is their sum, maximum 2^(L+1)−L−2. This forgets site interactions. Native H cannot be computed from Y: at n5 masks 2 and33 have Y=2 but H=5,9. Reverse direction fails on masks2 and3. Reflection quotient pushes forward to mixture with exact fixed coefficient b/(1+b), not a uniform distinct output law. Missing: genuine integer carry relation for H and conditional fixed-board distributions. No claim of decoding all tournaments from an additive scalar.
