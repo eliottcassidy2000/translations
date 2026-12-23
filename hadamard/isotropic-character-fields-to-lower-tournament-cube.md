@@ -1,0 +1,5 @@
+# Isotropic character fields ↔ lower-only tournament tiling cube
+
+[Proof S6015](https://github.com/eliottcassidy2000/each-problem/commit/cf0ef0ec53932d828112e805c2845b7e1bbe7c5d). In dyadic order n=2^m, choose the span R of r disjoint coordinate pairs, r=floor((m−1)/2). R is totally isotropic and R⊂R^perp; its k=2^r character fields can be arranged with alternating parity. A row coset in a later field and earlier column field gives a minimum-size n-entry flip. Omit one rectangle per field boundary to protect the directed frame. All n/2−n/(2k)−k+1 remaining flips commute physically and preserve Gram, diagonal and upper tiling. For a fixed coset chart matrix deformation ↔ bit pattern is bijective.
+
+The transfer to the lower tournament is exact in the fixed directed frame, using opposite transposed lower signs. Forgetting labels or taking Hamiltonian count is not bijective. No claim of high entropy of the count, arbitrary non-dyadic Hadamard order, nor global shtuka. This exemplifies the distinction between a deformation space and its dimension/readout. Pair field boundaries explain the loss from the abstract half-order upper bound.
