@@ -1,0 +1,2 @@
+# C5 capacity ↔ marked Boolean seam
+The exact overlap kernel is a positive sum of subset-count superadditivity gaps. Detect a nonzero gap via the dyadic half-clock before reading all masks. A unique positive mask on a complete binary bank forces an unordered pair (1,2^j); on a truncated bank the two extra boundary cases arise because upper mixed masks have disappeared. This provides a complete sharp-minimum decoder, not merely a scalar-moment test. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/ramsey-c5-capacity/s123-sharp-additive-gluing-defect.md).
