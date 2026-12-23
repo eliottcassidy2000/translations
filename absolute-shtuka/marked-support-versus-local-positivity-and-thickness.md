@@ -1,0 +1,9 @@
+# Translation: retained support, chamber height, and Tate thickness
+
+[S5943 full Artin Gram](https://github.com/eliottcassidy2000/each-problem/commit/a80f84fd9832ad27ac9d77252bb8db40cd11accf) identifies the least principal chart detecting a synthetic negative character, for sufficiently padded regular data, with the minimum support of an isotypic vector. All proper subgroup restrictions can still be genuine, and an explicit A5 profile has every ≤16-point Gram positive but a full negative sector. This generalizes the archived four-point test without mistaking virtual profiles for actual poles.
+
+[S5944 42-adic chamber](https://github.com/eliottcassidy2000/each-problem/commit/2217e10b99c38e45c9d7238fdb6c1496890260c3) gives a complete first height obstruction: exactly four nontrivial residues need M/2+1 denominator at M=42^k, k≥2; all others constructively below M/2. Universal modular support is very different from an absolute short section.
+
+[S5945 Tate fibers](https://github.com/eliottcassidy2000/each-problem/commit/182bcd1b064811a84a363859f244e2d942069c2a) classifies prime-to-p polarized blindness as p² scaling of thickness, same residue root, arbitrary principal unit. A marked p-adic valuation repairs the first missing digit adaptively; unmarked rational p-power torsion may be blind forever because its kernel is the intersection of valuation and logarithmic-unit divisibilities. All coefficient-prime integral lattices determine the split Tate q in the fixed local field.
+
+The precise global targets are therefore still distinct: a positivity mechanism for the FULL isotypic support, a height estimate in the specified real chamber, and compatible arithmetic transport with the actual integral thickness retained. This is a cross-problem structural dictionary, not an implication proving a global arithmetic surface or an open conjecture.
