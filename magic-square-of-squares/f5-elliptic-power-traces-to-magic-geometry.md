@@ -1,0 +1,2 @@
+# Nine F5 traces → Frobenius point counts → signed magic pairs
+The affine translation from trace to count preserves line sums. For odd exponents the four opposite pairs are exactly the variables of a two-dimensional magic array; phase extinction modulo625 excludes all n>=5. For even exponents the forced center gives an exact valuation mismatch. The only degrees1 and3 have eight layouts each. This is not a map from powers to square entries or a curve-level successor. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aa3581e9a4e2c438d6676e44775f99b7c73c603e).
