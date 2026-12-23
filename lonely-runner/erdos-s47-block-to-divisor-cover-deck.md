@@ -1,0 +1,2 @@
+# LRC rational-grid deck ↔ divisor board on consecutive integers
+For k consecutive translated speeds, all sufficiently large q miss iff one of k+2 consecutive owners c-1..c+k is divisible by q. Exact six-cell finite anomaly at 2k+2 through 2k+4. The least strict denominator has logarithmic worst-case growth even while real margin tends to 1/2. The archived component reduction requires a hard-margin qualifier; shape and divisibility alone do not classify tight atoms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1960c9a52a265347b86fcd3440d724a13ca2c93c).
