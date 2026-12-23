@@ -1,0 +1,2 @@
+# Moment dual to frequency-fiber energy
+For each missing label j attach A_j=1_missing·[g(m−1)−g(m)]; signed endpoint jump vector J(t) yields wD=Σ J_jF_j(wt). Budget B=Σ_t||J(t)||_1². Each Fourier frequency sees at most n colliding endpoints. Hence E|wD|²≤C_q²B, C_q=π^-2Σ |sin(πn/q)|n^-3/2. For p0, B≤4V. The translation works for all moment weights, not merely p0. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/690b5de6f26645079702c00dd3f7d14d351e5ce0).
