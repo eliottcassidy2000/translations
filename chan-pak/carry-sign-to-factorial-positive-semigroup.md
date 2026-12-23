@@ -1,0 +1,2 @@
+# Binary carry length → context-stable signed path profile
+For the S161 actual strong pairs, t>=2 gives +2 on the unwrapped H but negative after any finite context of common ordinal sums and at least one triangle wrapper. t=0,1 stays positive. The factorial representation has literal path-partition counts and nonnegative transition coefficients. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d6f1388e3b44b02b46d6b08c2e32e396cb4e8d9c).
