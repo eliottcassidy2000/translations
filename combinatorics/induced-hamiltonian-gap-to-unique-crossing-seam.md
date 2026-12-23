@@ -1,0 +1,2 @@
+# Hamiltonian deletion ↔ unique crossing seam
+Partition at a marked vertex x. Each positive directed S→O arc marks a triangle through x. If there is exactly one, both shores have named Hamiltonian paths through its endpoints, forcing an extra positive odd-cycle collection term at strong order≥6. The induced gap cutoff sharpens to Δ+1 for Δ4,6 and Δ for Δ≥8. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s134-sharp-gain-six-and-kernel-wall.md).
