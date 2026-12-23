@@ -1,0 +1,2 @@
+# Exact AP hole geometry → signed phase → rational maximin
+All strict deleted-core petals are affine tents (early hole) or declining shoulders (tail hole). First directional crossing with the outsider's distance gives all candidate maxima, without scanning any denominator up to outsider height. Pair-sum grid independently confirms exact values; multi-hole extension remains open. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47ebed7ac501b52bc526d026dc36f6ba4164981f).
