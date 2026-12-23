@@ -1,0 +1,3 @@
+# First normalized Burnside pole → physical cyclic module law
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c104eb4f8503c9bce96bd42b59a4f86079a6bca). Source S98's pole 4 has a single-three-cycle support. A rotation supported on exactly three vertices is equivalent to a cyclic triangle module, two rotations per module. Module disjointness gives exact factorial moments, not a Poisson independence assumption. Conditioning one specified module yields a uniform size-(n−2) tournament with one mark; the module-preserving group is C3×Aut(quotient,mark). Thus the coefficient of the first symmetry bank becomes a sharp rare-event asymptotic; arbitrary physical attachment profiles and further poles are not recovered by this translation alone.
