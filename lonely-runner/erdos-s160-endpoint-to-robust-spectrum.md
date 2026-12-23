@@ -1,0 +1,3 @@
+# Safe bridge packet ↔ robust negative spectral density
+
+[Source](https://github.com/eliottcassidy2000/math/commit/e52d9fce9d088efb05467c631d0a22fc8f1dcee8) → [exact transfer](https://github.com/eliottcassidy2000/each-problem/commit/778c5a37051e1846a57178c38bc4e2dc1512b81a). Fourier coefficients of the safe-set indicator from signed endpoint owners give tr(A-A²), and min-max sandwiches danger-minus-one between -A and (n−1)I−nA. This reconstructs Haar-safe mass from robust negative inertia and transports every positive count-dual lower bound into a finite library of Fourier witness directions. It preserves only positive-length support, so a separate boundary machine must handle AP/GW. The F6/F7 realizability question remains open.
