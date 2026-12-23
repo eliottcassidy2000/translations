@@ -1,0 +1,2 @@
+# Mixed literal prefixes → primitive pair orbit → Lie tangent digit compiler
+A and B are actual root-word transports, b parity belongs to the state. The common kernel B^144 plus conjugates supplies both next vector digits independently at primes7,13,19 by prime-powering. All primitive pairs and both parities are attained at arbitrary levels; projection to H gives scalar residues, not absolute integer targets. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/432621dd73db750c7caf2ac00fe9580830249c16).
