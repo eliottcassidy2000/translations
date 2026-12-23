@@ -1,0 +1,9 @@
+# RH translation dictionary: polynomial sign meshes and reciprocal Hankel inertia
+
+Two exact reformulations from the December 8 archive rotation.
+
+* **Sparse integer sign test:** for any fixed λ≥5/4, RH iff A(λn^d)≥λ²A(n^d) at all sufficiently large n for any positive integer d. In particular fourth powers suffice. The proof uses polynomially long same-sign intervals from off-line poles and a mesh with polynomially sublinear gaps; forward sign is conditional on RH. [S5919](https://github.com/eliottcassidy2000/each-problem/commit/90545cb0583e6f5138c3d56cca5c3e0b9143e08d).
+* **Reciprocal moment sign:** set m_j=Σρ [ρ(1−ρ)]^-j, a finite triangular Li combination. RH iff every leading determinant of the unshifted Hankel (m_{2+i+j}) is strictly positive. For complete leading modulus packets, high shifts recover inertia counting distinct nonreal conjugate pairs exactly, with explicit geometric residual bound. [S5917](https://github.com/eliottcassidy2000/each-problem/commit/b479b20cb86e778ba1afe5e0e375416711790a92).
+* **Physical boundary:** a positive aligned λ-clock bank has only one outgoing prime-knot family; all interior coefficients are negative if consecutive weights satisfy the exact inequality. [S5916](https://github.com/eliottcassidy2000/each-problem/commit/f5bcb1a74548137b25f56817ca81b3b453a91492). Two-tap exact minimax phase bound reduces the conditional effective height to 10^8 for λ≥5/4. [S5918](https://github.com/eliottcassidy2000/each-problem/commit/ce4d7558cd58c2fa36573e38b0f5256d3c9ecaea).
+
+These are equivalent or conditional tests, not proofs of their positive direction independent of RH. They distinguish a sparse family of integer signs, an inertia test, and a one-dimensional physical boundary. In particular compactness, finite numerical verification and equal-count tournament analogies do not imply infinite positivity.
