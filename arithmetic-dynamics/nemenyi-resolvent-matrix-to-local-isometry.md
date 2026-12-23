@@ -1,0 +1,5 @@
+# Integral feedback ↔ scalar dilation of a unimodular lattice
+
+For reduced rational feedback a/b and an integral companion C with det C=±1, the norm-unit condition det(bI−aC)=±1 turns the resolvent matrix into Cγ=b V, V∈GL_k(Z). In every p-adic coefficient sup norm, V and V⁻¹ are isometries, so Cγ^t is exact scalar contraction p^(−t v_p b), and Cγ^t Z^k=b^t Z^k. This does not identify the generated number-field order with the image lattice; the latter's Smith factors are all b^t. The former may have growing graded factors.
+
+[Proof and cubic temporal stability](https://github.com/eliottcassidy2000/each-problem/commit/fdd0e091d65d34b8456ea35e29f220df998c7959). [Archived feedback source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session128_triadic_pisot_feedback_20261031/README.md). Compare factorial observers, integral Ferrers conductors and the norm-unit gate; the determinant alone misses the exact coefficient-wise recovery margin.
