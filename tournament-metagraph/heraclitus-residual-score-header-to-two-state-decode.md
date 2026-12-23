@@ -1,0 +1,2 @@
+# Fixed long arc header → direct literal score completion
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/07e33a738c21427db6e2f53d184dcd2a0e84611c). Subtract known wins, then successive prefix cut equations recover adjacent arc from two second-neighbor bits. Two-state chain gives feasible count, sample and arc marginal exact, not regression. With max-plus optimize score-consistent posterior Hamming loss. Distinct from complete graph Bayes counting.
