@@ -1,0 +1,7 @@
+# From order and cover jets to marked readout
+
+- Tree build order → score weights: a labelled linear-extension inversion correction equals triangle deficit, so optimizing triangle count becomes rearrangement. [Each-problem proof](https://github.com/eliottcassidy2000/each-problem/commit/8926ec8cd3b47186254596d8ffd8e7aaef5326da).
+- Slot-cover agreement → integral polynomial roots: two q-slot counts read the same finite packing register at selected evaluations. Monic factorization and odd-cycle factor two force a universal factorial lattice. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3f189e83c59acd52fe182904b615c8aab6a0245a).
+- Determinant → carry word → exact preimage weight: once gap is fixed, each forced carry leaves one free bit, so the marked histogram differs from physical uniform measure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f6056354dec57f4324eedaf3e505443b6e2df3b9).
+
+These translations preserve the explicit mark (tree, slot value, gap). They do not assert that Hamiltonian coverage follows from any projected statistic; the [same-core midpoint obstruction](https://github.com/eliottcassidy2000/each-problem/commit/45c1fed7f2d991585f1dbf502c8fc72f8f4a13e4) is a concrete countercheck.
