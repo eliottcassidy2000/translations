@@ -1,0 +1,5 @@
+# Source → target translation cards
+
+1. [Cyclic singleton seam](https://github.com/eliottcassidy2000/each-problem/commit/e148a811ccbae1e76ddd59a3e58d2639cf9b0183): quotient cut becomes a one-port bottleneck; two-bin colored path covers multiply across ordinal joins. The theorem keeps incoming cuts separate from ordinary degree statistics.
+2. [Ternary witness bank](https://github.com/eliottcassidy2000/each-problem/commit/1f25dc9743968cf14ede0752d6940f1d475eb820): a tournament becomes its conflict packing polynomial; evaluating at one base loses information, as the two 5401 witnesses show. The bank supplies literal witnesses rather than treating abstract coefficient vectors as realizable.
+3. [Graft observer](https://github.com/eliottcassidy2000/each-problem/commit/a375a080a8b844368ac2e0051cc85e827dcd1f19): rooted (D,E,U,d) physical span becomes an index-four lattice, its observation pairing becomes a Smith clock with one growing 2-primary factor. The translation is exact on the span, not a reconstruction of positive state occupancy.
