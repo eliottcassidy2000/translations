@@ -1,0 +1,2 @@
+# Defect-five infinity → finite interval branch certificate
+1287 eight-site AP cores; integer rational interval carving, signed primitive least-speed bound, recurse increasing outsiders. Largest explored speed200, 23,551 complete leaves, no empty strict-safe set or intermediate blocker. Regression d1 returns GW, d2..4 no tight hits. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/c7587d5a5bc9f05104b60001cdfb4327dadb9f86).
