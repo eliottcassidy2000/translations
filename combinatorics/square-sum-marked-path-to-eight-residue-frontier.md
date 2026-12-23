@@ -1,0 +1,2 @@
+# Marked square-sum path ↔ connected eight-residue frontier
+Odd-root paths contribute endpoint-sign imbalance and even-root seams have just two possible next residues. The ordered register (current exit, four balances, visited channels) is lossless for the residue-compatible assembly problem. It adds a sharp four-seam correction in 42 cases missed by independent marginal counts. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/square-sum-paths/s131-connected-endpoint-seam-budget.md). Actual label squarehood is a separate constraint.
