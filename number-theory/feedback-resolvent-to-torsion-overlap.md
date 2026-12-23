@@ -1,0 +1,2 @@
+# Rational feedback ↔ integral torsion overlap
+The field map is invertible rationally while the generator order shrinks. The local Möbius shift exhibits its entire Smith filtration, and perfect top-coefficient pairing gives its conductor. Combining with the operator image lattice exposes the common quotient (Z/b)^(k−1); carry these named residues when gluing. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/multinacci-norms/s128-feedback-order-smith-and-conductor.md).
