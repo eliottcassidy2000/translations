@@ -1,0 +1,2 @@
+# Type-A permutation closure → exact prime denominator bank
+All squarefree prime cost 2^r-r-1; arbitrary exponent minimum 1,2,5,10 at ranks2..5 and 21·2^(r−6) thereafter. Positioned interval antichain and chain decomposition give both bounds, using source S165's chain denominator code. This is a static observation and not a transition simulation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e602a7403d7420320edeaa50139e196a8c5cbe50).
