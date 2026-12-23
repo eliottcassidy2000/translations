@@ -1,0 +1,7 @@
+# Translation: finite denominator bank and marked divisor covariance
+
+A piecewise-affine envelope maximum can be reconstructed from a strict measure oracle only after bounding its denominator. Stop at uniquely identifying rational bracket, then clip closed sets to recover isolated witnesses. This avoids the false inference “zero measure means no witness” and false fixed precision snapping. [S291](https://github.com/eliottcassidy2000/each-problem/commit/3199655b8e7e91d38ddf69cb3f16625fa8f2fa5d).
+
+Two local affine slopes -> named denominator -> exact extremum; two shifted fractional arc endpoints -> signed sawtooth differences -> Bernoulli pair covariance -> Fourier discrepancy by L2 Parseval. Average specified gcd stratum by primitive residue mean (-1)^omega(d)rad(d)/(6d²); one finite signed bank determines its enormous-period average. [S292](https://github.com/eliottcassidy2000/each-problem/commit/da5e10d704792f56cf8b3c515695edfb77b677bf).
+
+The two constructions use rational information in different ways: reconstruction protects isolated physical points; averaging deliberately discards individual phases but retains marked divisor structure. [S290](https://github.com/eliottcassidy2000/each-problem/commit/446b44b64e9ec690ad46536d36184d566ea8154e) gives one exact dyadic coordinate echo between bottom/stall cores. This dictionary can guide comparison with Gilbreath integer gates, Collatz signed odd multiplication tables and tournament integral receivers without assuming transfers of the conjectures.
