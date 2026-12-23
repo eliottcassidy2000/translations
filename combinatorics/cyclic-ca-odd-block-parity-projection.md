@@ -1,0 +1,2 @@
+# Linear CA ↔ odd block parity split
+On n=mh cyclic sites, h dyadic, an odd m-term stencil iterated h times projects onto the block's single parity bit repeated over m positions. Its complement stores m−1 independent bits; on m=3 these are exactly Rule150 and Rule90, while m=5 requires a different five-term stencil. The 3→5 transition preserves the parity line and increases the detail rank 2→4. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/cellular-automata/s126-rule90-rule150-exact-two-clock-gluing.md).
