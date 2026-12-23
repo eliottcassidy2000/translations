@@ -1,0 +1,2 @@
+# Valuation box ↔ legal milestone cost
+The full finite box supplies totality, but the first-eligible ordering permits substantially fewer actual transitions. Three milestone letters exhaust a linear budget; the first G forces an explicitly short branch or a monotone two-rule drain. The resulting quadratic bound preserves actual primitive steps, not just a macro counter. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/fractran-primegame/s135-quadratic-entry-bound.md).
