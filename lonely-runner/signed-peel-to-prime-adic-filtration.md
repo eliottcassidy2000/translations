@@ -1,0 +1,2 @@
+# Signed far-element peel → finite CRT filtration
+THM-546's wΔ is the signed sum of F_j(wa/d). Replace each endpoint with its conditional Bernoulli multiplication packet. Pairwise covariance factors through gcd(d,e), and disappears for distinct prime-q valuations. Exact variance decomposes by named height, not by independent runner assumption. [Source session](https://github.com/eliottcassidy2000/math/commit/688ce055114b730b3ba57bdbf69cf8ab04bcd915) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2b3ab24ea068978e446b406a583077467f04cbef).
