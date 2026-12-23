@@ -1,0 +1,3 @@
+# Haar strip quotient → integer carry signs → marked star
+
+[Source](https://github.com/eliottcassidy2000/math/commit/fc561ae852158e02dcbb1a0dd9e2683844d2ed19) → [extension](https://github.com/eliottcassidy2000/each-problem/commit/cdd3f46a96c482c4b4994c13f9085137122b9eab). Low-bit prefix tree gives a legitimate bit-reversed Haar chart; multiplier a sends a node x to ax and flips children by floor(ax/2^j) mod2. Exact signed matrices multiply before quotienting. Exponential all-depth count aliases show why the mixed support cannot be replaced by scale totals; a few named tournament root arcs repair this family optimally. This is a finite operator dictionary, not unrestricted discrepancy or Gilbreath proof.
