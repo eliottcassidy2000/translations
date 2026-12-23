@@ -1,0 +1,2 @@
+# Score fiber → optimal arc loss and optimization barrier
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4b497c60049de1f12e48236ae7d8cb17f65aedbb). Reveal common/mixed win totals before choosing pair orientation: Pascal ratios give exact score difference posterior. Integrality of tail-incidence flow enforces output scores; distinguishes free and constrained Hamming risks. Literal triangle-reversal plateau at H13 has downhill barrier2 to H15; SCC product amplifies without physically altering cross arcs. No implication for unrestricted Hamilton optimization.
