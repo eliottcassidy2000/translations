@@ -1,0 +1,3 @@
+# Residual exact-period section → conditional prime-power tree
+
+[Source](https://github.com/eliottcassidy2000/math/commit/ea1574657441dfbd0389a52109f7618beb18e173) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/6404dbc4866a7d060a0a94a0d6e5f03fd1c3dcc4). At each p-adic child layer a danger mask is a transversal of unit lifts, one child per parent. Earlier valuations are already decided; later rows cannot change them. Exact min/max formula and simultaneous physical constructions replace an independent-packet heuristic. This supplies an all-height pure-7 strict exit for every profile without a heavy nonmaximal valuation; heavy profiles remain a named residual, not a solved LRC case.
