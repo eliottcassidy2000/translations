@@ -1,0 +1,3 @@
+# Skew-double transitivity → forbidden ordered subsequences
+
+Input: alternating base tournament, choose plain/prime/absent per vertex. Output: four two-bit labels and the 12 forbidden ordered triples; the map is exact, because their dot products are the backward-arc bits and transitivity is equivalent to absence of a cyclic triangle. A 17-state minimized accepting language (plus dead state) carries the ordered selection; an alternating transfer gives the complete size enumerator. Twin-containing subsets use the independent interval derivative term of S117, not this label quotient. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bd46ba2b43b34b63c34b828c50b08aa6dd23ffaf).
