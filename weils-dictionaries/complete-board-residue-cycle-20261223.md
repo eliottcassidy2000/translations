@@ -1,0 +1,2 @@
+# Edge flips ↔ signed flows ↔ torsion
+For a labelled complete board, use incidence B and potentials y. The star operation x→x−B^t y translates to graph switching when m=2. The cycle representative solves (nI−J)y=Bx. In Z/m the exact obstruction is disagreement of Bx entries modulo gcd(n,m), and the fiber cardinality is gcd(n,m)^(n−2). Odd moduli are a flow analogue, not tournament orientations. [Proof and finite checks](https://github.com/eliottcassidy2000/each-problem/commit/65857e8f3e317d9ef7d64feae26ec67887caa216). 
