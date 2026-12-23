@@ -1,0 +1,2 @@
+# Even winding-clock tournament → antiperiodic necklace → winner shore
+Recover rotation intrinsically from the out-neighborhood source. Count odd-divisor stabilizers and reflection-fixed types; the full 2m graph is the matching double of the m selected winners. Same marked orientation admits rational positions on both sides of threshold 1/(2m), so the tournament is not the missing metric certificate for LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c6009182970aa23cf2058e3b13b390ba5bea67aa).
