@@ -1,0 +1,2 @@
+# Odd-packing polynomial ↔ determinant deficit
+Evaluate the actual odd-cycle collection weights at1 and2. Their difference dominates H−det(I+A) from below because det(I+A) is bounded by the weight-one sum via a positive even-cycle recurrence. In both signed margins every multi-packing gives 2^k−2 and an extra unit for each root outside its support. Averaging reads the marked support penalty exactly. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s137-odd-packing-determinant-deficit.md).
