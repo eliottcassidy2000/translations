@@ -1,0 +1,3 @@
+# Lift pair -> two bijections -> marked residual displacement
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d53a582dec006e7ecf382b507201fcfc230c8690/lonely-runner/erdos-named-02338-s152-six-apex-parity-lift-closure.md). For ordinary r at generic u, the even/odd forbidden lift labels mod7 differ by -(-1)^floor(ru)/r for odd r, zero for even r. Complete cover by seven ordinary residuals implies both parity columns are permutations. Signed displacement zero-sum is necessary; a feasible histogram is not sufficient for actual columns. Heavy residuals instead delete a full single shore, with exact opposite-shore pair overlap bound. Keep literal phases and parity labels; transfer to actual safe measure by summing the fourteen lifts.
