@@ -1,0 +1,2 @@
+# Wheel vertices/paths → consecutive-run products → prime bank
+CRT counts starts of consecutive runs; second finite difference recovers the graph. The unmarked graph reads only polynomial values below smallest active prime. Four-prime collision (3,13,37,53) vs (3,17,19,79) is first at equal cardinality. Mark the step rather than add generic statistics: d13 gives different edge counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c3db4a4b68c5ecc0421837d0d144ce4d2e011d1c).
