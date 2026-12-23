@@ -1,0 +1,3 @@
+# Closed grid certificate -> synchronized prime-power factorization
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/e1b705ff0145e172220a4ed2a54fb1ba4d0d5628/lonely-runner/erdos-named-02340-s155-exact-closed-twist-ladder-crt.md). Extend the consecutive-core-numerator slope bound to all q, not just prime q. Preserve the denominator14 closed seam. In the entire ladder, q14 forces divisibility14, multiples7 force lower blocks, higher prime powers cannot carry a bounded signed alias across a predecessor >24, and multiples5 force the B/5 cutoff. Thus large prime choices genuinely decouple only after the named composite clocks are checked. Exact CRT density, not unrestricted denominator sufficiency.
