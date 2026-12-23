@@ -1,0 +1,2 @@
+# Adaptive root attachments ↔ intrinsic strong peeling word
+The latest inserted vertex is uniquely identifiable by indegree1 and strong deletion; its unique incoming edge identifies parent. This transports the entire actual insertion word, admits no isoclass collisions after the first rotation, and lets factorial histories count ordinary rigid classes. Exact polynomial block budget prices almost all prime targets. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/936b65ee466bbe627c27e052a3978351c725f635).
