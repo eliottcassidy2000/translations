@@ -1,0 +1,5 @@
+# Three marked shell dictionaries
+
+- valuation → opposite-sign boundary residues → odd factor pair → top shell rigidity: [coupled power carry](https://github.com/eliottcassidy2000/each-problem/commit/731e53103e31d6ba732642ed4a27702bd9eb9304). A local match is not actual equality without the odd cofactor.
+- named cycle root → insertion/substitution → root-length incidence → harmonic positive budget → finite search: [tournament birth fence](https://github.com/eliottcassidy2000/each-problem/commit/544ebf710ffb75cdcba8379fd04303f155959e51). This requires all named roots to admit each length, not an arbitrary sparse graph.
+- marked quadratic edge space → anisotropic radical bit → symplectic quotient → distance and Walsh spectrum: [antipodal reset](https://github.com/eliottcassidy2000/each-problem/commit/7264714d8c7f019397d4e0b475d47683f495b8e0). Preserves the full displacement graph for the all-isotropic alphabet; square-only equivalence only at n=5. Analogy to the absolute-shtuka comparison datum: preserve the specific sheet or character rather than its scalar dimension. No actual shtuka construction follows.
