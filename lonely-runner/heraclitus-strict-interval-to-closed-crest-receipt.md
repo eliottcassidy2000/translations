@@ -1,0 +1,3 @@
+# Strict interval OR integer opposed-contact crest → LRC closed reach
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e55e40eb38f94aed8389392b9bd35ca92352bbb2). At a rational point a/q, the integer residue inequality N min(r,q−r)≥q maps exactly to closed reach. If closed feasible set has no strict intervals, every point is isolated, forcing two opposite endpoints, q=Nd|v+w, d|gcd(v,w) and an invertible numerator phase. This gives complete closed feasibility alternative, denominator ≤2Vmax on isolated branch. Existing source Mreach_ge_of_minReach accepts closed reach; the false strict interval supply must not be inferred from positive witnessG2. Existence of either branch under that premise remains to be proved; no Lean rebuild claimed.
