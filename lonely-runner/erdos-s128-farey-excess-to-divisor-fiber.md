@@ -1,0 +1,2 @@
+# Farey excess → actual gcd reduction → finite owner fiber
+If tail r has deficit s=n-r and binding owner J, every unit-excess multiplier is k=(J+d)/s with d|J and J/d+1 divisible by s. General excess e uses gcd((J/d+e)/s,e)=1. Distinguishes unit-excess residues from all loose rows; no global gap claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/77d2499ce6c90660866b59f8bd9bcab3bb1a7242).
