@@ -1,0 +1,3 @@
+# Exponent kernel → named return grammar → actual cycles
+
+The ten-prime exponent balances yield four independent nonnegative generators, giving all formal product identities and a length-series. Then read actual flag presence and rule priority: every flagged state has a selected A–K rule, so idle L,M cannot occur on a cycle; C,H are forced absent by the kernel, and G-ready state constraints eliminate any longer return. Only periods 2 and 6 occur. The formal cone has odd length9 but actual control cycles do not. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/88bbe94887336caadf1f7eac139f0b2f9afb343c). This translation retains instruction ordering; no native Collatz or arbitrary-machine halting equivalence follows.
