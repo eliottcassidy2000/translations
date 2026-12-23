@@ -1,0 +1,2 @@
+# Guard norm shells → principal ideal zeta coefficients
+The marked cone u<s+d contains exactly one normalized generator of every integral ideal of Q(alpha), alpha³=alpha²+alpha+1. The maximal order and class number follow from discriminant −44 and Minkowski. Exact prime splitting laws and lattice asymptotic follow. This classifies arithmetic endpoint triples, not all physical tournaments. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/00c6e869ac16084a581762f1a38b9664deae9984).
