@@ -1,0 +1,3 @@
+# Pascal-slope row → unique additive section → physical carry cost
+
+[Source](https://github.com/eliottcassidy2000/math/commit/dfb9c8c2a6d79ba7e49af4c3348b9ff2b12107c9) → [extension](https://github.com/eliottcassidy2000/each-problem/commit/ce8f988aa767d268bca12f9b1dc34113ea07028c). Interpret row coefficients as spaced-bit supports and choose that count sequence itself as the weight basis. The lexical order then becomes the exact natural-number order. The two-ended generating function retains pivot and old/new digit counts, which can be translated to actual root-star flip addresses. Parity threshold distinguishes scalar representation count from traversability. The Farey binding coordinates and proof of LRC remain separate.
