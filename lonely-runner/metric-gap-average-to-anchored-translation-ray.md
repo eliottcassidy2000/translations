@@ -1,0 +1,2 @@
+# Relative gaps → anchored translation law
+The freely placed observer sees Σ(g−2α)_+ at each phase. Actual common speed translation is a diagonal torus probe, not uniform observer resampling. Exact labelled Bernoulli boundary terms and shared jump balance give O(c^-2), residue-wise rational law. Given average M, k−1 reads per phase residue reconstruct the finite correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d43cbedf59d916d070527401c3296abcb79cc83).
