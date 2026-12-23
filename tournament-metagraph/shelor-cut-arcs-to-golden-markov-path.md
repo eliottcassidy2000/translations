@@ -1,0 +1,3 @@
+# Unique Hamiltonian cut arcs → golden Markov path → rate function
+
+Archived bivariate GF = positive matrix A(z) with one distinguished parallel loop. On uniform unlabelled classes, cut count is fixed2 + loop count + boundary bonus. Perron gives golden mean/variance; strict modulus gap gives uniform local Gaussian law. For density alpha solve w=(1+sqrt(1+4alpha(1-alpha)))/(2(1-alpha)); tilt z=w-1/w. Rate is log(phi²)-log(1+w)+alpha log(z). Endpoints match exact extremal counts. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/bf89007a9f904855940c2afb34aeb0f0adbc2f59).
