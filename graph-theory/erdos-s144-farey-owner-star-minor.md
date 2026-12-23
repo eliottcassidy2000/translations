@@ -1,0 +1,3 @@
+# Translation: Farey rectangle -> owned-star contraction -> clique minor
+
+A right full column is the compulsory singleton branch set in a K_{m+1} minor on m named left rows. Every other branch set is an owned star whose right vertices are exclusively assigned to the left root. Union its witnessed row-pair edges, rejecting overlap of right ownership. Complete pair coverage is necessary and sufficient. This gives exact all-n four-shore deletion tariffs and separates K33 subgraphs from minors. [Proof and census](https://github.com/eliottcassidy2000/each-problem/blob/28f2ac9d1f77d2b853285912d19e4d6485813205/graph-theory/erdos-named-02330-s144-k5-minor-four-shore-exact-deletion.md). Actual runner rows have not been translated into these owner assignments; no LRC implication.
