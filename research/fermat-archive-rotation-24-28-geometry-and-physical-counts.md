@@ -1,0 +1,9 @@
+# Archive turns 24–28: exact geometric and physical count comparisons
+
+- [Sharp digit budget](https://github.com/eliottcassidy2000/each-problem/commit/f13a9b9c254b891790a0d2f7b6e16342b727d8c2): an unordered outneighbor split admits two directed covers by alternating initial-component peeling. Thus sigma>=2^d-2, sharp at every order. Credit THM-5264 for sole-exit characterization.
+- [Multiway splice](https://github.com/eliottcassidy2000/each-problem/commit/7b02f8b5d200e89c1aa0d1bebe9694f682bbe614): local path -> precedence edges; actual common lift iff acyclic; forward-arc potential repairs topological order by adjacent incomparable swaps. A join tree has exact order-message count.
+- [Noisy hyperbolic comparison](https://github.com/eliottcassidy2000/each-problem/commit/cbf98b70fb6824afbc67c220bb409e668f5514e2): outer-interval geometry -> two disjoint residual bands; comparison bit at weighted thirds needs no more precision than distance alone.
+- [Symmetric spacer](https://github.com/eliottcassidy2000/each-problem/blob/16d974bcfb179ed398a5a78f0108c91707fe6e33/chan-pak/fermat-rotation-05962-symmetric-spacer-energy-code.md): outermost differing pair outweighs all interior energy; all symmetric masks ordered with sole empty/center singleton collision. Local window capacity is square-root.
+- [Complementary Petersen filling lattice](https://github.com/eliottcassidy2000/each-problem/commit/8150083ab773032b3893acfaf15c39a60c2b4b17): two sets of triangles -> integral boundary images of index two; parity-lattice projection -> mixed quotient (Z/2)^9; doubled transfer -> Smith (1,2^8 entries,4).
+
+The actual marks change between these carriers: vertex-order precedence, sign/energy, geometric comparison, integral face cycles. Each proof retains enough to recover its own consumer. No asserted identification between the underlying objects or conjecture resolution.
