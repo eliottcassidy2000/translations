@@ -1,0 +1,3 @@
+# Ordered carry bank → renewable affine collision
+
+The [signed hexad theorem](https://github.com/eliottcassidy2000/each-problem/commit/8bd178e25aae375ed432f764f908383fe9ac0ff4) turns the slope congruence into a length lower bound and a physical four-offset intercept into an exact lift: 1001 ordered digit choices cover 121 residues, with coefficient vector (50,36,25,18) preserved at every subsequent p-adic depth. The observable loses no required local coordinate; the words remain arithmetically different. This is a literal finite Hensel-style translation, not a Collatz descent theorem or absolute shtuka.
