@@ -1,0 +1,3 @@
+# C5 substitution → dyadic capacity clock plus priced child feasibility
+
+The scalar slope w(A)B is not enough: the five-edge common capacity polytope has a unique sharp half-vector because w is strictly superadditive. Equality forces the child independence clocks, yielding B≡0 mod the next power of two L. Each integer edge slack costs at least 1/(2L) in an optimal pattern, so retaining actual child feasibility yields an explicit finite threshold translator. [Proof and recursion](https://github.com/eliottcassidy2000/each-problem/commit/f919d6890e1d5342d64c96ee0d6db338acf5ff93). No unrestricted Ramsey or free scalar-realization assertion.
