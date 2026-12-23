@@ -1,0 +1,3 @@
+# Sylow class fusion → exact switching contribution
+
+S115's weighted tournament switching formula is E(G), the fraction of elements of even order, with G the actual switching-class automorphism group. When Sylow 2 is dihedral order 2^n, the translation is (c+1)/4−2^-n. When generalized quaternion, n>=4, it is (d+5)/8−2^-n; d counts order-four G-classes. Rotation inversion fusion gives the cyclic contribution; centralizer odd proportions give the correct weight. The double-cover map preserves order-four labels as quotient involutions but changes odd-lift counting by 1/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb24974d23ca5a5beff1040d52c09c09f01e9c00). Does not prove realization of these automorphism groups, nor identify with LRC phase masses.
