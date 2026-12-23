@@ -1,0 +1,2 @@
+# Transitive tournament order → named constant-weight boundary
+Boundary of arc reversal vector relative to fixed order reads parity of rank displacement; after fixed xor this is odd-position set. Image Johnson slice, not whole folded cube. Path adjacency restores transition law, while cyclic winding's observer-safe metric subdivision is another object. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/db87d7303169be53b98f3d0fc830b61a058cef22).
