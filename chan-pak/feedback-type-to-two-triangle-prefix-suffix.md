@@ -1,0 +1,2 @@
+# Interleaved incidence class → prefix/suffix triangle witnesses → count lower bound
+The raw type is not a module. Actual order makes each one-apex triangle cover a prefix or suffix. Disjoint witnesses multiply; shared base vertex instead gives a two-block one-apex word, preserving all vertices and count positivity. Exact bound 2^t+1, with total chain cutoff 2^k floor(log2(H−1)). No all-order attainable value characterization. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/66caf3bd2a2478c489982040507ada542636be20).
