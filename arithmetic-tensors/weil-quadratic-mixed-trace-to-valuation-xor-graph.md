@@ -1,0 +1,5 @@
+# Quadratic mixed traces ↔ valuation-erased XOR graph
+
+Source: [checked theorem in each-problem](https://github.com/eliottcassidy2000/each-problem/commit/8565f6131f8a24cf7f20d311eba182b272b6a9ec), based on archived [THM-3312](https://github.com/eliottcassidy2000/math/commit/c9f18ecbd97101ad63e0eae8f747b3fc6a1a3a32).
+
+Translate known unordered conjugate pairs in a quadratic étale algebra over Z/p^k into one bit per named pair. Mixed traces are pairwise XOR observations after comparing the two explicit trace values; retain edge iff valuation(b_i)+valuation(b_j)<k, otherwise erase. The two trace values differ by delta b_i b_j. Conversely a consistent XOR labeling yields exactly the compatible joint orientation modulo global conjugation. Number of lifts 2^(c-1); one min-rooted star gives optimal n-1 readings iff connected. At p=2 the ordinary trace, not its doubled covariance, is the correct observable. The analogy to tournament cut signatures is exact at the XOR graph level, not an equivalence to a full tournament or an arithmetic global comparison. Ramified and trace/norm-only lift reconstruction remain outside scope.
