@@ -1,0 +1,4 @@
+# Three integral precision dictionaries
+Balanced finite charge channel ↔ integer lattice diagonal gcd of charge differences: L=d/gcd(d,q0) is the eventual mass period; generator bound M+N, [proof](https://github.com/eliottcassidy2000/each-problem/commit/0523aaa10579cdf657ac070419c74245034e2c03). 
+Two-point Hasse interpolation ↔ lower-triangular binomial receiver after monic polynomial division; tame Smith factor valuation e(m−n+2i+1), i=0…n−1, [proof](https://github.com/eliottcassidy2000/each-problem/commit/c576e439b48be61faff2b4fcad5ad438e92c46c7). 
+Formal derivative ↔ coefficient multiplier n; p-power Hasse bank ↔ radix-digit receiver with explicit prime-power coefficient ideals, [proof](https://github.com/eliottcassidy2000/each-problem/commit/2c95a8448763c78f91ec5e95b3471be2193e9a72). These are distinct maps; no global identification.
