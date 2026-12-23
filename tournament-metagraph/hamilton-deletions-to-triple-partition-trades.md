@@ -1,0 +1,3 @@
+# Hamilton-cycle deletions ↔ triple partitions ↔ incidence geometry
+
+Two named ports force one cycle seam. A triangle contributes 3 until first deletion; then 1. Deleting i,j reports whether they share a hidden triple. On triangle-free omitted graphs, two partitions share all observed reports iff a rotation of singleton partners along a doubled cycle is hidden. The optimal fixed pair budget differs from the complete graph by Theta(n^1.5): affine point-line incidence gives a legal C4-free omission graph; K2,4 gives the forbidden switch. All statements retain ports and vertex labels. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/064abf5537930a4477bf84c4f18e2ba85f94241f).
