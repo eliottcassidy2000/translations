@@ -1,0 +1,5 @@
+# Translation: exact aperture / exact congruence / exact physical boundary
+Reciprocal integral centered at mean gives a positive variance correction without guessing a Taylor order. https://github.com/eliottcassidy2000/each-problem/commit/a00350621308c7a73dd078f2d08a683bc60145ce.
+The marked prime valuation reads isolate coefficient d only modulo a product of prime powers, with denominator hypotheses; a bounded-height uniqueness condition is separate. https://github.com/eliottcassidy2000/each-problem/commit/45a86f53d6e516e42ba951bc63b9338356b0dac9.
+The real aperture of a periodic bad interval is at most duty-cycle baseline plus one remainder; an exact cover yields a finite cap. https://github.com/eliottcassidy2000/each-problem/commit/38561f9d618e62ce599512452169e56f1db56f21.
+A full even-window register preserves cut size but separate AP-free halves don't enforce mixed alignment. https://github.com/eliottcassidy2000/each-problem/commit/db5984497ac5ac9d5ddf0601d29a074ce48abd25 and https://github.com/eliottcassidy2000/each-problem/commit/aeb3fe6daa7d5133f020386edbeac4328dc742a0.
