@@ -1,0 +1,3 @@
+# Additive weight scheduling vs actual H estimation
+
+[Proof and finite exact tables](https://github.com/eliottcassidy2000/each-problem/commit/743a5b7c0f6c598e5be9cc42bd2798f4d5c7de98). For independent frame bits weighted-sum variance ranks reads by squared weight; conditional variance remains sum of unread squares, so adaptive gain zero. Actual H is nonlinear: variance captured on fixed query set A equals sum squared Walsh coefficients supported in A; full adaptive tree uses exact conditional subcube sums. At n6 range-first pair explained raw variance 23232512, fixed optimum 24182784, adaptive 27066368. This distinguishes proxy, native count, information about entire board, and ranking deconvolution. No reverse implication from partial accuracy to exact ranking.
