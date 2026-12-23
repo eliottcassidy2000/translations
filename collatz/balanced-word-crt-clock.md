@@ -1,0 +1,5 @@
+# Balanced parity cylinders ↔ exact finite CRT transport
+
+Source/target: [Collatz](https://github.com/eliottcassidy2000/each-problem/tree/main/collatz) and marked additive-clock transport. Use the two physical three-letter words OEO/EOO. Their shared slope 9/8 and difference 3/8 yield a translated binary convolution. Every selected word corresponds to one dyadic parity cylinder; adding the starting residue mod m by CRT is reversible. For m=5^u19^v and h=ord_m(9/8), each endpoint occurs (2^h−1)/m+[y=x] times. The mixed unit orbit is index two, with complementary negative coset, and its cyclotomic factor product is exactly 1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cbc7faa708938a6c4abfb43721c7ad0052b69ba1).
+
+What is lost: endpoint counts do not reconstruct the switch word. Uniform averaging has a different, time-ordered hidden kernel, including a genuine length-three Jordan block at 173²; [exact proof](https://github.com/eliottcassidy2000/each-problem/commit/5563f86d4c620b09891aa1956728511979dc2b56). A fixed integer has a compulsory parity cylinder, so neither this transport nor the averaged receiver proves descent or GRH.
