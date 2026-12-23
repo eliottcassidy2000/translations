@@ -1,0 +1,2 @@
+# Apex shell arithmetic → local height and exact primitive row count
+The residue constraint a v=±h mod nh forces the two least binder labels. The nearest unit pair sets a sharp minimum height for local maxima (not global tightness); h+1 residue repairs primitivity. Count by named common-divisor Möbius inversion; use actual pair-sum rulers to test global slack. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a22808a59163818fc5331c47b78076898dd6f77f).
