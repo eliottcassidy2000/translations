@@ -1,0 +1,3 @@
+# Closed cocircuit → named owner → exact divisor count
+
+[Source](https://github.com/eliottcassidy2000/math/commit/bfd3f6ec5c2b9d4cefcf92c352069b0290e4e80d) → [all-order proof](https://github.com/eliottcassidy2000/each-problem/commit/9f3612e680265e1c20b36e041d84d844d1c17777). Opposite threshold binders force n h | v+w, with h≤n−1. When h>1 both retained owners are impossible, so the outsider transfers to a single fixed residue owner and h|gcd(v,K). The finite dictionary decodes points and the one-sided binding signs determine exact local convolution. Positive-open and isolated-closed safety can coexist, so routing by zero support radius alone loses a state. No unrestricted LRC proof.
