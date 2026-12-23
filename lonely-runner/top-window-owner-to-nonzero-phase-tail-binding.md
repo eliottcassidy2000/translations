@@ -1,0 +1,2 @@
+# Top-window geometry → signed arrival tail binding
+A finite core's piecewise-linear peak profile plus tail phase determines the first increasing threshold intersection. Nonzero unsafe phase can require a different slope than the core's minimum owner; direction and whether it wraps first must be retained. The resulting eventual residue-wise spectrum and last-cell mass slopes are explicit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/68699ab1dad91125a0b7ef9f0bb64956a0989eb5).
