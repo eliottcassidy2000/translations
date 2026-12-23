@@ -1,0 +1,2 @@
+# Actual prefix action → independent prime-power SL2 → full residue coverage
+The local group has full SL2 at all good primes except11, checked by explicit commutation/order exclusions. Congruence lifts and distinct simple quotients force independent actual actions at every finite product. The solvable 11 orbit and parity are handled separately. Scalar companion residue coverage does not bound absolute output density. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1643080f8ae0e73f1952c0e2a9033e289ada30f4).
