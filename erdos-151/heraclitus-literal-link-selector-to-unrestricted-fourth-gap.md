@@ -1,0 +1,2 @@
+# Scoped selector reinsertion → arbitrary clique-number gap bound
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/08c946c4b62a453da185a92c75d9d438ff44811e). In an old red graph only forbid red triangles, not blue ones. Spokes independent in red link meet each maximal fragment with no red edge. All possible marked small links checked. General safe-pair upper tariff uses beta of private shores even without K4-free. Peel four-page endpoints when δ≤0, use all-three-page theorem, restore selectors. Open positive δ and greater gaps.
