@@ -1,0 +1,5 @@
+# Dictionary: phase bank ↔ Lee diamond; safe interval ↔ width budget; score fiber ↔ multinomial quotient
+
+Characters as orthogonal samples: radius-h Manhattan ball pairs differ by norm≤2h. A cyclic receiver has exactly as many sites as characters; Gaussian radial factors remain independent. [S436 proof](https://github.com/eliottcassidy2000/each-problem/commit/4a4554790c2834b9e98bf42b0b79abe6bc2981cb).
+Connected safe time interval as a marked geometric seam: scaling by speed m stretches interval; one bad band must contain the entire image. [S437 fixed core](https://github.com/eliottcassidy2000/each-problem/commit/c3da5d0779f1229d24b64faf24b48392603f3af7).
+Ordered score blocks as forced staircase cells: internal triangle flips change Hamilton path count without changing score or triangle number. Weighted presentations versus scalar quotient is exactly multinomial versus lattice simplex. [S438](https://github.com/eliottcassidy2000/each-problem/commit/42207659fc0fac213fec15ea5dbd081bbe559911). No global conjecture transfer claimed.
