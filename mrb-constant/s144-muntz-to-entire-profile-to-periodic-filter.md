@@ -1,0 +1,2 @@
+# Sparse integer samples → Müntz annihilator → entire MRB perturbation
+Push a signed measure on [e^-2,e^-1] under minus-log, smooth by compact Laplace convolution, translate. The map preserves sample zeros, no branch jump and uniform rapid right-half-plane decay. Periodic evaluation vectors span all residues; the reverse uniqueness criterion is the disk Blaschke necessary condition. Does not preserve the original nonlinear nth-root defining equation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9b28efd4ceb11870d3cd03d525d08fac70abae2a).
