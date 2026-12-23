@@ -1,0 +1,3 @@
+# Induced tournament gap → four-slot boundary → power-law height fence
+
+[Proof S6042](https://github.com/eliottcassidy2000/each-problem/commit/7faba75c161fb6f625681bf1819d3f4e2f0c0220). Mark a changing SCC and a triangle through a deleted vertex. Gap 2g bounds dP and H(C−D)≤d. Encode Hamilton paths by the order of the marked three vertices and four residual optional directed paths. The map is injective, but not surjective because some concatenations fail crossings. Grinberg–Stanley slot weights yield H≤98304 g^(3+9/log₂5). This is a rigorous one-way obstruction from a topological-looking decomposition to a scalar resource bound. It cannot be reversed to produce a physical host, nor applied to arbitrary arc rewiring.
