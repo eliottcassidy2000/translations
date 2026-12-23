@@ -1,0 +1,2 @@
+# Module response gap → exact ambient parity criterion
+Use q2 difference =4 times full odd Hamilton-cycle parity difference, and the two-run coefficient parity equals the ambient cycle-through-port count. One source padding vertex kills that extra term. Next modulo16 only two normalized repeated-run coordinates per child survive, with triangle-only three-visit triple interactions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53e03c90efcc18ba1effb46033745f2ea297e2b3).
