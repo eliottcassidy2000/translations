@@ -1,0 +1,2 @@
+# Uniform module substitution → matching shell integral normal form
+The shell with k−1 U/V matched pairs has maximal k runs; its diagonal coefficient is (k−1)!. All contexts are integral combinations on this weighted register. Exact prime-power cutoffs use k!(k−1)! rather than k!. Actual square-sum [6,10],[15,21] plus gaps gives universal mod27 invisibility but ordinary cover gcd has v3=2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bda9ac7f2c1bb8a96fb3d5fab3d5524be30c496e).
