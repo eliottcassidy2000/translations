@@ -1,0 +1,2 @@
+# Prime residue covering → exact multiplicative ratio moment
+For d=unsafe density and j(r)=overlap with its translate, survival S has E=(1−d)^n and E S²=E_r(1−2d+j)^n. First-order Taylor cancels exactly. Gauss–Young bounds Var j=O(1/p), hence covering decays polynomially. CRT independence is only uniform on full product residue box, not arbitrary fixed bounded speeds. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b6b68b41e1a422daafab8266245f7037f108839c).
