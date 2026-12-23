@@ -1,0 +1,2 @@
+# Three cyclic modules → correlated factorial run tensor
+For B_g=I4⊕I6⊕T_g, g>=3, the degree≤32 normalized difference bank covers all exponents mod18. Three modules interact: mixed parity v3=6, all odd v3=7, all even v3>=8 with ninth grade iff half-sum is 2 mod3. The mixed branch is sharp for the ordinary S163 interface product. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7d65b257a1f834b68c81592f18929c83b60d99f9).
