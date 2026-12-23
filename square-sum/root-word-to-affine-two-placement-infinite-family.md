@@ -1,0 +1,2 @@
+# Ordered roots → doubled Hamilton placements
+For N=R²−1 the half-width q=N/2, translation p=R²−T² advances a primitive progression on [1,q]; white vertices R²−x_(j+1) cover [q+1,2q]. Sum targets are only T²,R²,S². The alternate ±q shift is a second permutation with the same root word. Structural boundary: connectivity of a fixed width is not Hamiltonicity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/683976e06b6a3db0f2f1528f14fb67e42ffdb640).
