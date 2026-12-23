@@ -1,0 +1,7 @@
+# Translation: scalar index overlaps → genuine marked circuit obstruction
+
+[Exact higher integral overlap theorem](https://github.com/eliottcassidy2000/each-problem/commit/2f8df64e5fb8a3f8cc3e1e39eec73c05f039ba2b) distinguishes principal-lattice products and intersections (derived common gcd) from actual hyperplane pullbacks. For one minimal linear dependence among m local defining forms, all proper subset comparison complexes can be acyclic while the full intersection complex has a one-dimensional F_p obstruction in degree m−2. Thus agreement on every proper group of legs need not imply coherent gluing on the full circuit.
+
+[Projective small-deficit completion](https://github.com/eliottcassidy2000/each-problem/commit/00f16c2175ea162786a14b184ea3bb17e3943b62) gives a positive case of the opposite problem: after a rank-t PSD comparison is established, enough unit marked vectors force exactly t orthogonal directions and the remaining coordinates become literal 0/1 supports. The positivity alone is not enough; the unit-vector count is the essential extra hypothesis.
+
+These are exact comparison models that can be used to audit candidate shtuka local gluing: retain the named evaluation maps and their homology; check whether positivity comes with enough actual marked vectors to recover integral incidence. They do not imply the announced absolute-shtuka construction or any global arithmetic conjecture.
