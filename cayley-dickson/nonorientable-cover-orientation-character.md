@@ -1,0 +1,2 @@
+# Nonorientable crosscaps → signed-unit involution transport
+A crosscap uses one square-zero generator, a handle two commuting ones. Full G_n threshold2n; connected-only n. An orientable total space exists iff an index-linear character sends every crosscap translation to1; explicit full generating list realizes this at the exact cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fb544dcf1366ffe6a7c5a29dc1ccd64dafe51d28).
