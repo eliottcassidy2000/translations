@@ -1,0 +1,5 @@
+# Context-to-lattice dictionary
+
+- [S226](https://github.com/eliottcassidy2000/each-problem/commit/9539109c5d5a047968b02cc2a2d26673fa16156e): arbitrary depth in a fixed rooted interface = multiplication preserving a four-row integral lattice. Rational inversion is not modular inversion; normalizing odd counts removes exactly three parity factors on the affine difference lattice, leaving one factor2.
+- [S227](https://github.com/eliottcassidy2000/each-problem/commit/ffcffa0edbc40f5ed5fa8083586d621e518ac0cf): kernel modulo 2^e is witnessed by rerooting the same cyclic block and adding global sinks. The first graft erases it. Do not infer strong predecessor realization.
+- [S228](https://github.com/eliottcassidy2000/each-problem/commit/05992bd31a1ca09d0b4e1f4b9312cf6b1e33abdb): variable-degree profile -> falling factorial transfer. Finite depth lowers the index one gate at a time, resulting in Smith j!(j−1)!, finite congruence horizon but unbounded rational response dimension. This translation is for unary collars only.
