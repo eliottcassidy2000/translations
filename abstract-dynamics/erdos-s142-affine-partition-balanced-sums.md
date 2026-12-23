@@ -1,0 +1,3 @@
+# Translation: affine word -> distinct partition -> balanced subset sums
+
+Word of positive depths d maps to suffix partition e_i and binary prefix set P, K=sum 2^p. D=mE−sum P gives the positional-sum register, m supplies cardinality. Missing positions form a subset-sum code with equal-cardinality separation. An arbitrary balanced witness becomes ordinary distinct sums by replacing weights a with (t+1)a+1, where t is the witness size. This costs a multiplicative factor, so it is not an equivalence of sharp asymptotic constants. Variance bound and exact omission atlas in [primary proof](https://github.com/eliottcassidy2000/each-problem/blob/2955b04d4c3efe3327d9eae98ecaf38df124c3f7/abstract-dynamics/erdos-named-02328-s142-affine-depth-erasure-balanced-subset-sums.md).
