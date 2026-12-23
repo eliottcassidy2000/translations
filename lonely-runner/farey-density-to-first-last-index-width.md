@@ -1,0 +1,2 @@
+# Farey rational center → physical first/last residue indices
+At a/b+δ, each cluster begins j_r and ends N−((N−j_r) mod b). The intercluster maximal gap equals 1/b−(N−M)δ. Summing exact widths supplies a fixed-threshold law, not a proportional-threshold limiting distribution. For unrestricted speed sets of fixed k, triangular positive-definite products give ((1−1/q)/2)^(k−1) only. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/495d1ad16c2c506ff3ad8d457e15c54a8496d9f1).
