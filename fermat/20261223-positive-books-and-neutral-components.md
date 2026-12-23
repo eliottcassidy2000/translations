@@ -1,0 +1,6 @@
+# Four transferable interfaces
+
+1. [Mixed-triangle budget](https://github.com/eliottcassidy2000/each-problem/commit/b10377db84d0cf602369efb7c975aa9272c820ca): zero intersection → disjoint pack; one intersection → mixed cycle; two intersections → shared-edge book. Weighted counting, not a claim of exact negative cancellation.
+2. [Reader residual](https://github.com/eliottcassidy2000/each-problem/commit/4d637dfe45188171d95434186e7925bd5ae758da): scalar signed residual → orthogonal Boolean monomials → finite variance → truncated local interaction CLT. Analogous to retaining explicit read marks in arithmetic tensor geometry; conditional-address law absent.
+3. [Neutral SCC](https://github.com/eliottcassidy2000/each-problem/commit/222eae81e258f94a05582a1a562cbe58170a84aa): ordinal sum ↔ Cartesian neutral-graph product, exact preservation of ordered SCC sizes and counts. Distinct from gluing on intersecting sets or forgetting marks.
+4. [Landing entropy](https://github.com/eliottcassidy2000/each-problem/commit/843dcc12d7c5a9821463c96a38eae33bd1ff7f76): overlapping forbidden-pattern counts ↔ positive rational run generating function ↔ exponential combinatorial bound. Must first have a native orbit lemma constraining the pattern, not merely an abstract word model.
