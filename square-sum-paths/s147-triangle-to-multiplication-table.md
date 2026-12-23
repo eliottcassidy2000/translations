@@ -1,0 +1,2 @@
+# Square-sum triangle → difference of squares → occupied multiplication table
+Distinct gaps, not divisor-pair multiplicities, control edge support. Bounded x,y,z imply bounded difference-of-squares factors; a fixed separated rectangle gives a literal reverse construction retaining all heights. Ford's scale transfers in both directions. Infinite-height closure removes the upper factor cap, giving a different quarter law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2cf82504db5cc4cfc1e7730399835a6c527863f).
