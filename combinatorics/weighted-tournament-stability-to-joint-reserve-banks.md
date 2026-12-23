@@ -1,0 +1,2 @@
+# Weighted stability ↔ joint nonlinear reserve and light-mass bank
+Do not spend the outside-rounding deficit twice; retain its positive exponential charge along with the full matching product. The ordered group optimization reads both F and F+x, giving separate lower bounds for total and heavy matching masses. Rational branchwise volume tests reject every light case at n36,38–47, extending the inherited n48 theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s139-stability-n38-joint-product-and-light-bank.md).
