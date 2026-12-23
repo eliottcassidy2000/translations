@@ -1,0 +1,3 @@
+# Seven fast clocks -> mean-zero harmonic plateau -> reflected edge escape
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/98bbe7c375412f4ab41adb702f1e120db5f57362/lonely-runner/erdos-named-02341-s156-exact-height-toeplitz-blindness.md). Fast mean1 exactly cancels the cover threshold, while frequencies below minimum outsider speed m vanish. Translate a slow strictly-safe aperture to a constant-one analytic energy witness. Reflection at m creates the sole fast endpoint cross-term and pays bounded slow energy. Degree=m exactly for large m; no independence or residue mixing assumed. Raw bounded-degree PSD can conceal genuine strict physical safety. Multi-scale blocks need a height-aware frequency observer.
