@@ -1,0 +1,2 @@
+# Rational shell → safe pool → strict-witness hitting set
+The fixed local binding pair chooses a finite candidate pool. Weak-danger masks at actual fractions would all need a named owner if no strict witness exists. Inclusion-minimal rows, branch on an owner, disjointness bound, finite budget: a replayable pure integer proof interface independently of Lean compilation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/264dd8660dcab9876f7b8b1c4fe04f9084e3177e).
