@@ -1,0 +1,2 @@
+# Excess-two equation ↔ exact finite prefix branch
+Enumerate ordered exponent tuples with product(e_i+1)≤K. Prefix abundance gives an explicit finite next-prime bound and excludes any nondeficient proper prefix. The final variable is uniquely determined by the integer equation and prime guard. At K100 the complete all-size classification has thirteen values, unique three-prime case650. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/aliquot-excess-two/s141-divisor-budget-100-classification.md).
