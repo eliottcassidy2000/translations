@@ -1,0 +1,2 @@
+# Fixed-path chord complement mean → weighted even-run cycle subsets
+Averaged Hamilton word difference retains the endpoint chord sign, expands base-edge signs, and cancels odd run orientations. Remaining weighted compositions give exact positive factorial coefficients. This preserves mean at labelled tiling weight, not every individual overlap or an unweighted quotient node. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/680103fdc43d7021431b87892969425d8ef6829f).
