@@ -1,0 +1,4 @@
+# Constant term ↔ primitive necklace ghost ↔ Frobenius quotient
+For L integral Laurent, the t-adic positive factor's x-constant C of 1−tL satisfies C=∏(1−t^d)^c_d with D_n=CT L^n=Σ_{d|n}d c_d. For nonnegative coefficients c_d counts primitive balanced necklaces. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1e55b48631c919bbef4c6c8d95593a4fff0938f9).
+Finite uniform cyclic averaging of two charges must separately exclude reachable nonzero multiples of the grid order; [exact receiver](https://github.com/eliottcassidy2000/each-problem/commit/a61f09f223e44edeb08b808f124995c88923645e).
+Inseparable root multiplicity q collapses under distinct-root permutation but not in the polynomial; the inclusive product equals the separable quotient packet. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/499ecfcb1840f2f5bc6e7a2a33b753dd75b2daa3).
