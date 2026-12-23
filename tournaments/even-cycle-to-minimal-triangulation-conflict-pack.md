@@ -1,0 +1,2 @@
+# Even cycle → minimal triangular generators → abstract packing
+Triangle XOR C_n has minimum n−2 terms and Catalan triangulations. All pentagon terms conflict, giving abstract weighted packing 7, but maximal conflict fills beyond six are fans; six has exactly two additional central-ear cases. This is not an H realization: actual directed odd cycles may add generators. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c98499ca0984f4af51520f4c7e94d8051f78dfb5).
