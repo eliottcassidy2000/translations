@@ -1,0 +1,2 @@
+# Priority dynamics ↔ disjoint profile mass
+A supported integer N represents all N times spectator factors, with exact weight ρ/N. Invert a rule only when its original priority selects that edge. Distinct supported atoms are disjoint; finite unions give lower certificates for an entire divergent basin. General profile tightness proves actual natural-density convergence. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/main/fractran-primegame/s129-eventual-basin-density-and-majority-divergence.md).
