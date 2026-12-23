@@ -1,0 +1,2 @@
+# Deletion resilience → cyclic module read interface
+The k-vertex feedback module converts equal-profile seed storage to exact k-strongness with labelled arc-distance protection. The local Q1−Q0 unordered path-cover profile is 2z+14z²+12z³+2z⁴, proving strict Hamilton response in every uniform module context. The cyclic run tensor prices reads without enumerating full path permutations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/327135ddf7bdca9cde7a690e78adcf49dbf3e71d).
