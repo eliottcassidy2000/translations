@@ -1,0 +1,3 @@
+# One-apex word ↔ gap histogram ↔ characteristic polynomial ↔ signed read
+
+b_i gives the base-to-apex arc. N_g counts 01 pairs at gap g. All cycles use apex, and count of length ℓ is Σ_g N_g binom(g−1,ℓ−3). Adjacency characteristic polynomial is therefore exactly z^n−Σ_{ℓ≥3} c_ℓ z^(n−ℓ). H is the known weighted odd-cycle sum. R requires signed odd-gap address data, not just N_g. Bit doubling yields R=H of the unexpanded word. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6bc1adc74b27f305c668ba2555c335e5513f564d); [noninjectivity and strong dilation witnesses](https://github.com/eliottcassidy2000/each-problem/commit/261561353fc0d89ef993210a8c5bdf5096522fa1).
