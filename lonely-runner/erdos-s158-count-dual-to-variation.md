@@ -1,0 +1,3 @@
+# Count moment → marked boundary → all-height certificate
+
+[Source S158](https://github.com/eliottcassidy2000/math/commit/a205747391b95198e10fa50191cafc2e1afc9a51); [extension](https://github.com/eliottcassidy2000/each-problem/commit/75cf40de3cc02bd5b2a2d90caafccce58822b13b). Translate the count-dual derivative D(k)=Q(k+1)-Q(k) into a piecewise-constant boundary weight. Pullback of a periodic fast pulse gives exact error ≤3 TV(D)/(49w) at threshold 1/14. This transports an optimized finite dual to a fixed all-height bank, linking S132 LP, S146 rational readout and S149 joint Haar. The index 9 is sharp for this scoped gate, not for unrestricted LRC14.
