@@ -1,0 +1,3 @@
+# B2 circuit excess → physical cut communication → quadratic graph rank
+
+Choose exactly one outgoing edge per nonoutput vertex of the live original DAG. This gives a spanning tree with at most two child inputs per gate; the other g−n+1 wires are the excess. Each induced input cut can be evaluated by sending each crossing gate value once. The sign matrix of a quadratic function has exact rank 2^(binary adjacency cut rank), so each tree cut demands at least cut-rank−1 extra wires, and C≥n+rw(G)−2. Exact n−1 and mixed-biclique tariffs retain linear shore labels that ordinary affine invariants discard. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/628c163c938708523764b6b6897075bb61226392). Does not certify general circuit elimination or P=NP.
