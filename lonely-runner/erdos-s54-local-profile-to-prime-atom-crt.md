@@ -1,0 +1,2 @@
+# Local residue profile → maximal-divisor owners → simultaneous CRT
+Every d<n is compatible with a maximal proper divisor n/p owner, even when assigned together with other obligations. Exact existence needs only one nonzero residue in each G_p, not a global geometric bound. Common shifts preserve all local battery tests but drive global margin to 1/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a9173dc451a265ea9ac0f3190104c3155311acdf).
