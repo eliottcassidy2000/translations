@@ -1,0 +1,2 @@
+# Quotient edit metric → strong triangle wrapper
+Pairwise orientation disagreements can be repaired at leakage k=0,1,2; use sink/source constants and the matched guard pair as charge. Exact metric preservation replaces the 5n+10 degree-separated induced embedding with n+2. Profile twins retained. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d1f2c3f72ff30cd17d2492ddc5df2335bc45d9f).
