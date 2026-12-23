@@ -1,0 +1,3 @@
+# Möbius squarefree normalization ↔ conditional primitive-layer law
+
+[Source](https://github.com/eliottcassidy2000/math/commit/3a3fc92e251c70696a7025abefa1f96872b3f28f) → [extension](https://github.com/eliottcassidy2000/each-problem/commit/2775a452fd307781f72c4090c14b8e1b1a38c465). Conditional Dirichlet convolution yields exact inverse-unit probability ν(s)=1/(Zs) on squarefull s. Removing all s>1 drops ~48.55% of inverse-unit mass; in primitive capacity it drops ~29.56%. Keeping the squarefull register makes the two weight clocks explicit, with quantitative TV laws. Still need actual clear/blocked phase correlations for LRC; these distributions are not interchangeable with physical runner ensembles.
