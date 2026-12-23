@@ -1,0 +1,2 @@
+# Affine gadget-bank scalar language → finite digit automaton
+For multipliers a^k and signed integer offsets, reverse the actual named edges and emit low digits using bounded carry. Accept at genuine seed with its carried high suffix. Regular guards can be included; arbitrary guards are only relaxed. The deterministic complement language decides cofinite or density-one coverage of all odd scalar targets, not actual prime coverage or tournament realizability. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f159228f085572a980bca7d80648d25257ad89dc).
