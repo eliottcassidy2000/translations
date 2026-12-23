@@ -1,0 +1,5 @@
+# Three finite observer translations
+
+- [Common-cut diagonal growth](https://github.com/eliottcassidy2000/each-problem/commit/2ec091c68d8ddbd2e0791f23c9e3b3dd745d97f6): tournament coordinate shift = insertion of neutral transitive vertices only when all reversals cross a common cut. A path becomes a relaxed word plus independent gap labels, with forbidden original edges requiring nonempty gaps. The exact bridge is inclusion-exclusion, not arbitrary matrix multiplication.
+- [Signed dyadic square sum](https://github.com/eliottcassidy2000/each-problem/commit/559561bda005bd150e068aedaf8243c404cc7654): exponent parity and the gap-three difference-of-powers equation encode every edge. A sign bit changes plus-only graph into a forest of four-edge arms. Prime restriction translates to joint Fermat/Mersenne primality, not an existence proof.
+- [Midpoint equal-H twins](https://github.com/eliottcassidy2000/each-problem/commit/18fa3352288b111fafedfe27a56c78fc21faf0eb): balanced path loss/gain is an equality of scalar counts; deletion checksum or deck distinguishes the actual structures. No implication from equality to isomorphism, converse equivalence or first birth.
