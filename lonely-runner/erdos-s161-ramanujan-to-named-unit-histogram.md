@@ -1,0 +1,3 @@
+# Ramanujan exact-period vector → signed unit histogram
+
+[Source](https://github.com/eliottcassidy2000/math/commit/799e280f4f58508457df16777ff15d5899396ce7) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/b38edd41340b430c99f7677aeb321f3261e01da2). Prime-power additive projection gives fiber differences; prime short-window multiplicative projection gives cycle sums. Repair the former with all but one fiber mass, the latter with one coordinate per even doubling cycle. A boundary channel at14 recovers three signed unit labels. Actual primitive 13-speed CRT-lift collisions show the losses are independent across clocks. This is an exact quotient-kernel declaration, not a certificate of full labelled route completeness.
