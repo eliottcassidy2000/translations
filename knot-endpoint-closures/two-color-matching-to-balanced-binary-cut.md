@@ -1,0 +1,2 @@
+# Matching closures → balanced binary shores → positive Gram
+For two color choices per alternating component, sum the product of indicators that each matching crosses a balanced cut. This preserves the 2^loop response exactly; complement gives the sole linear redundancy on the cut bank. Pair overlap a produces factorial a!(r−a)! and the inclusion grades diagonalize it. Does not preserve knotting or deterministic endpoint matching through every average. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c4e4614fbe46bb996d7d946924f18251a2b5ea5a).
