@@ -1,0 +1,3 @@
+# Kernel handoff → bounded prefix tree → strict/weak decision
+
+[Source HYP-2987](https://github.com/eliottcassidy2000/math/commit/163ca640a50fa80fceb8ffa6fd2bab2cee902512) → [finite seven-core theorem](https://github.com/eliottcassidy2000/each-problem/commit/119b3d68860335ba5b941b91393310997aa67fed). Arc-centered fourth-power Dirichlet kernel gives explicit leakage and frequency support. Add a bounded next outside speed or certify all higher ones, stopping at a finite core with no strict support and testing its isolated closed points by residues. Handles arbitrary height and correlations for fixed seven-core families. Does not settle variable-core global exclusion or critical seven-fast branch.
