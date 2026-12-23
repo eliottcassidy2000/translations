@@ -1,0 +1,2 @@
+# Critical strips → connected torus → finite simplex-slack certificate
+At r strips of width 1/r, cover of a fixed open base interval forces multiplicity one. Pair independence with the base and triple intersection force rank two; a rational-ray boundary jump obstructs the tiling even for locked tails. Quantitative transfer: integer chamber facets → affinely independent vertices → common Cramer denominators → rowwise slack → geodesic height. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0241deb736d83e0539a632b11f7512392b7a6f18).
