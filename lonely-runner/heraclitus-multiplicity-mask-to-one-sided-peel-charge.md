@@ -1,0 +1,2 @@
+# Physical crossing counts → one-sided cycle potential
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/652a420512ff31d1557eb5c6a2f7910c29c850a4). Occupancy multiplicities, not just bitmask, carry feasible transitions. Minimize primitive boundary charge only in free fast phase, then subtract minimum cycle mean and compute potential; telescope along actual closed time path, including coincident crossings. AP independent minima transfer with improved factor66703/21202. Scoped lacunary family, not full LRC/compact case.
