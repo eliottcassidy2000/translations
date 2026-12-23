@@ -1,0 +1,7 @@
+# From joint path slots to a modular decision tree
+
+[Original S181 extension](https://github.com/eliottcassidy2000/each-problem/commit/93d62adcd97981bfec66679d3cdd75d5d33ea613).
+
+Source object: fixed named directed tournament suffix, unknown nonempty port subset W. Target: finite two-party observation problem on W, with allowed physical query the residue of H_s(W)=h+2^sF_W−J_W. The first port invariant is additive; the second is the quadratic directed overlap of two disjoint spanning path slots. This is why equality of separate marginals is not enough. Clock modulus 2^k has plateau s≥k. For total T raw bits, finite residues partition the candidate states; adaptive second clock selects different separating tests per fiber, fixed second chooses one for all. This is an exact translation of success/failure, not a communication lower bound for arbitrary queries.
+
+Fourteen named ports: 16383 states, 27 raw bits for one or two fixed clock reads vs 24 for a two-read adaptive protocol. The unconditional information floor is fourteen independent bits; the physical residue budget also counts known parity twice. Compare [weighted subset read and Walsh circle](https://github.com/eliottcassidy2000/each-problem/commit/d32f02508611499718bc6d8afcd4b37a6b13b9c4) and [two global context heads](https://github.com/eliottcassidy2000/each-problem/commit/ded9c388784d2f34931fb9b6503f90c0aeb0dfee). Next test: noisy/erased receipt budget, analogous to peer S126's 64 physical tiles. No transfer of claimed noisy robustness yet.
