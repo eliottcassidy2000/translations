@@ -1,0 +1,3 @@
+# Weighted Pascal history ↔ destructive search capacity ↔ rooted pruning
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2d41616ab4dc1888df539b02a070d822d4de671). Closed exact direction: internal nodes with j spent eggs and i survivors are feasible iff j<k, aj+bi≤T−max(a,b). Count them with binomial multiplicity. Any full rooted subtree admits one unique ordered floor labeling by left leaf counts and covers exactly its internal node count of floors; conversely every irredundant policy gives such subtree. Degree-k quasi-polynomial capacity, exact slack generating function; not identical to unrestricted sorting or binary comparison information.
