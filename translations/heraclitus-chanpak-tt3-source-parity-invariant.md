@@ -1,0 +1,3 @@
+# TT3 return → actual source parity → terminal-language veto
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/6b70cd6a2b352fdb1ab3a2a53693f5ba00c6f3d6). The original counted source gives exact L+J+W(2^k−1); Rédei gives binary parity. Therefore physical rooted D maps into the odd F=3L−W+J class. Proposed 011 suffix with target F=28 is excluded, including arbitrary nonperiodic prefixes. No converse: odd parity does not characterize all rooted packets. Endpoint equations and low SCC inventory then give possible effective words ∅,0,1,01 on t=2, no sink starts. Remaining changing-core equation needs genuine realization; general Chan–Pak open.
