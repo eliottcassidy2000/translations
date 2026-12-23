@@ -1,0 +1,7 @@
+# Translation: named clock -> fractional-arc occupancy -> moments
+
+Two incompatible uses of “slot”: first exact offset (a/p+delta/c) versus a full half-cell. Prime partition only solves observer coverage, not physical witness existence. [S287](https://github.com/eliottcassidy2000/each-problem/commit/3056952700612482b1127c60575e62b7a98b0dae).
+
+At self-dual delta=1/(2p), each speed at first offset translates into one label via h(v)=floor((v+c)/(2c)) mod p, plus null and carrier cases. Physical positive slots correspond to missing labels. Independent lift distribution translates to coupon occupancy, not to actual arbitrary body statistics. [S288](https://github.com/eliottcassidy2000/each-problem/commit/641a69af52f24ade2411bc678b6ae64963cb1ec2).
+
+Continuous union G -> unfolded v-grid count N -> constant plus Bernoulli fractional arcs -> exact covariance matrix of intersections -> spectral discrepancy by Parseval; bounded range yields v>r/(7mu), sharp in abstract unions. [S289](https://github.com/eliottcassidy2000/each-problem/commit/32b80ef1e86771a2eca35b8318a13f1a049fef01). Marked first-offset and full-window structures can differ even on robust explicit bodies [S286](https://github.com/eliottcassidy2000/each-problem/commit/e6547030b038925a1b05947604d98e8a15708bf5). Use these translations for Rule90 carry boundaries, Collatz odd-table phase charts, and tournament labelled receiver tests; none directly proves those conjectures.
