@@ -1,0 +1,3 @@
+# Binary reclosure denominator → p-adic trie observation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/77045d66c065e77f24189f45d467ae02af01bff3). Source S101’s finite-suffix centre law. Generate every required residue chart from f₁,f₂ over Z/p^e by the affine scaling/translation commutator. Choose slope inverse and named numerator centre to realize any capped p-adic distance query. One fixed prime sees all prefixes via arbitrarily deep binary suffixes; fixed depth h has exact query budgets (p−1)p^(h−1) versus (p−1)h adaptive. This makes the information gap a concrete tree branching tariff. The suffix is appended and the word reclosed; it is not a native forward iteration.
