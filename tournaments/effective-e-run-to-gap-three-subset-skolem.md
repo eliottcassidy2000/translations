@@ -1,0 +1,3 @@
+# Native e-runs → gap-three subset counts and a Skolem fence
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a349e6b408d6ab338b04eb01489c3c02f806d4e3). The actual normalized cycle-cover graph freezes one SCC per effective e-run. A hub closes precisely the backwards chains whose selected indices have gaps at least three, yielding unweighted and signed independent-subset counts (a Zeckendorf/Ferrers variant). At prime59 a modular companion period plus a nonzero derivative in each of five zero classes proves δ_m=0 for m≥0 iff m=1 or10. This gives regular adjacency singularity, not the same condition as singular two-path covers and not a general Skolem algorithm.
