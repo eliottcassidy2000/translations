@@ -1,0 +1,2 @@
+# GOOD∩G_P → phase-shifted covariance
+The S30 omitted-G_P mistake requires the actual overlap C(w,0)+ah, not either marginal. The dilation fiber collision lemma and Parseval give an intermediate-scale exceptional-set estimate with only logarithmic H-complexity. Free common phase makes two spectral axes orthogonal but does not authorize that phase in the original problem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e3e007e687964dd79af6d56741a8d7099ab3dbf0).
