@@ -1,0 +1,2 @@
+# Odd-cycle packing ↔ falling-factorial path-cover polynomial
+Partitioning into unordered directed paths and expanding each Hamiltonian factor by OCF allows each selected odd cycle to contract to one marked atom. Stirling partition numbers then give every profile coordinate; ordinary parity of powers yields a reduced fixed-order interpolation bank. A disjoint triangle packing furnishes the sharp polynomial lower envelope. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s136-odd-cycle-contraction-profile-tomography.md).
