@@ -1,0 +1,2 @@
+# Tight tail Jacobsthal window → prime product minimal order
+Endpoint petal closure gives exact nonunit interval [s,ks-1]. Small primes enter by pure powers, large by actual appearance; an explicit Chebyshev interval product excludes every larger starting defect at the global first order. This is a sharp prime-cost formula for single replacements, not general LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/81385d5ad87cbd2761433ab17278b2d5a4eb8f60).
