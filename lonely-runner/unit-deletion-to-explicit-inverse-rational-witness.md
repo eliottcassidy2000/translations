@@ -1,0 +1,2 @@
+# Unit missing site → rational strict witness
+Near a/n use actual directional dangerous residue to force w≡0 or r mod n. Physical band width rules out w=n. Remaining n+r candidate for a unit r is separated by inverse-r rational at Q=n+r+s where s=−2n mod r. This does not require a phase average or bounded speed search. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ef5374fc4a9dbf5131e6c3fe57b611a310893bbe).
