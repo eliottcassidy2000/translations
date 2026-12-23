@@ -1,0 +1,9 @@
+# Birth, projective charts and addressed observers
+
+1. [S250 birth-source equality](https://github.com/eliottcassidy2000/each-problem/commit/bd3205b0a5d737342f33ac05f8b5a0b3dd0988bd): a named singleton apex response E_i reaches 2H+C exactly at a source. Each vertex has a unique source-normalized switching chart, so the full named birth panel reconstructs the tournament. Pointed switching packet ↔ ordinary one-order-smaller tournament; stabilizers preserved. Cost exponential.
+2. [S248 code observer](https://github.com/eliottcassidy2000/each-problem/commit/ec3961c024c207b7bcedc63963b678f71e7c1ac1): linear character support of bounded-order mean probes ↔ orthogonal quotient by unobserved directions; pair threshold ceiling half the separating dual distance. Not a general inexpensive Hamilton observer.
+3. [S249 signed overlap tree grammar](https://github.com/eliottcassidy2000/each-problem/commit/f33fd4c99499d7e1f781fe8dec6868eb677a5f12): cut-edge parity ↔ simultaneous residual path states; on a tree the two residual parities coincide, giving six states and an algebraic series. Cyclic union not resolved.
+4. [Gauss S191 integral continuation lattice](https://github.com/eliottcassidy2000/each-problem/commit/d5ba40257742915ec0e0f90927a414c086db7b7d): exact reachability/observability quotient over the integers ↔ hidden continuation information, not merely a field-rank test. 
+5. [Fermat S6028 cover repair](https://github.com/eliottcassidy2000/each-problem/commit/0102ee9604bf91a7af39671110ec51d545bd025d): matching order-two and order-three physical cover profiles is distinct from matching H. The S250 R_ij is an addressed order-two cover layer.
+
+Use these together: choose a marked geometric chart with an exact recovery condition before taking a quotient; then price the retained information using the actual integral continuation lattice or character support. A closed tree-sector recursion is a valid restricted model, not proof of uniform cyclic coverage.
