@@ -1,0 +1,3 @@
+# Named arc columns → endpoint incidence → constant winding defect
+
+[Source S167](https://github.com/eliottcassidy2000/math/commit/fe31c5b5ca3ab7e690dfa80aa463ad1edb8909d6) → [exact boundary proof](https://github.com/eliottcassidy2000/each-problem/commit/7584471f2b28e83da02d56c0436ed6e987247807). The graph incidence has a saturated forest splitting. Its kernel maps under actual interval indicators into constant circle chains. Winding gcd determines the single possible new Smith factor; kernel of winding gives the true zero indicator relations. Through1000 all cycles have zero winding and an explicit primitive four-arc zipper basis. Keep separate from the cover-overlap graph and the other proof-cocycle channels.
