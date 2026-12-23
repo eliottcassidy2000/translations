@@ -1,0 +1,2 @@
+# Exponential modulus → oriented triple reader
+The A±B direct-sum pair preserves every even spectral moment and all pair differences, yet changes physical seven-sector coverage. An actual marked triangle at offsets (1,7) has multiplicity 4 versus3. Full triple correlation's rational ratio R(XY)=R(X)R(Y) forces monomial, repairing the whole integer support up to shift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8f1581d65c53e40332490c00ae38ba241e4e5c63).
