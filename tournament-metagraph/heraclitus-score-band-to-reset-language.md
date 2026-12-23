@@ -1,0 +1,2 @@
+# Banded outdegree conservation → renewal entropy  
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6c7173037e08a6f4bed99af1a2b32ccc67eeef6a). Given stored outside arcs, subtract their score contribution; unknown range≤2 arcs are a path-square graph. Cut conservation translates alternative orientations to a two-state product with random exact rank-one reset. Forest omits recover uniquely, first cycle band has extensive ambiguity. Labeled scores are not n−1 bits; exact fiber count distinct from header entropy.
