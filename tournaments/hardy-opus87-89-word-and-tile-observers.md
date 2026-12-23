@@ -1,0 +1,6 @@
+# Tiling line to greedy automaton to mixed Fourier forest
+
+- A tight triple word (THM4951/5020) translates to two independent greedy cooldown registers. Marked selection type beta plus switch count determines number of expansions at each of the three tight slack levels. [Packing pair histogram](https://github.com/eliottcassidy2000/each-problem/commit/8f2758e0d7ff8b5c7622618d8ee42e637aaeaf07).
+- Blue tiling reflection translates to a doubled half word plus a seam correction, which reads only the nearest chosen position for each colour and the central colour if present. [Blue word histogram](https://github.com/eliottcassidy2000/each-problem/commit/2710e040c61a740410aa2991b7de018fc37b7178).
+- Pair of arbitrary tilings translates to symmetric and skew coordinates (s,y) in {(+/-1,0),(0,+/-1)}. Contract linear path components: independently reversing each kills exactly odd skew parity. [Mixed coefficient and moment proof](https://github.com/eliottcassidy2000/each-problem/commit/333e01afe621f7c4b7ed5f8d45388c97c62873c9).
+- Scalar packing count, word count, actual tiling count and random Hamilton moments are different target spaces. Neither refined histograms nor mixed Fourier moments certify Chan–Pak attainment.
