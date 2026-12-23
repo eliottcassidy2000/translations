@@ -1,0 +1,5 @@
+# Translation: Pell residual to absolute template volume
+
+[The new nonpaired Clebsch sheet](https://github.com/eliottcassidy2000/each-problem/commit/fec23373cf1bea87ec1a980a2e7e5b0ebb2086fc) transforms a signed residual into norm 1+8δ, with exact inert-prime criterion; its k progression includes infinitely many odd valuations at 11. The absolute height remains a second coordinate. Counting actual positive addresses proves each fixed pair-sum sheet covers at most 0.240676N asymptotically; four cannot cover all targets. This extends the [previous local-density warning](local-elliptic-density-to-absolute-height.md) by a rigorous volume obstruction.
+
+The matching [Fibonacci local repair](https://github.com/eliottcassidy2000/each-problem/commit/116f75efafd4b1394a06064a9c08c95221b74424) separates a shallow clock from a deficient address and replaces only the responsible generator. The Pollock analogue is to allow one pair sum to grow with C rather than deepening an already deficient fixed template bank. This is a concrete next target, not a proof of Pollock or a global shtuka.
