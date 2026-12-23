@@ -1,0 +1,3 @@
+# Complemented bit reversal → named collision strips → distinct repeated Q
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/d3cacb9ee6f3ed1b096818cad06c7976b6b584eb). At gap25·2^e split the address into low e bits and a low-five-bit strip of the quotient. On four strips the Q-equality transforms into an affine equation in high address U and complemented reversal c, with exact parity corrections. CRT mod38 gives a two-way compiler for these strips, four residue classes each. The named field is essential: monotonicity within one c-class converts raw pairs to distinct collided reads, whereas unrelated classes may still coalesce. Fixed gap bound and growing gap lower bound are compatible.
