@@ -1,0 +1,3 @@
+# Pfaffian mixed ports → primary radical interface
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d016147152963f5849dfd8399f22528727a47). The S102 field response UᵀA⁻¹U extends to every prime power without inverting A: retain L of legally liftable port coordinates, its annihilator J=Uᵀker A, and the induced alternating mixed form B_L. A full kernel lift exists exactly in rad B_L and each residue has |ker A|/|J| lifts. The identity computes all integral Smith exponents by depth. Target analogy is marked local chart comparison; compatibility across depths and global effectivity remain separate obligations. No global absolute shtuka claimed.
