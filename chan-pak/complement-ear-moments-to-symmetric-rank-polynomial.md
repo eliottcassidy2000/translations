@@ -1,0 +1,2 @@
+# Ear cut complement moments → polynomial in rank r(n−r)
+First factor d−dbar has Boolean degree one rather than two. Uniform fixed-rank mean turns a degree-j monomial into (r)_j/(n)_j. Reflection and boundary zeros force the rank factor, leaving degree≤m−2. This preserves all rank moments of each chosen degree via low-rank interpolation, not the named full carrier or exact image at unbounded degree. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/64c282a0078ada9a2b6afa5e6352a3e11cf08837).
