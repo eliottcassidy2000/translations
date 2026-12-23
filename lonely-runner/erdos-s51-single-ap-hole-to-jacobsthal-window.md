@@ -1,0 +1,2 @@
+# AP one-hole geometry → exact Jacobsthal interval → all-height classification
+Circular pigeonhole forces t near a reduced a/r. Greatest inverse-residue owner gives exact petal interval. Tail holes have unit center, forcing an integer multiplier and nonunit window; early holes have two inner endpoints, forcing half-integer multiplier and z<24. No candidate-height search is necessary. [Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/commit/bbe5f6863f2ad6152b11663f0ffd9a7ee648cd3d).
