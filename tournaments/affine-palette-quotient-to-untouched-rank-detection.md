@@ -1,0 +1,3 @@
+# Affine palette gauge → untouched affine-rank detection
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c30006f502f043204707d9e89213ea9840306354). S108's quotient leaves named relation geometry rather than color values. In the independently refreshed chain, AGL acts transitively on each ordered affine-independent untouched color list. At very large palette size this part is indistinguishable after averaging, while a dependent list survives as a rare class-invariant structure. Thus the surviving coupon register is the dependence event, with a two-coupon worst-case cutoff for q≫n². The named and unmarked dynamics are not interchangeable.
