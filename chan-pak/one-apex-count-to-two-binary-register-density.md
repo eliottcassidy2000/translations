@@ -1,0 +1,2 @@
+# One-apex Hamilton count → opposing binary registers → density ceiling
+The weighted inversion count is the product of forward bit read and reverse complement bit read minus bounded O(m) reverse-order terms. Actual endpoint bits enforce positive adjacent swap toll and exact extremal sizes. Weak product limit plus two-size overlap yields log2. Converse involution gives the actual pairing, unlike arbitrary sorted class pairing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea516ee4e63d968484e1032a64bbe3e3a5ba7222).
