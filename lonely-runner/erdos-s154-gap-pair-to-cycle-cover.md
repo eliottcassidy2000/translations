@@ -1,0 +1,3 @@
+# Gap-pair determinant -> cyclic constraint cover -> physical rounding
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d15dd9c18162d5efe4401c421fcbd33656a57a95/lonely-runner/erdos-named-02339-s154-two-slope-23-clock-conductor.md). Pair gap lengths on phase circles translate to bI1-aI2 hitting Z, preserving the shared fast coordinate. When length test fails, sweep both full residue grids at exact endpoints. Conditional on A labels, uncovered cells impose an empty/singleton/adjacent pair constraint on B labels, giving a forced-plus-cycle vertex cover. Uniform residue impossibility supplies an open fast cell, then round Tt=s0 mod1 exactly and charge offset drift. The theorem is bounded core and two slope types, not arbitrary torus independence.
