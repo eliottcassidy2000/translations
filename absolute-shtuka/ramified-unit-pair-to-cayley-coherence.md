@@ -1,0 +1,3 @@
+# Ramified unit pair → exact Cayley coherence
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f52a5b0456aef18c2b292136f1c1d6a6af739c43). The norm-one clock g and scalar h have opposite parity of valuation depth and generate the entire principal unit group. Over each prime-power shell the two orders multiply exactly. A top g-invariant Cayley tournament descends coherently at all levels iff invariant under h too, since every principal unit orbit is precisely a leading-residue shell and the appropriate scalar return cycles all p child orbits. This identifies the missing local operation rather than merely matching counts; cross-prime and archimedean gluing are not proved.
