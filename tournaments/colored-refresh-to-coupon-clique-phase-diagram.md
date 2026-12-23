@@ -1,0 +1,3 @@
+# Colored refresh → coupon/clique phase diagram
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/14566e6ea0a43287ac4fc1f4eb6aba02f1facb54). For q named colors, shared physical overlap costs q per shared vertex and 2 per shared pair. Thus the first transitive-memory threshold falls from 2log₂n to 2log₂(n/q) when q≪n. For q≫n, color presence alone detects the last untouched vertex. At q~λn the matched-color set has Poisson size and its fair edge-agreement graph supplies the complete labeled likelihood via clique counts. The unlabelled critical profile is not identified. No transfer to deterministic prime character correlations follows.
