@@ -1,0 +1,2 @@
+# Lower-envelope opposing signs → full unit coverage → Burnside
+Noncovering grid-tight local maxima require both ±1 phases, giving full unit occupancy. At 14 the base units already ensure positive-three-gap property; arbitrary residue lifts still destroy global tightness. Reflection-pair signed choices instead give exact run-length-plus-one gaps. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/69700a8f34581b29b6176a37e4d7afd50e04c947).
