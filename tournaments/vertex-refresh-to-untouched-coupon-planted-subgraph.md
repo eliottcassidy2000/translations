@@ -1,0 +1,3 @@
+# Tournament refresh → untouched coupon and planted subgraph
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f524ad513773e8b9b1dc7114e1a1e05c9c4079c6). Each edge is sampled independently at its last incident update, leaving exactly the induced untouched subset planted. Uniform k-subset mixtures have an orientation-independent overlap second moment; transitive start has an isomorphism-invariant detection test via large transitive subtournaments. Matching threshold k≈2log₂n reduces the class-chain TV profile to the coupon-count Gaussian law. A full Markov mixing result under the reciprocal-automorphism stationary weight, not a native guarded walk connectivity proof.
