@@ -1,0 +1,2 @@
+# Gamma lift → permutation occupation → CRT divisor bank
+Generic p=7 lifts assign one forbidden slot per unit outsider. With exactly seven outsiders, a lone transition cannot preserve a permutation on both sides; its coincidence divisors give a marked CRT cover problem on odd numerators. The no-7 six-prime gap bound plus lower-runner strict interval yields a linear height gate, not just asymptotic equidistribution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/504c70345d7904f6ee829367006d9e7004fafa94).
