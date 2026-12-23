@@ -1,0 +1,3 @@
+# Generic phase tournament ↔ signed order ↔ exact denominator
+
+[LTT-056 source](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/LRC-TOURNAMENT-TECHNIQUE-INDEX.md) → [theorem](https://github.com/eliottcassidy2000/each-problem/commit/69ee5ef2a689949336a1714876baa420c9d7c3db). Subtract half a turn from upper observer-shore phases, reverse cross-shore arcs, and recover a transitive order. Adjacent swaps and endpoint toggles are exactly the allowed labelled flips. Doubling folded coordinates converts the rational grid to a parity-constrained path; minimum steps and interval caps solve maximum clearance with no numerical optimization. The actual maximum over times for fixed runner speeds is separate.
