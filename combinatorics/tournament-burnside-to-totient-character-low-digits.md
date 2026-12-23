@@ -1,0 +1,2 @@
+# Tournament count ↔ low-bit totient/character register
+After removing the exact odd-order or even-order base dyadic factor, small odd partitions control the low bits. For even order, unit pairs d,n−d contribute inverse product mod8=nd−1, giving φ(n)/2 and a finite χ₄ Euler product; gcd3 adds an explicit parity correction. The half-order self-converse fold doubles the defect rather than requiring total enumeration. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/tournament-class-counts/s132-two-adic-low-digit-readout.md).
