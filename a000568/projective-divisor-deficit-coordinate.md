@@ -1,0 +1,7 @@
+# Projective Burnside response ↔ divisor-deficit lattice
+
+For a fixed-target descending odd-cycle Burnside computation of A000568, let t be past cycle count, C_j count past cycles divisible by j, and Q_j=t−C_j. The old gauge-invariant future response S_j=jt−sum gcd(a,j) is exactly the Euler-phi divisor zeta transform S_j=sum_{b|j,b>=3} phi(b)Q_b. Inverse: Q_j=(sum_{b|j} mu(j/b)S_b)/phi(j), with S_1=0. Thus S equality and Q equality are identical on the entire affordable divisor-closed horizon.
+
+Insertion of k cycles of length ell is Q'_j=Q_j+k[j∤ell]. If d is committed mass, every past part>=ell+2; shared radix B=1+floor(d/(ell+2)) is carry-safe. L active odd coordinates satisfy L B<=n/2, giving exact key-range allocation <=ceil(n log_2(3)/6) bits in mixed radix (not total memory). This is a coordinate change, not a coarser quotient or an altered cycle-index weight.
+
+[Full proof and exact n=200 replay](https://github.com/eliottcassidy2000/each-problem/commit/042b75c27acd52e9803889a1a3ca8a2aa30b747f). [S175 inherited projective packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session175_tournament_spectrum_20261104/a000568/README.md). Search keys: gcd response, divisor-poset zeta matrix, Möbius inversion, exact fixed-target observable, bounded radix carry, projective enumeration, A000568. At n200, capacity 792→51 bits without changing 95,709 peak states or 2,303,050 transitions. No memory or timing speedup asserted.
