@@ -1,0 +1,2 @@
+# Rational cell board → cyclotomic joint-zero test
+Fourier coefficients factor into a sinc/endpoint prefactor and polynomial evaluations at primitive roots. The nonzero frequencies are classified by active divisors; matching them via gcd is equivalent to identically zero covariance in the common shift. At zero shift only, signed cancellation can give additional zeros. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f08453a47508d0f7729eacf06b76365833df78ee).
