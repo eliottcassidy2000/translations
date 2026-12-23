@@ -1,0 +1,2 @@
+# Core-floor spectrum ↔ two positive exchange defects
+Four triangles exchanged for three size-four strong blocks gives ratio125/81; two fours exchanged for one triangle and one five gives27/25 at minimum factor9. Congruence of total order forces b+2c=r+3t, and these two independent price coordinates yield the entire H<5g/3 window. The wall itself is realized by minimal strong6 or7 or a combined paid exchange. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s133-near-minimum-core-spectrum.md).
