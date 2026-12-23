@@ -1,0 +1,3 @@
+# Affine intercept moment pole → logarithmic tail
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/456b0411192d24875cca6ce9839b804dad34bc74). In S99's cheaper ternary controller α(r)=(1+E U^r+(E U^r)^2)/7. The pure-intercept recurrence gives a simple positive moment pole at κ where α=1; cross terms are bounded by finite lower moments. The pushforward of exponentially tilted log-intercept mass to [0,1] turns Laplace asymptotics into weak convergence by moments, proving E[V^κ;1≤V≤X]∼C log X. No transfer to pointwise integer descent or an unaveraged tail is claimed.
