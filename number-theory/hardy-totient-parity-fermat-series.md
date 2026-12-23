@@ -1,0 +1,7 @@
+# Translation: dyadic totient fibers ↔ Fermat mask and prime-supplier stream
+
+[S218 parity proof](https://github.com/eliottcassidy2000/each-problem/commit/03c60bdada3cb1727626dd413ed07adfd8747e3b), with ordinary generating-function credit [S219](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session219_fermat_totient_chanpak_20261107/totient/FERMAT_FIBER_TRANSFERS.md). For fixed odd prime q the preimage at 2^a q has exactly one supplier of the odd q, from 2^j q+1 prime or q² if q is Fermat. Remaining odd primes form a squarefree Fermat subset. Leftover exponent selects a unique power of two, doubled only at zero. The fiber series is M=(2−x)/(1−x) [PJ+exception], P=∏(1+x^(2^t)) for valid Fermat indices; J=Σ supplier marks.
+
+Over F2 the relative receiver prefactor is x/(1+x). Invert P (constant term1) to recover the whole J from parity of fiber sizes. Conversely for a non-Fermat q with a supplier, divide by the shifted J to recover each Fermat flag at exponent 2^t. Up to degree63, P=(1+x)^31 from first five Fermat primes and F5 composite. Consequently J_j+J_(j−32)=M_(j+1)+M_(j−1) mod2 on this band.
+
+Preserved: actual inverse-fiber counts and unique prime-support marks. Lost: which particular preimage, unless supplier/subset is retained separately. This is not a primality speedup or proof of Fermat finiteness.
