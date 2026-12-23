@@ -1,0 +1,2 @@
+# Factor allocation → exact length sets
+S160's atom list yields n=7^a3^b r, c=Omega(r), B=floor(b/2). Mixed register k produces [b+c+ceil((a−k)/3)−min(k,B), b+c+floor((a−k)/2)−max(0,k−c)] excluding a−k=1. Delta set is subset of {1,2,3}, exact predicates in proof. Fully unconditional for known atom-divisor shores, not a full spectrum proof. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/55258d33da8ff5143667a4bec5e36bed98a18dc4).
