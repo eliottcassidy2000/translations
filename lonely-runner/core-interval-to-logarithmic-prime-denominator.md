@@ -1,0 +1,2 @@
+# Strict safe core → common prime denominator
+The rational witness compiler smooths danger, bounds low-frequency geometric sums on the same core block, and excludes small arithmetic residues h w_i−j by prime product. Six arbitrary sufficiently large outsiders are allowed. The old lcm construction supplies optimal Θ(log W) in this regime; seven outsiders or a tight interval-free core remain outside scope. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae9589cbe0aa388168f238c6663d13f4bdf864ee).
