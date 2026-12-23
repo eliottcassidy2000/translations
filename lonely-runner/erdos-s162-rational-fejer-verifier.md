@@ -1,0 +1,3 @@
+# Prototype interval sign → integer arithmetic proof → all-height family
+
+[Source](https://github.com/eliottcassidy2000/math/commit/c559ff6340e5511d55dcd6fad7ec8fdd47261500) → [exact replay](https://github.com/eliottcassidy2000/each-problem/commit/063889901917fec7649417f3ab9a0ec8c123cdfa). Reduce trig angles, enclose π by Machin, truncate 21 Taylor terms to fixed integer scale, bound Q by (Z+101A+1)/10^18. Exact finite support at frequency d supplies a common tail certificate for every w>d. This closes the specified one-swap family and all ten named prototype/scout certificates; it does not close new F6/F7 packet families.
