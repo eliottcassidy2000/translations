@@ -1,0 +1,2 @@
+# Obstruction disjoint union → mediant density and prime count monoid
+mK5+nK3,3 gives rational density (10m+9n)/(5m+6n) and scalar 11^m53^n, the latter realized by ordinal sums. But the full conflict polynomial has a missing generator, 2(1+x)^3−1, excluded in every strong component by actual odd cycle support. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4c83647dd03170f6d36bbe0ba01b6949cdfefd6).
