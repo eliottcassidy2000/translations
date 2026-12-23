@@ -1,0 +1,5 @@
+# Physical alphabet → integral reflection rigidity
+
+If f takes values −1,0,1 on a product of pairwise coprime odd coordinate sizes n_i and is fixed by the tensor of 2P_i−I (P_i averages each coordinate), multiplying by ∏n_i and reducing mod n_i makes every i-line sum divisible by n_i. Thus each line is constant or zero-sum. For odd-unit-invariant functions on binary prime-power factors, the latter forces local oddness except for the special size-3 branch, which is resolved by the global parity. [Proof and sharp spectral bank](https://github.com/eliottcassidy2000/each-problem/commit/fc7fd8480f7281b235657a73c92e75a84601c4ef).
+
+The companion [cycle-packing translation](https://github.com/eliottcassidy2000/each-problem/commit/4b80606e6232accfb6a5b197a4e4602f833789bb) converts marked disjointness into a signed consistency graph, not a free formal linear vector.
