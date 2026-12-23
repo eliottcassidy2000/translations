@@ -1,0 +1,2 @@
+# Generic winding → signed half-cycle projection / timed read inverse
+Static classes are precisely selected-side 2n antipodal types, all realized by powers of one odd base. The observer degree alone, with true event times, gives signed Möbius jumps and recovers exact speeds; at most two rational reads per potential speed. A timed marked observer retains the physical metric whereas static class sets do not. [Proof and tests](https://github.com/eliottcassidy2000/each-problem/commit/89141cc56e8bc3390820d0b1dfdeb8490215b0e0).
