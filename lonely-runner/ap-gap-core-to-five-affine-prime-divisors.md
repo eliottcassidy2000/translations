@@ -1,0 +1,2 @@
+# AP-with-missing-site core → five affine factors
+For C={1,..,11,13}, all primes >2520 blocked by w are exactly divisors of w(w²−144)(w²−576). A strict interval of length1/245 forces the centered slope into [-70,70]; exact strict-safe/weak-boundary scan leaves only 0,±12,±24. This is a one-outside exact classifier, not an arbitrary 13-speed theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3ba4421b66e144cc7c4d975d964c96e72ef6e83b).
