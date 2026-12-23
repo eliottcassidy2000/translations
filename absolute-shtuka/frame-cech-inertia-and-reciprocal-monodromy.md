@@ -1,0 +1,7 @@
+# Finite stress test for arithmetic comparison reconstruction
+
+[S5927 all-order Čech frame descent](https://github.com/eliottcassidy2000/each-problem/commit/77cefcc7f21441eca655302c1dfb5d44b45e9434) gives a representable atlas and explicit comparison-arrow cardinality at each tournament size, and counts Tate cofibers on the actual path permutation module. All odd prime inertia disappears on the framed object but not on the underlying coarse projection. The higher nerve reads entire Hamilton moments; the first overlap equals an even-spine-run contraction sum, not the number of pairs of coarse nodes.
+
+Complement [S5925 reciprocal monodromy](https://github.com/eliottcassidy2000/each-problem/commit/f383599cf09411a6e469234409dd48ee48937f8b): identical-looking scalar reciprocal ledger repairs can demand different group orders, and unique highest primary valuations obstruct abelian gluing. A parity test on Euler degree is not a substitute for the marked comparison action.
+
+For a candidate arithmetic comparison, test: (i) what is the represented atlas, (ii) what are the actual maps and higher overlap isomorphisms, (iii) which coefficient object has ambidextrous norm at each p, (iv) can the local order and defect data be realized by the same global action? Then separately require real-place realization and positivity. These finite examples do not construct absolute shtukas or prove RH, abc, or Vojta.
