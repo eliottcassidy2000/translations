@@ -1,0 +1,2 @@
+# Signed cell slots → arithmetic residual distribution
+Full/even/odd cell recurrences use distinct offsets. Applying them to φ(n)/n gives parity-conditioned CRT random laws, not recurrences. Exact pair Euler products supply means/variances; finite small primes determine support, and unlimited large prime choices make each scalar law atomless. Odd-half sign frequencies 1/2; other parity biases explicit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ecb26a51d076c9601da67d46a95f3ae387626e5c).
