@@ -1,0 +1,2 @@
+# Translation: odd mixed-sign block → three-depth arithmetic compiler with four-depth fallback
+Exact valuation test at each prefix and affine endpoints guarantee all reversed ladders avoid7,21. Rare residues are explicitly handled, not deleted. Any bounded cap3-only compiler needs ≥49 steps. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/ef4ff36c4c339faeb4afe1b741ed0eaa17eddb9c).
