@@ -1,0 +1,3 @@
+# Two exact translations of physical marks
+
+[Pollock eligibility](https://github.com/eliottcassidy2000/each-problem/commit/ddbcb8672d869513aefe18a41c96e21fd15db025) becomes a center-gated Rule-90 word on fair bits; negative-twist cubic cancellation is not preserved by thinning to extreme letters. [Fibonacci rank profiles](https://github.com/eliottcassidy2000/each-problem/commit/72b25acfbb258037722af8fa51b103d64361feed) become monomer-dimer words and hence geometric run multiplicities under uniform profile measure; a different first-tile measure changes the renewal weights. Both translations preserve the stated sampling law before using a scalar transform.
