@@ -1,0 +1,3 @@
+# Gaussian phases as integer norm and gcd tests
+
+A reciprocal nonsplit quartic against z^m−1 becomes the square of an integer Lucas norm after removing -32 ([proof](https://github.com/eliottcassidy2000/each-problem/commit/d6def536194bbf647ee2c7b574794ca6150d76ab)). The split Gaussian signed trace may instead be computed modulo the full repunit, without factoring it, and tested against the permanent polynomial via gcd ([proof](https://github.com/eliottcassidy2000/each-problem/commit/cce358546980f96aef70add368cec3490a7e5e76)). Both preserve the required local phase; neither makes an ineligible field qualify.
