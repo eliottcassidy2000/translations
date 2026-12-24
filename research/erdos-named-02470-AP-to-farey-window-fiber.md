@@ -1,0 +1,2 @@
+# Consecutive inputs ↔ marked small-denominator missing windows
+Use Dirichlet approximation and gap bound to exclude denominators ≥8, handle q7 directly. At q≤6, exact sector-loss threshold is distance from endpoint / last index in the named residue class. Sorting yields the full distribution with a rational n mod60 clock. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e7615302f5aeeee0fe789467a75903ae462b134c).
