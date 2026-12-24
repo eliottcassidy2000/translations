@@ -1,0 +1,3 @@
+# Translation: named pair reads → Walsh projection → variance
+An observed edge bank G explains precisely the sum of squared even-forest coefficients supported in G. A star has predictor 1−(signed partial degree squared−b)/(n(n−1)). Adaptive third read chooses star vs triangle according to the first two signs. The fixed-induced-bank extension mean is one instance; neither the readout nor its variance proves Chan–Pak.
+https://github.com/eliottcassidy2000/each-problem/commit/b0739aba75841482897ba90f13e955c48523b97d
