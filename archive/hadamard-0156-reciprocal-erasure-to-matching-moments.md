@@ -1,0 +1,3 @@
+# Translation: reciprocal graph → Hamilton deletion moment hierarchy
+For each physical path with d reciprocal edges, independent resolution gives survival 2^-d after accounting for selected matching/clique blocks. Summing named block certificates shows loss L≥2b, L≥M(B) (including empty matching if B nonempty), L≥floor weighted clique-packing partition, and even parity. These are lower bounds, not an equality to the decoded count.
+https://github.com/eliottcassidy2000/each-problem/commit/e496ff2b80cce9bbf04ad6a4ac26a5eb20cf4df3
