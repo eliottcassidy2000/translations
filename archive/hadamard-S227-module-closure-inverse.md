@@ -1,0 +1,3 @@
+# Graph inverse ↔ sink ↔ module closure
+https://github.com/eliottcassidy2000/each-problem/commit/7fe378a779208f6ab5313a8179adb28150667deb
+Determine old root from sink of marked outneighbor set. Start closure with root and other outneighbors; repeatedly add nonuniform exterior vertices. Strongness forces closure to be entire gadget. Test a excluded and strongness. Deterministic recognition at unknown gadget order, cubic whole-history peel. Associated integral inverse and scalar state cannot replace physical test.
