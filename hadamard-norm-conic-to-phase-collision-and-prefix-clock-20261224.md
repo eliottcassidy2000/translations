@@ -1,0 +1,4 @@
+## Norm fibers → projective conics → second-moment phase budget
+One neutral point, p nonneutral conics of p+1 points each in PG(2,p). A second independent read intersects each conic in at most two points; distinct translates have the same cap. Thus the compressed coset count carries a provable collision bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/19a1a5aa6bcee830ab2cad7ddfc3aaca7283c2a2).
+## Fixed-b affine prefix → remote-order split
+The 3-adic loop depends on the 3-part of the remote doubling period. Minimum coupled modulus 63 has a physical eight-site witness: (H,b,K)=(259,105,647). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eb3b290163eb13836983abec7b9dfb1d7c9dc124).
