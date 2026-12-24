@@ -1,0 +1,2 @@
+# Multiplicative coset phase ⇔ moment count constraints
+If P(0)=0 and degree e<N/2 on μ_N, powers 1,2 sum to zero; counts each ≤e. A three-value nonzero palette reduces to a modular count ray (and smaller support cannot qualify). Two-moment and root-count feasible entrance is not actual polynomial existence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5da956ad71a406c7cb6e1b282afb2e77e4bfc697).
