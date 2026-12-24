@@ -1,0 +1,2 @@
+# Translation: modular tree → independent Hamming paths/prime columns
+For k physical ports and e erased rows path edges require Hamming distance>e; terminal primes require >e nonconstant columns. Count via binomial tails, multiply across disjoint leaf supports. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3d2b620ea028692acba35743e524310fddcc4513).
