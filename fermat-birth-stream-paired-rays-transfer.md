@@ -1,0 +1,3 @@
+# Finite sum birth counts to paired rays and transfer
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/1694969c8d34f40e61ec84817c9996735d018a28). Shift sum labels by two to recover the binary tree. An exact finite ambiguity is a difference h in {−1,0,1}; every nonzero node propagates to one same-sign child, and every new pair arises at siblings of a zero node. Thus paired monochrome rays terminating at the observation boundary give the complete difference carrier. The original absolute labels supply a two-state subtree count F_m(bit) with child bits constrained by the recorded birth difference. This is a finite integer fiber, not a number-theoretic infinite uniqueness theorem.
