@@ -1,0 +1,3 @@
+# Factorizations ↔ Ferrers partitions
+https://github.com/eliottcassidy2000/each-problem/commit/39d2578a8861950ebe0343a7b5746298364597cf
+M_(2^r u)=M_u product P_(2^j u). Tail multiplicities t_j form a partition bounded by the plus exponents. Inverse by successive differences; rectangular fibers give Gaussian binomials. The exceptional low-order generators combine two counters via exact linear budgets.
