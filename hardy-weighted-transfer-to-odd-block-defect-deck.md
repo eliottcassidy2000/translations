@@ -1,0 +1,5 @@
+# Weighted transfer -> odd-block defect deck
+
+Source [exact transfer formula](https://github.com/eliottcassidy2000/each-problem/commit/048d8e61339e65d66ed5fa3d7cc5884a4d5b40aa), [normalized coefficient deck](https://github.com/eliottcassidy2000/each-problem/commit/8f0ff87b23f89b1ed55f47d0adfd8b45edc9848b).
+
+A common-core signed transfer for A=r(J−I)+S is F_aF_b/(1−r²G²), where G counts named skew paths on odd-sized supports. The coefficient r^L, L even, selects L ordered disjoint G blocks, plus two outside-start paths. The normalized full-support coefficient divides by L! and deletes singleton G blocks, assigning cost |B|−1 to the remaining odd blocks and |V| to the marked pair support. Restore omitted singleton blocks uniquely as the unused core vertices, and restore orders in L! ways. The block representation is weighted; aggregating into its sum forgets individual permutations and signs. The core deck through floor(3d/2), with ports retained, reads defect d. The unmarked cumulant grading in [Littlewood's forward-edge result](https://github.com/eliottcassidy2000/each-problem/commit/c5cebff5c80bae39516fa5ab6c9fc81a2197bedf) is related but not equivalent.
