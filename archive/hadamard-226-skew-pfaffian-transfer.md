@@ -1,0 +1,2 @@
+# Translation: skew tournament matrix → two-component hyperbolic algebra
+Even selected SCC subsets contribute Pfaffian square 1; odd subsets contribute rank-one mark z via alternating kernel. Hence d±g multiply exactly across arbitrary ordinal factors; no singular divisions in the result. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a56530b09a82169d01bc8ce86f7b8e3e701d09df).
