@@ -1,0 +1,2 @@
+# Connected Burnside mark → divisor renewal
+The first marking coefficient reads n/2−cycle count/2+gcd pair sum. Conditional central-binomial ratio supplies endpoint weight. For the second moment write (a,b)=g(u,v), use gcd²/(ab)=1/(uv), odd gcd Riemann sum gives n/(u+v), and exact coprime integral =1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb174913bdbfb4267c1e9af1debab533f3be31bd)
