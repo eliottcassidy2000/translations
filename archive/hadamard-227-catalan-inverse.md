@@ -1,0 +1,2 @@
+# Translation: marked pullback → ballot inverse
+The inverse coefficient is (−q)^(n−j) [binom(2n,n−j)−binom(2n,n−j−1)]. The Catalan first column is the collapsed reciprocal partner. Positivity is exact in the matched measure cone, not the entire sequence cone. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ed50f110b7b91cc3d79350ab6c156d0e002887d).
