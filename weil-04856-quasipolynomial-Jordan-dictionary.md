@@ -1,0 +1,2 @@
+# Translation: rational quasipolynomial sequence → optimal indefinite self-adjoint moment space
+Each real rail is a nilpotent Jordan chain with anti-triangular Gram; conjugate pair is realification of complex symmetric form. Hankel leading block forces the exact negative index. Fixed H3,5,15 converse merging depends on even/odd origin, unlike one-rail ordinary counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0d59c91b11db74f6ba2bcfda223d1749fa830321).
