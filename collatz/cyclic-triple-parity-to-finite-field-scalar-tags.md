@@ -1,0 +1,5 @@
+# Cyclic triple parity code to finite-field scalar tag
+
+[Six-vertex minimal obstruction census](https://github.com/eliottcassidy2000/each-problem/commit/69cdccb3a3a28ae6b5b64e568eb479f159f6cb7a): actual Collatz parity-word bits label arcs, and a cyclic triple is a signed equality of three bits. Every five-site restriction can pass while the six-site pattern fails, exactly 19 minimal types. So a local observer is not a global constructor.
+
+[Scalar reader](https://github.com/eliottcassidy2000/each-problem/commit/ee6814d4a3f4b295e84c838e9a36b12705edc97e): choose primitive θ degree3 over F_q and distinct a_i. The logs e_i of θ+a_i have distinct sums for distinct triples by comparison of actual monic cubic products. Clone site i to 2^e_i, giving a single bit per realized cyclic triple in total triangle count; exterior homogeneous host reads it from one height. Max exponent O(n³), optimal for distinct triple sums. This exactly recovers what's present; it does not enforce local consistency or implement arbitrary hypergraphs. There is no implication from Collatz words to numerical descent or absolute shtuka.
