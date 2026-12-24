@@ -1,0 +1,3 @@
+# Continuous core arc to discrete divisor obstruction
+
+A safe interval of length ell, grid denominator q, extra speed w and threshold alpha<1/4 imply that if all grid points in the interval fail, the least signed residue of w mod q is at most 2alpha q/(q ell-2). This compiles high grids to a finite bank of residue speeds. [Sharp fixed-core example](https://github.com/eliottcassidy2000/each-problem/commit/cc116a3ebe5b915fbd9bf8758680d8742f36265b).
