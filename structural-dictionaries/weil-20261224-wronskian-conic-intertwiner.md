@@ -1,0 +1,4 @@
+# Exact opposite-observer dictionary
+- Weight-one parameter jet J vs F: conserved characteristic-p Wronskian 1−z^p, no common roots. [S43](https://github.com/eliottcassidy2000/each-problem/commit/a31cf8ec0fe535983afc6f43568952f596b38b74).
+- Pythagorean conic interior vs exterior: H maps centered spaces with A_I H+H A_E=0, HHᵀ=pI−A_I², HᵀH=pI−A_E²; conjugate remaining exceptional ±sqrt(p). [S44](https://github.com/eliottcassidy2000/each-problem/commit/9ff52fb7e9617260144859bdd70bbc69dc62a412). This is a true full spectral relation, not equality of graph objects.
+- Directed tree count tau and Hamilton count H: exact annealed covariance Σ n^(-2k) binom(n−k−1,k), but nonlinear scalar drift coupling fails already n8. [Strong witness](https://github.com/eliottcassidy2000/each-problem/commit/5cfddc3326f3f0d372b3a34e0e9c1154e0f2f33d). No CM, Moore57 or Chan–Pak global proof.
