@@ -1,0 +1,2 @@
+# Permutation edge-sign moment ↔ residual coupling
+Named graph orbit Walsh modes carry μ(F)^2. Remove constant/P3/C4 sectors; all remaining ≤1/25, exact on three complete bipartite patterns. Deletion parity/leaf constraints prove uniform residual bound from base n≤6. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4891e0ba5b18f6f2841db3a550f94b415195851f). Projection mixing, not native graph path dynamics.
