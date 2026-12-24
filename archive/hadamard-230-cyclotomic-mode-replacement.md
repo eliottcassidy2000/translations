@@ -1,0 +1,2 @@
+# Translation: cyclotomic spectrum → divisibility covering and positive lattice moves
+Peripheral roots belong to actual recurrent periods, not abstract action. For p^a primitive observer, equal mass and residue iff column shifts constant and aggregate shift zero. Nonnegative inverse = stars-and-bars, distance half L1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/704ada6bf4c60cb4517bd7045e0a876d27508953).
