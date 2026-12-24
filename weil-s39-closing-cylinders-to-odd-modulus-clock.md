@@ -1,0 +1,2 @@
+# Signed finite prefix ↔ closing exponential clock ↔ CRT images
+Source prescribed signed Collatz valuation word and fixed odd y prime to3. Target n_k exact affine exponential (one more odd step). Odd modulus M gives subgroup in units mod DM/gcd(M,y), exact phase period and image. Ternary isometry preserves every residue, other primes require common cyclic phase. No independent local-choice assumption. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c21f0b2379b7f844efdcb628ef83872e190c79a9).
