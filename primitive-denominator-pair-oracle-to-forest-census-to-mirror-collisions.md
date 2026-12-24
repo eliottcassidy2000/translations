@@ -1,0 +1,5 @@
+# Denominator strata → named pair forest → weighted collision floor
+
+[Primitive depth budget](https://github.com/eliottcassidy2000/each-problem/commit/7210bc594ca44d747a8d5937cab8cf0d12e89db3), [pair oracle](https://github.com/eliottcassidy2000/each-problem/commit/19e9de5136102766c477e922a99d8eab4a653b7e), [mirror collision floor](https://github.com/eliottcassidy2000/each-problem/commit/d667a6a633a42f053a8294b6579525e27f8802d9).
+
+The coordinate translation is from raw rational multiplier to its reduced unit orbit; raw pair incidence becomes a floor-sum count, primitive incidence its Möbius transform. Then a spanning tree of named pair overlaps prices a literal union, while Pascal tail counts price deep overlap. The complementary pigeonhole picture is a product of phase boxes: equal box addresses force actual nonzero differences, not independent bad bits. This forces a mirror-paired deep population at large denominators. A preselected CRT bank can fail flat census even though its residues are all units and distinct. The analogy with odd modular multiplication and Collatz carry is coordinate-level, not a convergence certificate.
