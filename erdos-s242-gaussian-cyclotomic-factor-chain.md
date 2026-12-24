@@ -1,0 +1,2 @@
+# Translation: equal sums -> antichain divisor board
+The sixth-power equation becomes a product of local owner chains and a thin norm window. Unit assignments or repeated prime exponent carry allow a sharp antichain capacity; exact square check recovers bases. This is stronger than a scalar residue signature and retains actual owners. https://github.com/eliottcassidy2000/each-problem/commit/34c21418060bda7c9203731378066283d089282c
