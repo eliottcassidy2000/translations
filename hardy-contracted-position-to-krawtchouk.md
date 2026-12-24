@@ -1,0 +1,3 @@
+# Contracted positions to Krawtchouk signal
+
+An even-edge path component has odd cardinality. Contract it to one odd-weight site. The global parity of a marked vertex is internal offset parity times the parity of its site's rank. The Fourier coefficient relative to the unmarked Hamilton count is then the expectation of the product of signed ranks selected by the odd mark-count blocks. A uniform subset of b ranks among B odd blocks yields coefficients of (1+z)^((B+1)/2)(1−z)^((B−1)/2). The [proof](https://github.com/eliottcassidy2000/each-problem/commit/348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2) closes the archived single-mark all-degree conjecture and gives an exact multiple-mark kernel on the even forest bank. Odd blocks under multiple marks require separate analysis.
