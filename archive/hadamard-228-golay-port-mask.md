@@ -1,0 +1,2 @@
+# Translation: pairwise port swap → projected self-orthogonal code
+The restriction V=P(C)|mask must satisfy V⊂V^perp, V^perp even and min distance4. Affine-column cap and six-slot forced-repeat argument exclude every mask except weights8,12. Actual Golay pair bank has 4 masks. Not yet an intrinsic tournament continuation symmetry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1ade78fd9cb50c0d886eaf99d5521a8e03644e5f).
