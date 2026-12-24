@@ -1,0 +1,3 @@
+# Greedy descent to sublevel connectivity; Pfaffian to named insertions
+
+A strict exchange graph is not a tournament. Contract equal-value components before comparing exits. In tournament deletion, retain the endpoint and consecutive-arc insertion register; combine with four-mark Pfaffian relations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bce42744ae5e79e43f79b78f1d8d37d04a6ca2e6).
