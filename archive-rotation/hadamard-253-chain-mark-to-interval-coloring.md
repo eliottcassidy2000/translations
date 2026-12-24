@@ -1,0 +1,2 @@
+# Physical chain marks to interval color graph
+Selected arcs enforce equal endpoint visit and inequality against every intervening outside vertex. Contract nonbranching paths and color their intersecting intervals; ordered start sweep gives exact factors. Restore nonempty visits by inclusion-exclusion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886)
