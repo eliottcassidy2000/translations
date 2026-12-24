@@ -1,0 +1,2 @@
+# Residue-lift collision ↔ signed Bernoulli kernel
+The coincidence event has measure p times simultaneous danger mass; matched Fourier harmonics give the B2 difference. A common gcd makes the event periodic, permitting local intersection via a centered primitive even though the global residuals are not independent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2cac3dd0a0318516e0419b01cc2af176fb90f03).
