@@ -1,0 +1,2 @@
+# Translation: local triangular flower → global norm-seven kernel
+Radius-two flower has two completions of its central seven-color clique; shared-distance-three equality forces same local type, seven shared residue values synchronize permutation. Thus exactly two geometric kernels, existing Fano face-map marking preserved. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/641d41a4d818576f1f312a3bb47d77ca7a9b9364).
