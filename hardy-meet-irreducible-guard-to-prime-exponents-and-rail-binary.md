@@ -1,0 +1,6 @@
+# Two exact inverse translations
+
+1. Intersection-closed availability family → proper meet-irreducible poset → minimum-width chain cover → prime-exponent guard list. The prime for a chain has exponent equal to the number of its members not containing the given rule index. All legal applicability sets are recovered by threshold intersections. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fb994ac9b4bb64f902c88ef2d97efca17bc48fc).
+2. Marked singleton Hamilton start count → divide by 168·3^a → sum of distinct powers of 2 → low-to-high 1/00 tiling → exact ordinal SCC reservoir word. This requires the specific seven rail and its intrinsic large module. Minimum distinguishing low-prefix budget L−2, versus a combinatorial rank code of ceil(log2 binom(a+b,b)) bits once the integer is known. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0daacb388593d30ca517ccdc675de2f55a5c8241).
+
+The [Fibonacci peeling law](https://github.com/eliottcassidy2000/each-problem/commit/6cdb33edb6fe710e2ab4be0405db9e7555c6ef9a) is another ordered parser, with a forced terminal step. Chain compression does not prove arbitrary temporal dynamics, and the carry-free scalar does not generalize to arbitrary tournament path sums.
