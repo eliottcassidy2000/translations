@@ -1,0 +1,7 @@
+# Shared phase components and primitive determinant limit
+
+[S6177](https://github.com/eliottcassidy2000/each-problem/commit/22447e6b83a6545fbb407703cbfbb64a969899a6) gives an exact finite gluing calculus. At every prime-power height the Pell width-zero condition is two phases, 0 and−1 modulo the lifted order, including the ramified exceptional primes. Two local signs must coincide whenever their periods share a factor; the period-gcd graph determines all compatible global sections and exactly 2^c complete residues. This complements [the signed-power clock](signed-clock-local-compatibility-and-square-class-cutoff.md): here phases are synchronized by a graph of period gcds, not square classes.
+
+[S6178](https://github.com/eliottcassidy2000/each-problem/commit/29ec881cb2a7c1f294bc7ce94036bfc6b84e0790) and [S6179](https://github.com/eliottcassidy2000/each-problem/commit/1dff3eccc993ef42c0c6d0e765284b4a98ce1c29) illustrate a second obstacle. Primitive points constrained by local divisibility live in a lattice with determinant product of line moduli. Below the geometric height-squared cutoff, angular separation gives a uniform volume bound. Above it the lattice can still contain one exceptionally aligned primitive point despite tiny predicted area. Thus successful local CRT gluing need not control extreme heights.
+
+These are explicit arithmetic analogues of compatible local parameters and global height, not an equivalence with an absolute shtuka, a universal cohomology theory, or an abc proof.
