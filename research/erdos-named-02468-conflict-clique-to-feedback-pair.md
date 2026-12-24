@@ -1,0 +1,2 @@
+# Clique odd-cycle conflict ↔ two-feedback word
+No disjoint triangle pair implies feedback-vertex cover ≤2 by finite obstruction kernel. Encode each remaining vertex by its two apex incidences and a transitive chain order. Eighteen-state two-path parity transfer computes H without exponential Hamilton enumeration. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c4bf1188b4b153eaae34eb7c18033b1df5ef0b34).
