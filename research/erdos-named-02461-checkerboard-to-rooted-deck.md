@@ -1,0 +1,2 @@
+# Signed checkerboard ↔ rooted tournament gluing
+Two fixed oriented size-two sectors have intrinsic low/high score labels. Their cross permutation matrix and complement share all row/column sums. The endpoint deletion isotypes also agree in the twelve order-seven residuals; named low-low direction restores the lost bit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bd608db669643bfc022f75badef226272f726691).
