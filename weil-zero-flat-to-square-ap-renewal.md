@@ -1,0 +1,2 @@
+# Translation: Parker field → p-adic zero-flat mass
+Retain all charts, not merely distinct charts. Unit square lifts freely; rank-r zero forms divide by p². Two distinct zero forms give product of square counts, three collinear forms give square AP, origin repeats. Distinctness only affects lower-order mass; no integer-square conclusion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/163714b4e865b34a61699fb5e09e66125aab2bb1).
