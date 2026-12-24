@@ -1,0 +1,2 @@
+# Translation: ternary inverse matching polynomial → class/tiling mass
+Ordinary P=∏M_L. For SC core anti involution permutes/reverses runs; fixed S_L=M_floor(L/2)(z²)+[even]zM_(L/2−1)(z²), paired M_L(z²). Merged=(P+Q)/2; H/Aut constant in all slots. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3a905094c81be65b4c9f668d5d83ab5104fdb197).
