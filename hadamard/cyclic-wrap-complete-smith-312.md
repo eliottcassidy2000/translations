@@ -1,0 +1,2 @@
+# Translation: triangle-wrapped ordinal path counts to integer Smith factors
+Physical upper blocks 9·4^gap J vanish in the first divided mod3 map; endpoint borders and cyclic permutation blocks determine its rank. Combine that with good-prime split at 2 and determinant magnitude to recover the whole module. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4164db3ee0e031ee7cfdb118b952c623739e020e).
