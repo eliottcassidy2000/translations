@@ -1,0 +1,5 @@
+# Primitive triples ↔ sorted cyclic tournament counts (scoped exact inverse)
+
+[Source proof](https://github.com/eliottcassidy2000/each-problem/commit/8f59bc956533d44bc7c189b1ab026ca5c717ad08).
+
+An unordered positive coprime pair of spinor-difference coordinates {x,y} maps to the Hamilton count of C3[TT_x,TT_y,K1], H=2+(2^x−1)(2^y−1). Recover S=x+y as ceil(log₂ H), and recover x,y as the two binary exponents in 2^S+3−H (or the repeated exponent at a single bit). The inverse includes a gcd check; designate an odd exponent as x to recover Euclidean spinors (m,n)=(x+y,y) and their primitive Pythagorean triple. The translation is reversible on these unordered spinor pairs; if both exponents are odd, the two designated spinors need not be the same primitive triple. It is not reversible from arbitrary tournament H, and loses the morphic Berggren cut order. Only φ(S)/2 values per dyadic band S≥3 can occur, all in a single non-1 mod3 class. Thus this exact geometric-arithmetic dictionary exposes the original coverage burden rather than solves it.
