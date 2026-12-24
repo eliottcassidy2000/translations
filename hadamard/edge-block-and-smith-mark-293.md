@@ -1,0 +1,2 @@
+# Two exact marked translations
+Weighted arc flips translate to signed oriented blocks, while changing DRT marked vertex translates to its critical group class and a ±2 shear. The class itself has order n at n≥7. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b26075c86280b99bba671c541db0088263022d23).
