@@ -1,0 +1,2 @@
+# Moser projection ↔ Fibonacci-cube transfer polynomial
+Even-mask fiber is an independent cube of available odd positions. P(z)=[1,1][[z,1],[1,1]]^(m−1)[z^ε,1]^T; P(1) gate count, P(2) fibbinary count, P(4) collision mass. Conditional hidden bits ~0.552786 m; the next parity-shift gate preserves the actual complement. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b590d0af5f875e1baa75eeba5be4fb46951f5527).
