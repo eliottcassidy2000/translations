@@ -1,0 +1,5 @@
+# Translation: sliding intervals → Fourier match → CRT source capacity
+
+Sources [315](https://github.com/eliottcassidy2000/each-problem/commit/57428848a28fa1885c86ae5c2fb32fa4ed8a0df5), [316](https://github.com/eliottcassidy2000/each-problem/commit/14c87eb59bfadb18514d1096287df3c3572dc402), [317](https://github.com/eliottcassidy2000/each-problem/commit/ea7f751edb68ce830796b0d1aef915e3ca9636ae).
+
+A single comb on a unit-length window has constant exact mass. On shorter windows Fourier matching shows that distinct speeds couple only on common lcm harmonics, and the Bernoulli evaluator computes the covariance. Exact two-arc nesting removes full periods and keeps fractional widths, giving a whole phase distribution rather than only a floor. On rational common shift grids, independent prime-power coordinates give a product-measure concentration proof, conditional on the initial fractional cell. This translates window analysis into a fractional prime-incidence capacity problem. The resulting bound is on sums of individual comb masses and cannot replace a true union calculation or certify a named predecessor automatically.
