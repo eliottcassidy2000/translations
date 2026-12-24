@@ -1,0 +1,3 @@
+# Lane slices -> bipartite compatibility cycles
+Source S232 edfbf4c135bd05c97e9f8eb1d05babd17a72ccd5; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/262e6bdf2489e2ff2f9cb724e4aaa802687c1a6d/tournament-metagraph/erdos-named-02418-s232-moser-lane-hodge-mixed-square-basis.md).
+Word maps to midpoint of compatible pair edge; flip maps through common fixed-lane vertex. The empty-lane double-star contracts all tree edges. For nonempty A,B, choose min bits a,b and fill the mixed square; image in residual basis is [A,B]−[A−a,B]−[A,B−b]+[A−a,B−b], ignoring tree edges. Unitriangular inverse gives the full integral lift, any omitted basis square contributes one missing rank. The actual LRC packet map is still a separate proof obligation.
