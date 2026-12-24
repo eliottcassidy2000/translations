@@ -1,0 +1,2 @@
+# Signed path position ↔ named port error
+The alternating position read reduces to two explicit defects and a unit factor, in every characteristic. This proves the separate signed identity, not equivalence with the whole OCF. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/05b46f80fc6eac458c8e3c825cdbd29763c6b2a4).
