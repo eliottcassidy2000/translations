@@ -1,0 +1,2 @@
+# Translation: Collatz Fermat-line landing → prime-power order bank
+Root −1 in iterated squaring occurs exactly at a prescribed dyadic order. Fold squarings mod2^M+1; one terminal gcd retrieves all landing-supported prime-power factors rather than only the Pépin stage. Exact F5–F15 disjointness, no higher-rung theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d4b51e44cac6179a63a4a44a5fa25a0023181f3).
