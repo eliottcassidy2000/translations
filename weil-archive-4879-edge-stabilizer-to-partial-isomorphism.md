@@ -1,0 +1,2 @@
+# Equitable cross board → edge subgroup → root holonomy
+[Transfer234](https://github.com/eliottcassidy2000/each-problem/commit/542c24ebca183d63cec07945adcff5de366266a3). Prime p, prime-order ℓ power f<ℓ gives incompatible p(k modℓ)=fk for nonuniform regular crossing. At p7 all edge stabilizers inject into both groups; transport root element through domains then impose cycle checks. At p11 explicit one-sided kernel breaks unique lifting. Retain quotient and kernels, not a scalar phase.
