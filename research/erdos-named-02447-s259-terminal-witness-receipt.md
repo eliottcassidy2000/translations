@@ -1,0 +1,2 @@
+# Observer obligation → proof-bearing terminal
+[S259](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lean/TournamentH7/TournamentH7/LRCObserverGluingLedger.lean) packages conditional coverage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8924d7f0e6a80f8c454c24ac3ed8a1da0434bd19) supplies exact quotient/remainder producer, all nine literal rows and two all-height apex families. Existing Mreach_ge_of_lonely_instant consumes the mathematical premise. Uncompiled interface sketch; global coverage open.
