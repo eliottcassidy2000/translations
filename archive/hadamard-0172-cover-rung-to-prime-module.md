@@ -1,0 +1,2 @@
+# First primitive cover → physical module
+Rotation divides all ordered-cover counts by p, top f(p)=p! is primitive after dividing. If first nonzero residue is at c0, C3[R,TT_(c0−1),TT_(c0−1)] has unique maximal-run term (t!)²f(c0). Endpoint primitive, H primitive after p, no assumption all circulants have H/p unit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e02dc126a6f9ad44d1b9ef7599c3037b25efc76c)
