@@ -1,0 +1,5 @@
+# Translation: weighted overlap → cut graph → rational certificate
+
+Proofs: [312](https://github.com/eliottcassidy2000/each-problem/commit/21c3f7f6183eaa8008124e33a322aed4eaa7b5ec), [313](https://github.com/eliottcassidy2000/each-problem/commit/f98ed7c7037bf0f77ec59e56877dcca47cea2b7d), [314](https://github.com/eliottcassidy2000/each-problem/commit/7892d62a3654c96f2f9139614dda490a3ef72470).
+
+The S348–S350 Hunter assembly transfers into (i) finite multiplicative ratio incidence graphs, (ii) a Farey largest-gap capacity argument, (iii) a confluent lattice of rigid gcd blocks. A high-weight cut certificate is about the total uncovered mass; a rational point height bound is about existence; rigid merging certifies bad-set intersections for inclusion-exclusion but does not commute with taking a union. For a concrete block, test all arithmetic hypotheses first, and retain the actual predecessor interval if attempting another cascade. A failed sufficient merge does not rule out a common-only intersection ({1,14,17}).
