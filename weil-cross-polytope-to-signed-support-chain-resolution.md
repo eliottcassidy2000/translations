@@ -1,0 +1,2 @@
+# Translation: AP-root cross-polytope → signed-chain fan
+A height-one vector indexed by a nonempty signed support becomes a ray; nested supports form cones. Unimodularity and height-one crepancy follow from consecutive signed-coordinate increments. Frobenius exchanges signed supports with their negatives. The resolution retains geometric twist but not arithmetic Schur addition. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/43d502894d7bf9f8129838304154b72f7d481046).
