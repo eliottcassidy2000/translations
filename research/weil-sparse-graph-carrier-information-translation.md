@@ -1,0 +1,2 @@
+# Sparse graph symmetry ↔ class capacity
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/87a339084b6edd639edcd85fc72202b55bff64e7). Euler deficit is a named budget: odd automorphism order forbids repeated or symmetric tree components, turning a graph with E=V−1 into a pseudoforest code plus O(N/log N) additional edges. This is a capacity bound, not a computational reduction or a full quadratic carrier construction.
