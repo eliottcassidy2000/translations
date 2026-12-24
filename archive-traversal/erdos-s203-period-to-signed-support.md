@@ -1,0 +1,2 @@
+# Primitive clock → signed support
+For q<N all unit numerators collapse to divisor nonoccupancy; for q=N with no multiples N the unit inverse sign pair decides strict/one-sided/two-sided binding. The two sidecars vary independently except at the empty-support CRT corner. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8424622a67107a555109d9c2ada3aa8190abbf66/lonely-runner/erdos-named-02389-s203-joint-boundary-clock.md)
