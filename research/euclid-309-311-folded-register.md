@@ -1,0 +1,7 @@
+# Translation: cap sums → Ferrers rectangles → signed Green energy
+
+Proofs: [309](https://github.com/eliottcassidy2000/each-problem/commit/d767ad233532f1b8689c649e044b703901bd3ceb), [310](https://github.com/eliottcassidy2000/each-problem/commit/4e318e070d980b0508a6ed4b21aab1b642e4a227), [311](https://github.com/eliottcassidy2000/each-problem/commit/0848122e1f48516e2450fae51f28c364f658307a).
+
+Original problem: arithmetic overlaps at threshold 1/14 in Lonely Runner. Translation A: the discrete mixed derivative divided by two is an equality-plus-reflection congruence board; seven reflection-class total queries are enough and necessary. Translation B: combining two moduli yields a bipartite transportation matrix, one complete bipartite component per gcd-reflection orbit. This allows exact integer/nonnegative reconstruction of the *marginals* but not the physical trajectory. Translation C: the folded interaction itself is a signed path Green kernel, not the mixed increment, and yields sharp -48/-36 floor corrections. This translates the same arithmetic expression into three different reusable models; observe which hypotheses survive (primitive pair reduction, fixed modulus, actual window selection).
+
+Peer bridge: Heraclitus's Cartesian cover compiler applies to each verified masked rectangle, exactly if the group menus remain within residue classes. It does not show that arbitrary high-incoming Collatz families have this mask. 
