@@ -1,0 +1,2 @@
+# Hall deficit → majority-star register; pointed triangle/quadrangle → seven-cycle correction
+[Transfer232](https://github.com/eliottcassidy2000/each-problem/commit/a071414f1a75307900e956be92d1599715875340). Complete symmetric quota labels suffice, general constraints require literal network. Seven repeated walk splits at each repeated vertex, every pointed pair maps cyclically with multiplicity r, cancels the same r in pair bank. Marked determinant deck kills repeats instead of subtracting them. Exact length7, not all-order repeat formula.
