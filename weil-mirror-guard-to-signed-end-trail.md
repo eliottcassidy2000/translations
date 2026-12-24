@@ -1,0 +1,2 @@
+# Translation: mirror guard ↔ signed-end trail
+Pair signed ends of the disagreement edge orbits, cut repeated signed states, and flip whole packets simultaneously. Score and chosen mirror preserved; Hamilton count is not. Shared assignment join rather than independent reversal of mirrored edges. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/54e1e8ab70c68208274fb01d83059f138514015f).
