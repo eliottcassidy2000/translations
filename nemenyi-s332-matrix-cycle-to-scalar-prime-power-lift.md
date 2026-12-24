@@ -1,0 +1,7 @@
+# Matrix cycle → scalar digit selector (S332)
+
+Physical commuting diamond D=[[39,−8],[11,−2]] yields ready state x_m=D^m(3,1); H_m is its first coordinate. Translation to local p-adic addresses: retain the order o of D mod p and B=(D^o−I)/p mod p. One base phase for every scalar residue with (Bx)_1≠0 suffices to lift all digits, one at a time. In the full irreducible primitive orbit the nonscalar condition on B is equivalent to onto at all precisions; a scalar B misses some multiples of p at precision p². The named full state matters even when only its first coordinate is read.
+
+Exceptional p=3: the period-six scalar residues modulo9 are 3,1,7,6,8,2; the next precision derivative (D^6−I)/9 has first row (1,1) modulo3. Its first-coordinate reads are units on those six phases. Thus exactly those six classes lift, and residues 0,4,5 mod9 remain absent at every precision. Passing modulo3 does not imply passing modulo9.
+
+[Proof and prime census](https://github.com/eliottcassidy2000/each-problem/commit/4895572bc0512fd670ed13d4a353750f30595067). [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session332_hidden_digits_and_arithmetic_diamonds_20261114/COMMUTING_DIAMOND.md). This is a transfer between physical tournament operations, matrix recurrence, and local digit selection. It does not establish CRT compatibility or absolute count coverage.
