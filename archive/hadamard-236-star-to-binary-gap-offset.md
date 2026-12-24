@@ -1,0 +1,2 @@
+# Translation: marked TT shores → binary amplitude and pair-gap offset
+For TT I,O, B=sum 2^successors and E=sum_{a<b in Y}(2^(b−a−1)+1[adjacent]); the physical missing bridge changes the offset not slope. General arbitrary shore formula retains both path cover registers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1e7a0150c110973523256c0f2eb93b4e8bfb6fe).
