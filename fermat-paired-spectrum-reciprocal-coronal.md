@@ -1,0 +1,3 @@
+# Reciprocal spectral read of a paired tournament core
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/60678e29a8abebed10ec93778ba8c9f884957214). Carrier: m data pairs with internal arrow and checkerboard cross arcs. In the sum/difference frame, Schur elimination gives a skew characteristic polynomial and rank-one coronal, both at λ=z+1/(4z). Switching z to 1/(4z) leaves λ unchanged but changes coefficients; the two linear equations are invertible over the rational-function field. Hence paired-core adjacency spectrum is equivalent to the joint skew spectrum and ones-vector resolvent. This translation does not reconstruct the entire skew matrix or Hamilton counts; adding outer portals changes the read.
