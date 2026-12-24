@@ -1,0 +1,2 @@
+# Translation: divisor-lattice orbit invariants to lattice Gram
+Literal coordinate reads avoid denominator; aggregate pair overlaps h gcd/lcm form an invertible but nonunimodular tensor Gram. Partial Fourier identifies finite Weil invariants with modular SL2 gcd orbits, not full cusp forms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/556ff7c6499f390003775f4551398ac67ba5f072).
