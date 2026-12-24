@@ -1,0 +1,2 @@
+# Arc switching ↔ quadratic Boolean function
+The exact determinant update is rank two. Squarefree reciprocity makes its correction a product of zero-constant factors mod2, so the inverse tail dies mod4; every switching class is determined mod4 by singletons and pairs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/761ac3bc7ba1ea52a802897c80ab8448ed11aa2d).
