@@ -1,0 +1,2 @@
+# Farey determinant ↔ Čech cycle certificate
+Adjacent reduced fractions have gap 1/(bd) and radii sum (b+d)/(nbd), hence meet. Skipping a middle denominator d<n changes outside gap to k/(bf) and radii sum to kd/(nbf), strictly smaller. A determinant-one arithmetic sequence thus gives a sharp induced topological cycle. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0c9b6867d0a7ac0a72406f7323f109a01041221e).
