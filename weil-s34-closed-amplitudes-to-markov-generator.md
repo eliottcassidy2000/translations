@@ -1,0 +1,2 @@
+# Closed amplitudes ↔ spectrum ↔ Markov refinement
+Source: central inversion-symmetric finite group face density. Closed triangulations preserve only squared channel multisets by dimension, with signs and within-dimension labels lost. For distinct positive real isotypic scalars any real homogeneous Markov generator averages to the principal logarithm; Markov positivity of this log is the decisive test. S3 exact b²≤a, not just positive b. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/973e4702e6e596d2f34b7db092db67141267470e).
