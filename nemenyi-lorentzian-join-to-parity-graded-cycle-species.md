@@ -1,0 +1,3 @@
+# Dictionary: Lorentzian scalar join ↔ rooted path/complement species
+
+The one-return cut permits at most one crossing cycle in a disjoint pack. Retain the parity (or exact length) of the marked path on each shore and the full residual polynomial. The odd-parity convolution produces the crossing cycle contribution. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/61c3e819cfb921ee59436a44b9bae745e5d2689f). Evaluating all odd length fugacities at 2 gives the inherited Lorentzian H value. [Deck boundary](https://github.com/eliottcassidy2000/each-problem/commit/6f058bb8d0e9de48b6be9157db8fe06583855190) explains which spanning term needs marking. The inverse from H alone does not exist in general.
