@@ -1,0 +1,3 @@
+# Grammar SCCs ↔ finite run budgets
+https://github.com/eliottcassidy2000/each-problem/commit/9b1da75387f7675345637731ef8c834319f8a516
+In CNF contract dependency SCCs. For any maximal same-component parse path, concatenate left and right offshoot yields; return from end variable to start using productive contexts. Pumping imposes unary projections on both shores. DAG induction bounds runs by (r0+2)2^h; N≤X has only O(log(X)^R) possible witness outputs. This generalizes finite state to arbitrary context-free encoded pair languages.
