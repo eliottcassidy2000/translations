@@ -1,0 +1,2 @@
+# Translation: signed adjacency-position identity to multiport matchings
+Each gap records a directed path on a named subset. Squarefree multiplication enforces no repeated sites across a signed pairing; border adds two exposed paths; F(-X) contributes a signed free path. Coefficient parity tracks reversed endpoint lists. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/10f692c214ec6d2592d20179fbef2adbc6207386).
