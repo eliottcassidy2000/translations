@@ -1,0 +1,2 @@
+# Twin-run gluing ↔ cycle-index inverse
+Ordinary inflation sends p_l to p_l/(1−p_l); the inverse is q_l/(1+q_l). A fixed singleton under converse inflates to a reversed transitive path, so its substitution is (p1+p2)/(1−p2); the inverse is (q1−q2)/(1+q2). Even-cycle substitutions are geometric. This keeps the named involution rather than projecting to scalar class totals. [Primary proof](https://github.com/eliottcassidy2000/each-problem/commit/4af6d8b276fb904c115beb9ea26adc133b64d722).
