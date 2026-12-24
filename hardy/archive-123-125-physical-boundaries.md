@@ -1,0 +1,5 @@
+# 123–125 translation dictionary
+- Arc usage/ordinal sum => internal normalized decks + directed endpoint-product seams (with multiplicities). Euler trails on endpoint types give sufficient reorderings. Equal slot profiles of symmetric children balance pinned endpoints without global self-converse symmetry.
+- Binary Monsky row-zero operator => constant-block quotient and zero-sum P-primary child kernels, P=x²+x+1. Even-size columns vanish from the quotient; diagonal shifts leave P invariant. Pure Selmer, not rank.
+- Positive binomial transport => Lagrange-inverse Catalan triangle => deterministic signed error operator. Exact inverse is integral but not positive; its absolute row sums are walk-prefix partition functions.
+[123](https://github.com/eliottcassidy2000/each-problem/commit/b7e70f0733c94077a99297f9b4ad0f18b71770f9) · [124](https://github.com/eliottcassidy2000/each-problem/commit/b8ee44ddbf02f6327e58c7b43e94d0ade3257321) · [125](https://github.com/eliottcassidy2000/each-problem/commit/23297cd4cbf904bdf4a394c5040d86d869e93784)
