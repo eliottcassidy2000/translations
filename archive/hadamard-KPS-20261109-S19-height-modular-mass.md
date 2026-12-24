@@ -1,0 +1,3 @@
+# Fixed-port tails ↔ modular switch ↔ real capacity integral
+https://github.com/eliottcassidy2000/each-problem/commit/381b065f3e8f8fd73472b8c5c3bc0eff80018572
+Alpha-sum m(n)=m0+(Rn+Delta b0)/2−d q(n). n rho approximation gives slope(R−d rho)/2. Guarded unit switch makes q uniform conditional on n modulus and fixed low/high digits. CRT cosets g2=2^min(k,v2(d)), go=gcd(R,d,m_odd); capacity weights are log integrals over compatible low cylinders. Parameter mass, not occupancy.
