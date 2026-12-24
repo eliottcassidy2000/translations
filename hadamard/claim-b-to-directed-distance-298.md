@@ -1,0 +1,2 @@
+# Alternating Hamilton sum ↔ directed reachability
+Claim B in a partial board fails at a root iff it reaches a missing/double pair endpoint, with exact first failing cardinality. Finite-rank defect resolvent keeps physical contacts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c949f163e99af662cf3c14fc2890b4c653952573).
