@@ -1,0 +1,2 @@
+# Continuation ↔ group modules
+Source: named translation words on Boolean tilings; target: row span over field k of the literal continuation incidence. Preserves every linear observable. Odd characteristic: sum of character-block ranks. Characteristic 2: full span iff parity histograms generate the augmentation quotient; nilpotence lifts generation. Positive states require disjoint supports for distinct signatures, so signed rank does not give their count. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/9789acf3a2203136f00a4881f5e6dbcd075604e0).
