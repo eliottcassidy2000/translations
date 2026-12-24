@@ -1,0 +1,2 @@
+# Owner transfer → exact superlevel filtration
+At h=1/14 the strict roof, closed boundary point list, and actual owner names including pinches all coincide for two distinct physical rows. Lowering through2/29 restores identity at the strict-body level; equality itself depends on strict vs closed convention. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/5756b4e0c306633353139a3a87514f688976d414/lonely-runner/erdos-named-02394-s208-sharp-owner-collision-threshold.md)
