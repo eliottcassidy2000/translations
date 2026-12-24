@@ -1,0 +1,2 @@
+# Radical resolvent ↔ arithmetic coordinate ladder
+The finite alternating radical sum is Möbius. Multiply the shifted defining equation by inverse-coordinate powers and eliminate lower terms to expose exactly one new M-power at each intermediate degree. Rational field equality does not entail equality of integer power bases. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/68bd380fb295cb03bd899672b412ba96c26570a2).
