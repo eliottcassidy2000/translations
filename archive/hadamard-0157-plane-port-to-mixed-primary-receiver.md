@@ -1,0 +1,3 @@
+# Translation: actual port words → modular A,D actions → CRT programmable state
+On the diagonal physical plane, A^-1 exists at every finite modulus and can be simulated by positive powers of M2. Thus D means M3 after that inverse power, not an illegal negative graph. Every pair modulo 2^a3^b with h≡1 mod3 occurs. Integer heights and the excluded (3,1,2) ray remain different predicates.
+https://github.com/eliottcassidy2000/each-problem/commit/1f2da68956c0d5e14ec986c2c7f1226d2f22849d
