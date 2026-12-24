@@ -1,0 +1,5 @@
+# Translation: physical comb capture → ratio clique → valuation-chain independence
+
+Sources [318](https://github.com/eliottcassidy2000/each-problem/commit/89d78e2e2578ac15fd69bcae47e1e70c2ea8fc33), [319](https://github.com/eliottcassidy2000/each-problem/commit/a797f163888e45e213581821b550293948f2fc2e), [320](https://github.com/eliottcassidy2000/each-problem/commit/01eaed4e870242de8c45cd16b0d6a795b95b6b66).
+
+The same modular comb family admits an exact multi-scale organization. First count center containment without summing rounded per-tooth counts. Then use pairwise worst-phase weights on the actual ratio graph to get a robust Hunter tree certificate. Finally recognize the special phase-invariant pair independence locus as a partial order on the prime valuations of speeds. In a valuation chain, averaging over q translates resets exactly one event without affecting the others, producing full Bernoulli product law. This is a restricted structural route to a thirteen-speed result; arbitrary phase-specific pair equality and zero total signed defect are weaker properties and do not establish the chain.
