@@ -1,0 +1,2 @@
+# Crossing fixed sets → marked vertex orbits → error
+[Transfer233](https://github.com/eliottcassidy2000/each-problem/commit/aa54542a23b0ffce8025091789f30387036bd8f1). For fixed α,β cycle lengths d,e, gcd(d,e) crossing orbits, contributions per row/column e/g,d/g. Extract coefficients at r then use fixed-point character for marked Burnside. Stable two-cell split distinguished by scores; larger cases need different partition proof. Native metagraph count not recovered from naked total.
