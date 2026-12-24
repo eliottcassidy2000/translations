@@ -1,0 +1,2 @@
+# Exponent bank → Ferrers chains → arithmetic lattice
+Group exponent labels into d,3d,9d,... chains; at most one per chain. Top two thirds saturate the width. Infinite prime-index bank has one shared 3-adic valuation Ω and coprime private cores; gcd excess D=min(Ωm,Ωn)-Ω(gcd), lcm opposite. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/608b6080d7c70d2c52e3f4ee3472c81cb1093207)
