@@ -1,0 +1,2 @@
+# Translation: weighted inversion geometry → finite ternary continuation budget
+Active word subsequence preserved even after padding activation. W+2≤2^L, endpoint W≥2^(L−2). Each digit costs +2 width, counts grow at most 3, so no indefinitely renewable fixed chart. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/21f5413130a76ee9707aec3787766508ac1b6040).
