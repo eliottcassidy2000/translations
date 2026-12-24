@@ -1,0 +1,2 @@
+# Ordered/unordered triple ↔ rare automorphism sector
+Difference of marker counts isolates actual permutation 3-cycles. At a marked 3-cycle, only exterior cycles divisible by three can break the module condition; the exact deletion factor is 1−4^{−b}. At high order the nonmodule fraction is asymptotic to (n−3)_3·2^{−2n+8}. This is a genuine cycle-index transport law, not an equality of scalar counts from different quotients. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24370e79efb308c0444663cf41db328591f9deaa).
