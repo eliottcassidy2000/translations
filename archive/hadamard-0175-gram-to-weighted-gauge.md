@@ -1,0 +1,2 @@
+# Weighted balance → Gram square roots → switch H
+Odd positive-kernel gauge canonical (prior source). At order5 all weights either 1^5 or (3,3,1,1,1), forced regular pentagon or C3[1,1,C3]. Their real skew square roots have two or four feasible sign patterns; the extra root reverses the light C3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5cc93bc9c1cb1ad01045b4dc31fbddb8df8d4d8a)
