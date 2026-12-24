@@ -1,0 +1,2 @@
+# Translation from binomial Newton to prime-power support graphs
+binom(binom(n,2),j) → labeled edge subsets → supports of d vertices → graph without isolated vertices; product of delta_d's gives multinomial chunk labels; matching components give valuation via symmetric orbit factor. This extra p-adic grade sharpens the nonunit tail of S25's additive-line Fourier representation. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/3e13ff93cb4c2c454fce1575b105012889d19e3e).
