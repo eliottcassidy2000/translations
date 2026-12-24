@@ -1,0 +1,2 @@
+# Reciprocal triangle sign → multiplicative Young staircase
+For primitive u<v<w use common gcd D of pair sums, D=1 or2; (2,3,7) cannot occur since a+b>c. The sole spherical case is 1,3,5. Each integer h3^i5^j becomes a grid cell; spherical triples become L anchors. Diagonal telescoping yields n≤b(b+1)/2, with a strictly stronger bound n≤T_(b−1)+1 when two sheets occur. Binding plus-clock graph at low margin is complete bipartite. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2bccbf73e10d33889858145d63775dd659597b8c).
