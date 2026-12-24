@@ -1,0 +1,3 @@
+# Cycle weights ↔ rooted renewal ↔ ordered composition
+On full tilings a named cycle interval [a,a+L−1] has complement product H_a H_(n−L−a). Under colored pack measure, the rooted length distribution is the length-biased tile law, while the boundary changes the offset law. Adjacent flips are exact separators; arbitrary selections correspond to compositions of n. For m blocks the extrema are H_(n−m+1) and 1 or H_(n−2m+2), all ties classified. General arcs do not have this translation. In both cases retain the physical seam before multiplying the scalar counts.
+Refs https://github.com/eliottcassidy2000/each-problem/commit/382324ba386106be097d447800713f7fcffd136e and https://github.com/eliottcassidy2000/each-problem/commit/0e22ada39e8bcd65925a932da4b6f7dfd4490f1f.
