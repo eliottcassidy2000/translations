@@ -1,0 +1,2 @@
+# Exterior permutation closures to symmetric tridiagonal spectrum
+Delete even-length sites, then use odd-cycle EGF exp(v atanh x). Rotate polynomial variable by i, divide by the forced root, and recover Jacobi characteristic determinant. The eigenvalue pairs read the complete weighted count distribution when all seams are available. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2078517eb1f0b8a91c24bcc92a564b278fc2ac17)
