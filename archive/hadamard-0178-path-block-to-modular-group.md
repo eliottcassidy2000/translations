@@ -1,0 +1,2 @@
+# Physical positive words → finite matrix group
+At odd modulus finite invertible block semigroup includes inverses as positive powers. Transvection Lie directions allow primitive state corrections. At 3 use level-j rank-one conjugates; at2 keep four named seeds and J^8 binomial carry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cf2c37dbc32fa63da985c341e7cb4e57c403b0fa)
