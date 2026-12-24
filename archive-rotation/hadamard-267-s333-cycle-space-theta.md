@@ -1,0 +1,3 @@
+# Trijection one-less-edge carrier ↔ matching cycle cube ↔ forbidden affine contact cylinders
+
+A cycle exchange gives a matching iff no two reference-nonmatching edges at a vertex both turn on. This turns degree constraints into codimension1/2 affine bad cylinders. The first nontrivial top capacity is one physical theta, not three independent binary choices. https://github.com/eliottcassidy2000/each-problem/commit/6da253a959741784f2fa309c8f7f8a378277fdf3
