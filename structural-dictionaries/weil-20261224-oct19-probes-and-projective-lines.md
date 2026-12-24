@@ -1,0 +1,4 @@
+# Exact budget dictionary
+Unimodular source-free basis -> joint deletion column gcd (j+1)/gcd(j+1,lcm1..M) -> optimal digit probes by sum of high place values [proof](https://github.com/eliottcassidy2000/each-problem/commit/9e6fd5095cdbdcd8318161c9006a3b9ac5430e4e).
+Fixed-size subset character -> common-phase integral -> Bessel damping -> optimize Cauchy radius [proof](https://github.com/eliottcassidy2000/each-problem/commit/2fc8df8eaaab032a90fe319a5ae5c77a5d94fc26).
+Rank3 relation column plane -> zero-line complement gives rank1 circuit, point complement rank2 -> weighted pair capacity and small support residual [proof](https://github.com/eliottcassidy2000/each-problem/commit/b8b46c4b9eaea8420a951fe4eb9f779c97ac28fa). These are defined finite information measurements, not a global equivalence of automata, Carmichael or LRC.
