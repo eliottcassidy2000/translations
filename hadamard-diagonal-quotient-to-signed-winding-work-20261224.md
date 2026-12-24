@@ -1,0 +1,5 @@
+## Radical and diagonal → one-extra-bit price
+A uniform t-plane repairs an alternating form precisely by reading its radical, and a nonalternating form additionally needs the diagonal in the port span. [Exact census](https://github.com/eliottcassidy2000/each-problem/commit/907ebd9c3a8b4a522e31e1f683b841d0205e55e5).
+## Cycle winding → physical crossing budget
+At the deep-wrap split ceiling, minimum work is r(q−rL), with r winding-one active cycles. Equality forces all swaps between the active and zero-winding tokens. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4ff9be8c150173954c89f6289851c18d649100e5).
+The [full domino nullity formula](https://github.com/eliottcassidy2000/each-problem/commit/2ac3ffe7de97c3a902944f4f5df2a1f00d1fa947) uses quotient parity rather than raw size. These are exact translations in their respective marked models, not implications between global conjectures.
