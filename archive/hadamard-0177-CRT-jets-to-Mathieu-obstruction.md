@@ -1,0 +1,2 @@
+# Local residue → simultaneous null-power witness
+Choose C unit at repeated α and vanishing to full G orders elsewhere. Tune F0 jet to F+log(U) with F0(α)=0. P=C(F0+Gy)^(p−1); integrated exponential truncation gives exact residue cancellation every power. Multiply by (x−α)^(p−1) to expose the surviving simple pole. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae5a5c410e21946caacdd453dbb2a3bf5588ea6b)
