@@ -1,0 +1,2 @@
+# Translation: odd-cycle polynomial → physical run response cost
+Pascal transform f(j)=Σ binom(j,k)F_k. Induced positive packing inclusion forces first missing response excess. On ×3 one birth preserving first2, F3 excess≥2·3^(n−1). Actual context with at most3 slots pays a3 times this. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f79043ca85dd7f20326c261fd26736c7e0d95b2d).
