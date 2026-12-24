@@ -1,0 +1,4 @@
+## Cokernel → local ring → valuation clock
+The cubic stencil quotient has a rank-three presentation. A ramified 31-adic branch turns the uniformizer exponent 2a+1 into unequal Smith valuations a,a+1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/70dc128eea62b3479ac2ab84b9844be721113904).
+## Active coordinate → exact period; common flags → exact low-dimensional code
+The least active row valuation determines the named column translation period, not its Smith rank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/491319357bb3679bf4f65eb90543fb0661b0294a). In contrast, the zero-flag span recovers every two-dimensional rank-six detector code exactly. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9b955f28102faa39076360d9bdf0ba28bf66f476). These correspondences do not establish a dynamical or geometric conjecture.
