@@ -1,0 +1,3 @@
+# First-excess carry ↔ twisted neighbor defect
+
+The binomial convolution at 2b−1 admits a three-state anti-periodic carry. Above a sufficient radix threshold the one-excursion weight deficit beats all multi-excursion corrections, so optimize a binary path with complemented seam. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/add1ccc5134bc3b0b277a2328d98c0929b98792f). A different literal successor compiler gives exact rational clean runs via a sparse prefix graph [here](https://github.com/eliottcassidy2000/each-problem/commit/73b280cedf5ce7b57ae3932cce56e6f8426a86cb).
