@@ -1,0 +1,3 @@
+# Translation: digit split to physical period memory
+
+A cyclic nilpotent Newton module becomes a triangular tensor indexed by the top digit and remaining address. The degree cap controls just the highest coefficient field; for binary data that coefficient is the column population modulo p. The associated complete weight enumerator counts physical lift choices. The Hamming distance to the previous-period subspace tests true new symmetry rather than scalar degree. [Pointwise fresh-period distance](https://github.com/eliottcassidy2000/each-problem/commit/2982c1487e9e4bbcad4308627615dd035686d279); [binary population enumerator](https://github.com/eliottcassidy2000/each-problem/commit/29ab89ed6e2e127cfd61f89d360d574c7ecaa16e).
