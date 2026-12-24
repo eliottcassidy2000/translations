@@ -1,0 +1,3 @@
+# Translation: presence cube → square-zero algebra → Catalan inverse
+Suspension H+D is P+P²−1, so full H-cube recovered by finite Catalan inverse. Higher Möbius support equals full-cover odd-cycle weight plus I(Omega,4) minus parity. All even-order interactions vanish iff induced switch set transitive; odd interactions positive. Modular inverse loses only the explicit factorial 3-adic height, sharp in formal comparison module, not all physical tournament collisions.
+https://github.com/eliottcassidy2000/each-problem/commit/dc83f9a31dd5f532c5337f13b60b283193df3856
