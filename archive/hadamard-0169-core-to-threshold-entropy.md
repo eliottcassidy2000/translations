@@ -1,0 +1,2 @@
+# Minimal graph core → ownership and ordered binary bank
+Terminal suffix F fixes threshold k−|F|+[owner∈F] in C and requires all its owners' children. Counting t-degenerate C by backwards arc choices gives P=prod sum_{i≤t} binom(j,i); factorial relabelling changes only O(k² log k) in log count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9a227129e3fa2e3848f6bb56a81d5f496a94f87)
