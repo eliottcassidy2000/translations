@@ -1,0 +1,2 @@
+# Odd antipode → integral parity → sharp local read
+Normalize e, q and signed endpoint differences by 2. Seven physical transitive states exhibit all lattice directions. The exact mixed mod4 condition in the smallest read bank is a single bit; the ordinal product's even middle channel controls a sharp locality window. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4d2b6fb4e0e6671cd43adf6d21c8b9bffd744f56).
