@@ -1,0 +1,2 @@
+# Arc flip ↔ weighted Rademacher sum
+Conditioning on average ports gives independent half-port orientations and a positive linear difference with exact product generating function. The independence is conditional and not across flips. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0f82de110c6967542f5136ac139cb8baf3c43466).
