@@ -1,0 +1,3 @@
+# Ternary factorization length ↔ marked forbidden-prime charge
+https://github.com/eliottcassidy2000/each-problem/commit/daaaf13aa647be5ed40f92979e536b42ff50ef9f
+For exponents A,C of2,5 and P other split ordinary primes (no31), charge r counts double ambient atoms. Conditions r≡A mod2 and r≤min(A,C,floor((2P+A+C)/4)); remaining y,z rectangle/strip yields exact count. For actual H3 support2,5,7 all pieces certified. 31 correction gives global admissible elasticity2.
