@@ -1,0 +1,2 @@
+# Local puncture → named steering radius
+Two distinct denominator punctures force individual divisible tails or a shared lcm. Signed movement to a center preserves the other tail with explicit interval radius; a one-hole AP exceptional family remains. Exact local theorem reduces global two-tail case to one-tail swaps, not general LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7e422312782a3451a0e3904aceef932ff1aae46/lonely-runner/erdos-named-02390-s204-two-tail-puncture-theorem.md)
