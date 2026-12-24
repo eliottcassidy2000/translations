@@ -1,0 +1,5 @@
+# Translation: unit-distance codegrees to marked linear and elliptic forms
+
+Planar two-common-neighbour equality = parallelogram relation x_s+x_t=u_i+u_j. Saturating all pairs of seven high vertices at an independent shore turns 14 low vertices into triples of a double-Fano design. Its linear coordinate kernel has dimension at most two over Q; translation plus one rational direction forces collinearity. [S38](https://github.com/eliottcassidy2000/each-problem/commit/0442d94d2bee5c0014ea53f475d7aa995834fe3d).
+
+Finite norm-one graphs: 3-paths between nonadjacent roots correspond to edges of a bipartite graph of max degree2; removing collisions amounts to R3²−3R3+2M where M counts one-degree seam sites. M is a quadratic character of (c−1)(c−9). Multiply by the 2-path weight 1−χ(c(c−4)) and sum to obtain the trace of the quartic curve with branches0,1,4,9. [S39](https://github.com/eliottcassidy2000/each-problem/commit/6e6e4a1616497a2aad0187da1667c325de44cf4e). The finite-field counting identity is not a planar embedding theorem.
