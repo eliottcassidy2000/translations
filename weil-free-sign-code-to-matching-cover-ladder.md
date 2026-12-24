@@ -1,0 +1,2 @@
+# Translation: free hourglass sign code → matching with forbidden triples
+Rank two partitions six nonomitted labels into three pairs. Its available extensions are two parity classes of the eight transversals; avoid actual crossing triples. This compiler gives an étale intermediate cover ladder and its Hodge sector, not isomorphism-class counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d4a8460f08e220304f9305066912070d01e6bf0a).
