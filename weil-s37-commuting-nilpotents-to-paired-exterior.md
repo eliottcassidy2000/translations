@@ -1,0 +1,2 @@
+# Commuting hard exclusion ↔ paired odd variables
+Minimum even exterior carrier dimension 2n. Every faithful embedding is one orbit under parity-preserving exterior automorphisms; leading pair volumes fix a direct sum of two-planes, higher terms factor as a coordinate gauge. Count states without declaring gradedness. Odd-characteristic assumption crucial; this is not the 2n−1 ungraded classification. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d713b45ac8db761be603d29c3665d83771f8572b).
