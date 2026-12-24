@@ -1,0 +1,2 @@
+# Missing diagonal -> edge-link contraction -> persistent relative sum
+Repairing divisibility transitively erases composite square edges, but raw clique homology retains them. Homologically neutral nonsquarefree deletion via exponent-prism; squarefree edge stars form disjoint relative summands. Weak upper link scaled a² and joined to two divisor spheres gives exact extra degree. Integral natural split, no field-dependent artifacts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48c892d0eb3ba6f3666b572d82da7e1b22c2bb00).
