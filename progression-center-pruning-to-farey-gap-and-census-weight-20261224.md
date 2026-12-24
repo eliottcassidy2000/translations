@@ -1,0 +1,7 @@
+# Progression center pruning ↔ Farey gaps ↔ census weights
+
+- AP compression: x↦floor(M{θx}) with one common θ. Prune a center by its own sum collision list. The local injection/separation predicate survives; full Freiman equivalence does not. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e18f5a2aa41170d2020f3f6214e3038e503ab8d3).
+- Consecutive runner phase freeze: one actual t determines both t and at. Deterministic partition error controls replacing at by uniform x. Literal cyclic successor yields Farey three gaps, and only low-denominator boundary cells contribute for long blocks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4d1cbf2f9e6e1c0d4903fff89d0bb11bfa0908e0).
+- Closed safe components: sum floor/ceiling counts rather than measure, preserving isolated witnesses. Canonical two circles give exact depth tails, hockey-stick weights then supply the whole B_D race rather than just deep count. [Endpoint proof](https://github.com/eliottcassidy2000/each-problem/commit/192e9e361286a736290c65c3ce057bf31fcbddf7), [weighted ladder](https://github.com/eliottcassidy2000/each-problem/commit/bc1a017822a55a3e897d7caad730eec372bb0f1a).
+
+Translation discipline: identify the one named center or phase, derive an exact local collision/gap ledger, and only then mix across cells. Distinct carriers remain distinct; no LRC or Erdős #142 proof is implied.
