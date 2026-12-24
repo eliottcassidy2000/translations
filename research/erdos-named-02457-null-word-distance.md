@@ -1,0 +1,2 @@
+# Coordinate resurrection ↔ binary code null separation
+For a fixed named bank B, strict endpoint activation versus null is robust to e errors and s erasures iff min positive |M∩B|≥2e+s+1. The converse is a common transcript formed by splitting differences. This is exact in the readout model, not a proof of arbitrary LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f3e712637d3294fc34be9567757e010f5bf35626).
