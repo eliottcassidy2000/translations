@@ -1,0 +1,2 @@
+# Conditional sheet PGF ↔ signed iterative endpoint primitive
+E[N_R|Q]/E[N_R] is precisely normalized physical overlap. Large two-frequency tails are controlled by endpoint discrepancy; a fixed small first frequency gets exact physical components rather than a marginal count. The sharp finite optimum follows without independence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fd482b10a67b1433c5ff0c19785d947a07154ef8).
