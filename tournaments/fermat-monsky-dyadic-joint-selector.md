@@ -1,0 +1,7 @@
+# Dyadic Hamilton residue ↔ alternating Monsky character on a shared physical word
+
+[S6060 proof](https://github.com/eliottcassidy2000/each-problem/commit/a48cce2d076102fedbf00193c51823f001e2e0d4). On a transitive spine with one apex, use MSB-first tags of u=2v (v odd), so first1/last0 forces a Hamilton cycle and strongness. The exact count H=F(u)=2v−s(v)+1, with s=v−F(v) even. The binary Monsky kernel nullity depends on D=(spine length mod2)+alternating sum of v's bits mod3.
+
+Pin low L bits of v, so H modulo2^L decodes z=s/2 mod2^(L−1) bijectively. Preserve the *same word* for the D read. Character orthogonality shows all (z,D) pairs occur using 3L+2 middle bits plus final1, a strong host on 4L+5 vertices. Exact finite-state predecessor search O(L4^L) returns a literal witness. Counting residues translates reversibly to the two finite registers within this word grammar, not uniquely to an underlying tournament.
+
+What is lost: absolute height can overshoot by a fourth power of the modulus, even when both local tests are exact. The historical Selmer correspondence realizes a pure 2-Selmer dimension, not rational or analytic rank. The translation therefore cannot prove BSD or all-target Chan–Pak. A further local datum must be kept in the same word, not realized in a separate tournament; [S6055 shared-depth index](https://github.com/eliottcassidy2000/each-problem/commit/9fa16c60707c771a3f8c107eccb101258a7375d8) is a literal obstruction to assuming marginal independence.
