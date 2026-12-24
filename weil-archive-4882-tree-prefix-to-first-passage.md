@@ -1,0 +1,2 @@
+# Ternary tree prefix → skip-free first passage → integer CRT census
+[Transfer237](https://github.com/eliottcassidy2000/each-problem/commit/f5ac39dbb00457e6d2e397caf43ce3bcb5396616). h pending slots = concatenation of h first-unit-descents, f=z(1+f³)/2; Lagrange inversion, Doob tilt, exact tail and fixed-depth residue disjointness. Integer upper bound for untreated late halters still absent; no shape repair or general Collatz inference.
