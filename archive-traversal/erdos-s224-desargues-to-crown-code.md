@@ -1,0 +1,2 @@
+# Desargues residue ↔ crown cycle code
+The graph's 20 named hexagons are (center,omitted) with distinct labels in five. Two tetrahedral face relations become the row and column parities of K5,5 minus matching, turning graph voltage reads into an exact crown cycle-space code. The complete Boolean-layer basis is unimodular; the error correction result is binary and does not require an unrestricted Beal/LRC result. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba2e5895c99bf73de4988d9b76e0636b575d6e9f).
