@@ -1,0 +1,2 @@
+# Complete signed repair ⇔ score-penalized cardinality cut
+Cycle orientation can make all nonzero scores zero without removing hardness. Large B even cliques with two marked sites per module, each original edge a K2,2 zero-contact, preserve E_min=m−B²n0²/8+6 minBisection. For cograph Z exact O(n²) cotree operations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eb304d9d97e88a1827cb122ed20f052ee9b11d6c).
