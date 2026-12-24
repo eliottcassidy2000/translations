@@ -1,0 +1,3 @@
+# Carrier cover -> operational schedule
+Source S238 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L44962; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/321031513d9af6f17a76e97b7eec71e68e6d6d53/lonely-runner/erdos-named-02424-s238-parallel-serial-carrier-obstruction.md).
+Track unresolved requirements S from the end; possible last carrier destroys none of S and supplies at least one. Delete supplied axes and recurse. Greedy feasibility exact; dynamic programming over S and missing persistent axes gives optimum cardinality/cost. Actual 25-axis inventory: protect topology OR formal_exit; 9-step schedule cost23. This is a test of the metadata transformation model rather than a proof that arithmetic operations behave so.
