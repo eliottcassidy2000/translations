@@ -1,0 +1,2 @@
+# Small targeted birth cut -> finite all-order count-pair search
+The weighted packing deletion/extension injective counts produce an actual positive gap, not merely a gcd test. Factor exterior SCC count (odd divisor of r) and bound active strong child by12r; finite enumeration gives gaps2..10. Selected-set unit seeds similarly reduce to strong core and dyadic padding, classified through149. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/abab86a4d0d448ac8ab218a3d58945e2ea697db6).
