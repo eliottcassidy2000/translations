@@ -1,0 +1,2 @@
+# Matrix Pfaffian/Hodge/Smith → SCC necklace
+Canonical apex gauge converts signed 4-minors into triangle curl. Complete graph gradient lattice has critical-group determinant m^(m−2); binary constraints reduce it to cyclic SCC rotation and one score. Labeled fiber EGF log T, unlabeled necklace of strong types. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7ee9bc7768d22738b08c6f5220f504d93812731/tournament-metagraph/erdos-named-02396-s210-pfaffian-scc-rotation-inverse.md)
