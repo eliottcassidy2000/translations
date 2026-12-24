@@ -1,0 +1,2 @@
+# Interval pack roots ↔ phase oscillation
+Every full-tiling independence polynomial has simple negative roots. Fixed-index zero phase yields effective length n−1/4, and the hard-core packing count has an auxiliary independent Bernoulli representation. Physical interval choices remain dependent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/74d24c960ac9919f1dc84830e0c29b980d35fcde).
