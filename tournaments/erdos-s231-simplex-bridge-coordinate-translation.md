@@ -1,0 +1,3 @@
+# Directed simplex edges -> bridge matrix
+Source S231 963e067f7b8da4ebb8c4c056c4a4f7ff13c5f67d; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/51acde30c34797759f9463f7646a88c699d413ab/tournament-metagraph/erdos-named-02417-s231-simplex-bridge-joint-rank-four-clock.md).
+Map i→j (i>0,i≠j) to off-diagonal (i,j), 0→i to (i,i). For each positive column j choose reference row r≠j. R_ij=f_ij−f_i0−f_rj+f_r0 are unrestricted bridge quotient coordinates; on simplex cut R_jj=p_j−p_0, other R vanish. Residual coordinates indexed i≠r,j give exact direct sum. Four-clock phase extension: group actual common breakpoint sets instead of separately maximizing pairs.
