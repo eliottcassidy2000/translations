@@ -1,0 +1,5 @@
+# Two natural involutions
+
+For deletion covariance of the odd-cycle gas, take two copies of its pack, color their occurrences, and switch an overlap component. Distinct marked components cancel; common marked components keep sign according to the endpoint colors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1fadbd3eec886e024c7890d95631d6c64cd83627).
+
+For path homology, reverse all path vertices and multiply by (-1)^{p(p+1)/2} in degree p. The sign converts boundary reversal into a natural chain isomorphism. In degree one, a live directed cyclic triangle is sent by an anti-isomorphism to the negative live generator. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5e55b7810e3c0829f05f726945d562e8eaa3b5c6). The two involutions are distinct; neither supplies a higher homology vanishing law.
