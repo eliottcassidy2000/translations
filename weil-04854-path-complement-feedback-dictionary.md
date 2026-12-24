@@ -1,0 +1,2 @@
+# Translation: path complement → finite run constraints
+Actual named path runs yield the precise forward exceptions of the reversed transitive base; transitive subset selection checks streak, between-mark and core-side count. Fixed-core O_k(n) compressed reader, not arbitrary graph canonizer or scalar H substitution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ef5fca13d33b4dbe8d9f02573d65f7fa4c3823e).
