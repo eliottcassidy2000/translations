@@ -1,0 +1,2 @@
+# Translation: group-order class inventory → label-weighted covariance
+Class probabilities p_j∝3^-e, equality probability cube sum. Variance recurrence 3V+s(1−s)+6(c−μs). Hierarchical truncation removes rare levels; no approximation of class sampling by uniform. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a10b993b35348df13aa1d2467489cf85711cec67).
