@@ -1,0 +1,2 @@
+# Translation: bounded outgoing cuts → canonical stable blocks and ambiguity buffers
+Cut submodularity controls actual crossing product; equal-size cuts yield Johnson clique when d2. Strongness then prices variable singleton choices. These bounded addresses generalize one-seam rooted reconstruction but do not determine physical edge multiplicities. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dfceb492768d02bc8f9e76840f752e3cdbeeb56d).
