@@ -1,0 +1,2 @@
+# Odd interval endpoints ↔ even Poisson
+Each packed interval retains two ordered endpoints; parity pairing gives the coefficient asymptotic (2^k(2k)!)^-1. The nearest zero asymptotic −π²/(2n²) follows from local uniform entire convergence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e2aed31f3bdfd61a0d71de07f7dfabff7a4bc9db).
