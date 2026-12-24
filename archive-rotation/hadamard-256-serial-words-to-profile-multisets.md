@@ -1,0 +1,2 @@
+# Ordered serial grammar to commutative profile product
+Ordinal concatenation preserves only multiplicative H,Q2,Q3 at the selective port. Enumerate multiplicities via product(1−weight^−s)^−1. Optimize s near abscissa for the sharp upper exponent; complete modular aperture does not force cofinite exact counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e0e7c367f0670a91f92bd91abe3af355e3e988d4)
