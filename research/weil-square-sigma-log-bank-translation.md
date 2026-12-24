@@ -1,0 +1,2 @@
+# Integer product budget ↔ Hamming-ball entropy
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/22e152292b888c3c977e0baa47f2c410e2ddb14b). At y=lambda log X, squarefree source n≤X corresponds to an F₂ kernel word with weighted sum log p≤log X. Large prime columns have nearly equal weights, and the o(m) pivot coordinates cost negligible entropy. This yields the exact logarithmic-bank count, not a distribution of aliquot targets.
