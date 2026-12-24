@@ -1,0 +1,2 @@
+# Gap existence to actual cycle counts
+Sort selected cyclic vertices by doubled index mod n, keep their antipodal bit. Each arriving vertex has uniform relation to the earlier endpoints of each color. Use four path operations (singleton, append, prepend, merge), literal reversible removal, and final closure. Parity lets all odd packings close. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/355c8cd27055b3206b5cbd3aa4b9d90220e336c8)
