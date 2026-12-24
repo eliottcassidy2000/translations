@@ -1,0 +1,2 @@
+# Translation: physical cut probe → symmetric edge
+An actual bank of three possible exceptional incidences spans a symmetric edge, not arbitrary arc. Multilinearity over r path joins proves an actual sector in bank attains every odd-prime factorial tariff. Signed interpolation certifies existence, not a negative graph operation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f130c39ab74db65f6d7f3284a0bfd107b3f9a94e).
