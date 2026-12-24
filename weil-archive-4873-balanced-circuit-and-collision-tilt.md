@@ -1,0 +1,2 @@
+# Balanced charge → augmentation / normalized resource → collision tilt
+[Transfer228](https://github.com/eliottcassidy2000/each-problem/commit/6d7e3598bd2918600e440797a3efb1c297905061). Classical Davenport elementary proof via p-group augmentation yields ambient bound and example. Collision h samples condition class distribution by p(C)^(h−1), giving tilt t=(h−1)log3 if p(C)=K3^-X. Distinguish H-weighted observer sampling and genuine injective resource availability. Boxeph c85385b5.
