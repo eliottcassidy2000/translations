@@ -1,0 +1,2 @@
+# Translation: line bank → transverse graph parameterization
+Forbidden span U within half rank → choose Witt decomposition and linear graph; anti-isometry I mandatory, cross component arbitrary, alternating part free. Worst transverse probability achieved by totally isotropic U. Distinct from generic span-poset Möbius and actual lattice forbidden set. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fbdeddbb015b84a76660eab261f4957fbf416018).
