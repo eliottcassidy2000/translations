@@ -1,0 +1,3 @@
+# Endpoint carries ↔ independent middle perturbation
+
+One-apex tournament -> two binary endpoint streams -> convolution C_k -> paired base-4 Q clock; bounded-distance inversion count -> isolated adjacent 11 gadget -> -2 change to H. Source: S327, proof https://github.com/eliottcassidy2000/each-problem/commit/5d96eed917ac3ca9782c962e81cfce525a25b14c. Separately, repeated cyclic walk -> marked common vertex -> 3+4 simple-cycle pair -> named incidence inclusion-exclusion (https://github.com/eliottcassidy2000/each-problem/commit/636f94f194aa790b8b113cbf02329a48f5b6670b).
