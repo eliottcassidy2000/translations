@@ -1,0 +1,2 @@
+# Symmetric to alternating observer
+Source S_n cycle trace t^c; projection onto even operation words replaces content scalar Pλ by (Pλ+Pλᵗ)/2. It preserves positivity on A_n, not the full symmetric Gram. First fractional-dimension negative channel is postponed from floor(t)+2 to 2floor(t)+3 and is the self-conjugate hook. Exact inertia retained by paired spectral data. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2040eb3209b8dbdacb53701ea1447c984bb0fe8).
