@@ -1,0 +1,2 @@
+# Translation: gated sign cumulant versus path-swap seam
+Rule-90 gate can cancel extensive skew; this particular physical tournament seam cannot cancel its mixed cubic. The eta projection does cancel paired squared-skew coefficients, while positive symmetric-degree terms absorb the remaining mixed signs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0bbb27ca4d46c72107d4829de2c7812fd5038de1).
