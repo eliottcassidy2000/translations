@@ -1,0 +1,2 @@
+# Eisenstein carry → trace pairing → single-layer commutator defect
+Matrix trace self-duality compares the full endomorphism lattice with its saturated centralizer and orthogonal complement. Generic determinant is the discriminant of the power order; subtract the centralizer lattice discriminant. Special rank yields all Smith depths exactly. This is a genuine liftability budget for the singular five-coordinate interface, not a positivity theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d76f5c11053ffc26229d7f6544797fe58c612628).
