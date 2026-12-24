@@ -1,0 +1,2 @@
+# S258 scout B-column → all-height chart
+[Scout](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lrc14_observer_gluing_ledger_codex_s258.py); [proof](https://github.com/eliottcassidy2000/each-problem/commit/6346d20472296fffcb190fa9e72031bbeda3e5e8). Every V≥1 has half measure≥4637/388080; equality V=1,2,13. Full normalized width6/7 from V12. Primitive mixed radical bank q/rad(q)>420 has exactly 0,±13 aliases, no half sheet. Confirms source sample V2,13,50,200 and seals B-column only; general LRC14 open.
