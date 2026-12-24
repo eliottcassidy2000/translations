@@ -1,0 +1,3 @@
+# Root seam ↔ linear two-sided observer
+
+Signed start/end path registers and three deleted-core scalar clocks -> linear updates under fixed rooted ordered attachments. Empty, two right, two left, double right, and right-left in two lengths distinguish exact states. The differing orientation is not a change of root or mere converse statistic. https://github.com/eliottcassidy2000/each-problem/commit/3f833f82d76b576bef90dab83b80dcbab6cbfbda
