@@ -1,0 +1,3 @@
+# Transitive inflation ↔ ordered set partitions ↔ 2-adic baseline
+
+Cycle occupation uses multinomial divisibility. Hamilton path occupation is a three-run cubic of k!S(m,k), compared to (-1)^(k+1)2^(k-1); linear error after evaluation moves the leading valuation by three. https://github.com/eliottcassidy2000/each-problem/commit/9b5fe5b2e21e3371b9b94eb4f4f59786a2f87705. For weighted vertex incidence, the triple Venn pattern has independent physical joint labels, not a chosen graph isomorphism: https://github.com/eliottcassidy2000/each-problem/commit/259fa65f15f08992d30a27360fff4ffeb4d75977.
