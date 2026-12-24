@@ -1,0 +1,2 @@
+# Translation: cusp tail -> prime-local moment lattice
+Log derivative b_n encodes d a_d σ(n/d). Deep n multiple M only sees two moments per prime, retaining integer Smith tariff rather than rational rank. Shallow valuation reads exactly complete the tensor bank. Not a criterion for full modular invariance. https://github.com/eliottcassidy2000/each-problem/commit/33e958eb692b02d09cf6179fe936191ac0b94716
