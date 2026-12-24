@@ -1,0 +1,3 @@
+# Translation: domination ray slope → actual two-cover slope → cycle packing charge
+Admissible Q means every chosen outside vertex has an incoming arc from the chosen selected set. Canonical insertions preserve a marked start. The excess includes complementary cycle packings and rooted cuts of every odd cycle meeting O. Weighted charge of a nonempty packing is 2^(k−1)(2u+sum max(1,j−1)), giving the universal slope inequality, not a scalar-preserving bijection.
+https://github.com/eliottcassidy2000/each-problem/commit/e99e2d17eaed78b2035d7c1eac1a6c02e98be1dd
