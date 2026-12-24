@@ -1,0 +1,3 @@
+# Translation: path clocks to cut codes
+
+Path interiors disappear after conditioning on named endpoint colors. An exact one-defect repair turns even and odd path costs into two lines in the separation probability q. A complete graph pins the largest uniform q, while an odd parallel-path pair pins total defect mass. This is a general recipe for proving sharp minimax resource bounds with two independent obstruction families. [Exact parity subdivision proof](https://github.com/eliottcassidy2000/each-problem/commit/f2fab530d1a7012ade865750f4a921e56d5d793a)
