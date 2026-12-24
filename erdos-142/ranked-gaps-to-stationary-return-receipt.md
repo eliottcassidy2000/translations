@@ -1,0 +1,9 @@
+# Ranked-gap additive squares ↔ repeated hidden return receipts
+
+Starting problem: the auxiliary Erdős #142 ranked-gap extremum defines an infinite nonnegative integer sequence with no adjacent equal-length blocks of equal sum. A stationary critical optimizer exists ([construction](https://github.com/eliottcassidy2000/each-problem/commit/2aedd87140179a7c4cc0a4ab64442da576c4214b)).
+
+Exact one-way map: if the visible sequence has a finite-state stationary hidden Markov realization, the first return to the initial recurrent state has a named duration/sum signature. Kac occupation gives average duration ≤T and reward ≤Tμ. Two successive iid conditional receipts with identical signature imply a literal additive square in the visible sequence. The [inverse-quadratic theorem](https://github.com/eliottcassidy2000/each-problem/commit/1b9bdc1c163ff246f3908654b1636bac0fe36450) prices the probability within 4T readouts. Finite hidden memory is therefore excluded for the optimizer.
+
+Required marks: same hidden start/end, duration, sum, stationary visible law, nonnegative integer outputs, finite mean. Lost: exact intermediate word and hidden path; neither needed. Failed inverse: a repeated equal-sum block need not return to the same hidden state, so a valid sequence cannot be reconstructed from return-signature collision counts alone.
+
+Related but distinct Plasma Collatz [actual entrance-height reciprocal bound](https://github.com/eliottcassidy2000/each-problem/commit/a9d83ce01433047ea1e55e9fee83b50c2fd1ae05) uses named first low entrance; it does not present Collatz as a finite-state Markov process. [Three-/four-view color law](https://github.com/eliottcassidy2000/each-problem/commit/04810ce71a47a86052d89506e94f6b45060230ce) concerns static observation rank, not persistent Markov memory. Completing the original signed-square/cube-error asymptotic still requires arithmetic information beyond this auxiliary representation obstruction.
