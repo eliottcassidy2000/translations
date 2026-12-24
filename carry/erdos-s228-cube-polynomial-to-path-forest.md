@@ -1,0 +1,3 @@
+# Translation: cube faces -> path segment histogram
+Source S228 c394e024abab9d4088801d9463d8d12cb7dfe0b3; [proof](https://github.com/eliottcassidy2000/each-problem/blob/2955fceca30980c37bced36466e95bbca3eb3087/tournament-metagraph/erdos-named-02414-s228-cubical-cyclotomic-length-decoder.md).
+For a path forest, shift cube polynomial C(z) to I(t)=C(t-1); extract A_d multiplicities e_d; compute m_(d-2)=sum_j mu(j)e_(jd). The channel is exact for unordered segment lengths (and nothing stronger). Opposite translation multiplies A_d over d|l+2 for each segment l then shifts t to 1+z. If any inverse multiplicity is negative, no path-forest realization can exist. Distinct inventories through total length 22: 4507 exact.
