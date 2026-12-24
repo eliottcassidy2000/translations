@@ -1,0 +1,2 @@
+# Apex insertion ↔ hypercube Laplacian
+A named broken-port correction becomes δ_ab=H(B^ab)−H(B), with E[D_H−A|B]=Σδ_ab/8 and unconditional covariance −Σ k||H_k||²/4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da16fb66871d08588c1b8cd7120238f69ddece3c).
