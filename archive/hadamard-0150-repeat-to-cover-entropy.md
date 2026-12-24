@@ -1,0 +1,3 @@
+# Translation: quotient word → sharp exponential substitution cap
+A run word induces an injective decoration by named nonempty path covers. All-mask r=k+1 gives H>=r^(N-kq). With one transitive growing block, the k! triangular-board return histories give H~k!r^m. Thus q-rooted circular substitution exponent = log(k+1), without exhaustive graph enumeration.
+https://github.com/eliottcassidy2000/each-problem/commit/9a5bc497e9cb03f3b7974870cc861d0e4fb6c6fe
