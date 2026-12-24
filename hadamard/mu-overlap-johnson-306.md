@@ -1,0 +1,2 @@
+# Translation: cycle-disjoint mu weights to marked random Hamilton correlations
+A rooted cycle deletes its literal vertex set. Two rooted triangles can be conditioned to exist without changing covariance: exclusive fixed edges would be isolated odd Walsh components. Convert even forest edge/vertex counts to inclusion matrices for the full deletion register. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d9b75516aa75cf0b825c8ff1f784bef581789aa).
