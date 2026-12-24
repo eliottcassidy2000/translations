@@ -1,0 +1,2 @@
+# Project01 origin: compressed generators → exact socle level transition
+The compressed quotients C/Ann G and C/Ann δG have even socle degrees 2(N−1),2(N−r). Their ideal generators occur only in middle-plus-one by graded Koszul duality. Doubling and killing HG reflects the minimal-generator degrees into the actual fibre socle; it is level iff N≥r−1, never Gorenstein for tame r≥3,N≥2. Original Loc remains near-point cardinality. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/771c0da2a1261aa1c7e06922cdd25ae407ef4b3d).
