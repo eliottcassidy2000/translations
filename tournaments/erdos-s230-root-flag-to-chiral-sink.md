@@ -1,0 +1,3 @@
+# Rooted parent -> chiral or selected self-converse sink
+Source S230 7bb32ba8c1d14be276db5237c7ecf7251582c825; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/3a7820e913f313eea2acc26e5a548efc2b0674c3/tournament-metagraph/erdos-named-02416-s230-duodecimal-one-flip-bijection.md).
+Take the root incident word (or its complement) on the four other vertices. Add observer with at most one altered bit, then any mutual arc. Canonicalize child, retain the actual named extension in a matching. For selected four twinfree SC targets, primal and dual assignments certify cost32; double-deletion transforms overlap back to U4. Forgetting the relation gives only a numerical equality; the matching is not canonical or proven at other orders.
