@@ -1,0 +1,3 @@
+# Signed band twist ↔ stochastic nullity order
+
+Path interlacement determinant continuant has three nonzero active states plus a closed state. Two updates swap the weights of a determinant-zero and determinant-one terminal; forward difference is nonnegative, backward difference has (1−x) nonnegative quotient. This translates each local twist into exact cumulative circuit improvement. https://github.com/eliottcassidy2000/each-problem/commit/c1e4d711cbf7fdb26e2b1d7f2ed0db90eda3713b.
