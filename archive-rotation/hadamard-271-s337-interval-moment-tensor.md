@@ -1,0 +1,3 @@
+# Reversed-chain terrace ↔ weighted interval automaton ↔ tensor moment recursion
+
+For gap r positive, T_r=U+2^rW; tensoring and summing all gap lengths gives denominator product(1−2^j z), j<=d. Cramer's rule bounds degree, exact coefficient tests prove each moment rational form. This is an information measure on the whole literal fiber, not a scalar inverse. https://github.com/eliottcassidy2000/each-problem/commit/5ad2ebdc5dad39aefec3fbe98034b007948adf7a
