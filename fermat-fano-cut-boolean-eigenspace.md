@@ -1,0 +1,3 @@
+# Fano cut optimization as a Boolean eigenspace intersection
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/628af137183751524b5d81c57b8c11020193af56). In the 32-state elementary-abelian Cayley graph, character diagonalization gives min eigenvalue −7 of multiplicity two. The two corresponding characters are independent binary registers and all four joint states occur. Boolean sign vectors in their real span are exactly ± either character: imposing |a+b|=|a−b|=1 eliminates mixed coefficients. Thus the Rayleigh optimum is attained and has exactly two distinct unoriented cuts, each losing its own 16-edge matching. A multidimensional eigenspace is not an unrestricted family of Boolean solutions. Weighted and non-Cayley graphs require extra arguments.
