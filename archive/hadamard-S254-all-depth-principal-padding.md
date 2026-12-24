@@ -1,0 +1,2 @@
+# Path-colour polynomial → named prime-power orbit → physical marked surgery
+Unit derivative aliases replaced by a single group generator and canonical finite integer-function coordinates; nonunit stabilizer recovered from minimum Newton valuation. The three actual H141 sources split already mod9; the H37 patch changes curvature with (H,e,B,g) unchanged at a literal mark. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/293797ad52f8f8762d1484126ca66c9fcd97b949).
