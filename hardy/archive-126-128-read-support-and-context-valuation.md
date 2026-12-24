@@ -1,0 +1,5 @@
+# Translation dictionary: scalar support, boundary leaves, valuation costs
+1. Difference vectors of finite binary selection -> supports of scalar evaluations -> minimum Hamming distance of a chosen coordinate set. Signed ternary difference inventory replaces all unordered word pairs.
+2. Modular tree -> terminal prime blocks and singleton runs -> disjoint elementary coloring constraints. Apparent nested dependence collapses only when each child already has singleton fiber. Exact Poisson residual for ternary tower.
+3. Integer-valued slot polynomial Q -> first nonvanishing valuation slot -> fixed-divisor of Q^r -> context ideal with excursion factorial surcharge. Repetition multiplies the fixed-divisor exponent but not the surcharge indefinitely.
+[S291](https://github.com/eliottcassidy2000/each-problem/commit/fe697d55c530d535bd8ae011579f9a0f08cdec42), [S292](https://github.com/eliottcassidy2000/each-problem/commit/0612e1b7b97d2d85df8ac9b7910b5c6d6fc1fe55), [S293](https://github.com/eliottcassidy2000/each-problem/commit/a9e75d49ec0fda4708501df0486080c4a3539953).
