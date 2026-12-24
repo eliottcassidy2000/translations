@@ -1,0 +1,2 @@
+# Phase frames → charge ledger → Keller map
+[Transfer 226](https://github.com/eliottcassidy2000/each-problem/commit/a2700b1050ee58902170ef0199087b1f077eb6d6). Coincident bases: lcm finite. Hyperbolic product (trace>2): multiplier λ of infinite order, integer charge recovered at arbitrary degree. Shared axis: unipotent closure, surviving shear y^j with j≡−1 mod L. Opposite shear direction: scalar. This is an exact algebraic translation on prescribed equivariant maps, not unrestricted JC2.
