@@ -1,0 +1,3 @@
+# Pollock branch graph ↔ short-chain affine system
+
+Normalize shifts h=2ai. Short incidence edges become coordinate y_i; long incidence edges become y_(i−1)+y_i+y_(i+1). Negative twist prescribes short=1 and long=0. Eliminating selected coordinates gives singleton inequalities over F2 and pair anchors. This translation preserves rank and consistency on unwrapped supports because the full short-chain incidence map is onto. It does not preserve all cyclic return constraints without adding the full-turn relation. [Exact optimal menu](https://github.com/eliottcassidy2000/each-problem/commit/413f7f5cbd08c5c54779d56183e98041c47c081f).
