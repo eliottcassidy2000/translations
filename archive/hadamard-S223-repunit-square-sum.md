@@ -1,0 +1,3 @@
+# Valuation and power-sum edges
+https://github.com/eliottcassidy2000/each-problem/commit/46719ef3966e6c56925ead4810af5e5ae8007502
+Factoring out min power of2 from mixed sum leaves 1+2^d; only square d=3 survives the odd-factor test. Equal-index case is 2^(a+1). M+M only center1 survives, P+P only 3–33 square and 3–5 cube. Identify numerical duplicate M2=P1 before graph assembly. The exact geometry and prime sieve are fully constructive.
