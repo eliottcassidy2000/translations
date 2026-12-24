@@ -1,0 +1,2 @@
+# Pair-sum histogram → literal disjointness / staircase floor → marked index
+[Transfer230](https://github.com/eliottcassidy2000/each-problem/commit/8a0a8c9632d2a83bfdad691965b57acbc17f531f). Correct convolution by shared vertex and identical pair; no division for zero predicate. Restricted table must retain actual matching endpoints, not only sizes. Scalar gap precision different from digit register: intervals disjoint iff 2η smaller than least gap. No radius clearance.
