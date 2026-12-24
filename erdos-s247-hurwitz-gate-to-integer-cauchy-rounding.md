@@ -1,0 +1,2 @@
+# Translation: coefficient identity -> physical analytic certificate
+Replace source's assumed identity by uniform convergence and discrete Laurent coefficient lattice; exact principal part stabilizes. For finite reads use certified outer norm, radius, and DFT alias inequality, retaining actual marked negative terms. Modularity separate. https://github.com/eliottcassidy2000/each-problem/commit/bf61d0cbe1d07ab63c314c13f845e0b419307201
