@@ -1,0 +1,2 @@
+# Anchor type → named perspective transform
+Transitive clique k uses independent 2^k incidence colors per outside permutation cycle; cyclic triangles add a 3-rotation twist. Ordered distinct triangle pairs are twice unordered because a tournament automorphism has odd order. All overlap counts exact. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/0081a9293505de0fcd7042014f8ff6afe4c620cf/tournament-metagraph/erdos-named-02400-s214-triple-conflict-perspective-burnside.md)
