@@ -1,0 +1,2 @@
+# Hamilton-observer measure → cycle and packing moments
+[Transfer231](https://github.com/eliottcassidy2000/each-problem/commit/f59a74104692e93c67da01c9eb72d9631296d11d). Condition on literal Hamiltonian path, expand used fixed arcs, contract even selected runs, odd orientation signs cancel. Pair packing and variance retain named endpoint effects; H-weighted covariance is not pointwise ordering or unmarked metagraph spectrum.
