@@ -1,0 +1,2 @@
+# Self-converse half chart → physical deletion fibers
+At half-size3 eight TT3 decorations and four C3 necklaces yield12. Exact deletion compatibility gives8 matchings to size5 ordinary types, but ordinary/converse symmetry prohibits a natural converse-equivariant bijection. Count equality never recurs. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8240c983b8e1bc3047f8fb4a3dd4c99cecb81568/tournament-metagraph/erdos-named-02404-s218-converse-deletion-matching-twelve.md)
