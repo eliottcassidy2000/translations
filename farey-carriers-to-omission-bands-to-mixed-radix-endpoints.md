@@ -1,0 +1,5 @@
+# Farey carriers → omission bands → mixed-radix endpoints
+
+[Farey adaptive gate](https://github.com/eliottcassidy2000/each-problem/commit/f37b2f3393842593ad772c235fd954c2025f4f63), [one missing rung](https://github.com/eliottcassidy2000/each-problem/commit/0daa4c899e00776a0a58d82fd84e05be3e225bde), [mixed-radix endpoint transfer](https://github.com/eliottcassidy2000/each-problem/commit/2157be5d6c0d5531d49adecd7274725bc0946a37).
+
+Distinct instants versus repeated representations become primitive denominators versus multiples. A single omitted rung becomes an explicit two-block intersection, not a missing scalar. The full mixed-radix chain turns speed multiplication into sector updates plus a digit; the endpoint-zero flag supplies the physical boundary correction. The number 28 labels the 14-sector binary state machine, not an abstract dimension of the unrestricted problem. These translations keep the actual carry and allow exact grid counts; no Collatz convergence or universal LRC implication follows.
