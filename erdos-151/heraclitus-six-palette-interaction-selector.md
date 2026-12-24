@@ -1,0 +1,2 @@
+# Erdős 151 → six five-cycle palettes
+For a proper six-coloring, choose each final-class vertex's spoke mask with one common five-cycle palette. Exact finite missing-interaction census: 2 absent pairs permits 2/6 palettes; 3 absent forming P4 permits 3/6, otherwise all; 4 absent forming C4 permits 4/6, otherwise all; ≥5 absent permits all. Common palette gives a triangle-free selector. [Census and sufficient cases](https://github.com/eliottcassidy2000/each-problem/commit/b88a9adc66097d395081fe7c13ee984d04bf6560). This does not prove unrestricted #151.
