@@ -1,0 +1,2 @@
+# Tournament path → Boolean interaction
+Every directed path imposes literals only at its mixed adjacencies. Each apex has at most two; the 2k-degree term requires two per apex and cannot contain a cycle. All contributing permutations have sign (−1)^k, so no top-grade cancellation. The exact number of supports follows by ordered root partitions and labelled chain slots. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/176b45fbc3419260ef0d1cabeee39306fd530fae)
