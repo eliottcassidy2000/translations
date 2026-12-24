@@ -1,0 +1,3 @@
+# Dictionary: reflection rails, paired grid, overlap charge
+
+Two centers -> one translation stride -> 1D path; third center -> two marked strides -> finite lower address grid plus upper reflections. Single-residue lift bit -> {hole,0,1}; occupied cross edge -> equality; same-shore AP -> not-all-equal unless hole. Generic address map fails injectivity only at k=2h for 3×5, merge physical sites there. Local min holes via exact exhaustive search -> global lower bound by counting incidences across translates, multiplicity bounded by template size. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/50caa3be8b1e7b73ce01bec5b18b8f2f8ff0c8b1). Analogous to overlapping Young diagram witnesses and lifted tournament slots, not a formal equivalence.
