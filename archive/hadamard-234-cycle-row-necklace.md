@@ -1,0 +1,2 @@
+# Translation: circular chord orientation → periodic and negacyclic row clocks
+Rotation period n/r, reflection reindex −1−i−d. Weighted fixed rows (1+x^r)^f(1+x^(2r))^((m−f)/2); antipodal factor 2^ceil(m/4). This is marked-cycle census, not anonymous class count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d9e0b912196e234ecf8f65e25040bdd535e66159).
