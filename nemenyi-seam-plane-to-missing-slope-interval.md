@@ -1,0 +1,3 @@
+# Dictionary: transitive port transfer -> slope gap and Smith loss
+
+From [proof](https://github.com/eliottcassidy2000/each-problem/commit/28b7e9abdbf33f44d93cf26979a98deed6e6b194): plane-preserving transitive grafts act on (H,R), with d=z-u. Nonzero determinant has v2=k-d≥2; d<=0 gives rank one. On s=R/H the output is an explicit weighted mean between two endpoint slopes. Every move has s'≥2, and all subsequent moves avoid (12/5,3]. Lower band (2,3) single-image lattice is exactly Y=4 mod8 with positive odd X. This translates a named port order into a literal forbidden projective interval; does not imply scalar non-attainment in unrestricted Chan–Pak.
