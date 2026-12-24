@@ -1,0 +1,2 @@
+# X(4), Legendre and Paley root charts
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9e8bca723aed44f91a24f746333cb009e6f67ca4): The Pythagorean parameter is a four-lift map from signed points on the unit circle to lambda and reads chi(lambda)=chi(1−lambda)=1. For q=3 mod4, this picks exactly one of three transitive tournaments on the normalized marks. For q=1 mod4 it detects all rational E[4]. Distinct roots and odd characteristic are required.
