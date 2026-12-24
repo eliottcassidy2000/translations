@@ -1,0 +1,2 @@
+# Class representative table ↔ actual Boolean face
+A physical face is a|s for every submask s of a free mask f, fixed a disjoint from f. Cover dimension is not merely ceil log2(number classes): order six requires seven rather than six. All minimum witnesses through six are rigidly relabeling-equivalent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a7122270544be7f9590c0fab89304e2c616b5863).
