@@ -1,0 +1,2 @@
+# Modular jet upper bound → exact physical support → critical group
+Use unit generators and positive isolated zero receivers to realize complete half-grid tuples, checking joint CRT rather than independent marginal reach. The cyclic Gram form alternating sign change turns pair sums into path differences; its determinant is a spanning tree sum and rank mod p becomes a physically realizable stratification. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/01d8d0f0955c18d8d8cc4696f44900154ddbf8b6).
