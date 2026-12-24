@@ -1,0 +1,3 @@
+# Cusp-order tensor to integral augmentation index
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/cbab4e4b41fbe6ccc44ef16141f26d1b54dd44a6). The tensor of two-site order matrices on prime factors has constant column sum C, so integer exponent ratios live on the augmentation kernel. The determinant on that kernel is the full determinant divided by C, not the product of an arbitrarily selected set of character coordinates on a nonintegral basis. This gives an index upper bound for the actual cusp divisor class group (the latter may impose additional relations). The same exact-sequence calculation is available for other integral constant-column-sum carriers, but it alone does not identify their geometric divisor classes.
