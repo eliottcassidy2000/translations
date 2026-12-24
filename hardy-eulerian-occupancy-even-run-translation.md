@@ -1,0 +1,5 @@
+# Eulerian cuts → occupancy → Wick pairing
+
+For transitive tournaments, a factor selected from the additive y term is a cut; each resulting run has its unique increasing order. Thus marked cuts translate to an ordered set partition, and prescribed size profiles to multinomial weights conditional on occupying every box. See [exact formula](https://github.com/eliottcassidy2000/each-problem/commit/12697da3a923736f90a478cd5f40379a14696a95).
+
+For arbitrary tournaments, reducing comparison powers modulo two permits reversal of every odd-exponent run. Only even runs survive; the leading terms are paired adjacent physical positions or doubles. Cross-label collision has probability O(1/n) for any fixed number of marks. See [uniform Gaussian theorem](https://github.com/eliottcassidy2000/each-problem/commit/50756701b53765e3d88ff981b0603d25169ef9cc). This is a finite-moment translation and central asymptotic, not an endpoint probability or Collatz proof.
