@@ -1,0 +1,7 @@
+# Missing rook versus missing unit succession: an exact all-order dictionary
+
+Choose h<=d−1 specific unit successions i→i+1 among permutations of d symbols. For any subset S of these named marks, the count of permutations containing every mark of S is (d−|S|)!: collapse each chain of consecutive forced successions to one ordered supervertex. On the crossing-port side choose h nonattacking missing cells. For any subset S of these marks, the count of permutations touching every specified cell is also (d−|S|)!, since the rows and columns are distinct.
+
+By Boolean inclusion-exclusion, the entire joint binary occurrence distribution on the h named marks agrees, not just the all-avoiding count. Thus the maximum permanent under h missing cells is exactly the number of permutations avoiding h specified successions. For h=d−1 this is the archived succession-free count A000255, e.g. 309 at d=6. The [new port extrema](https://github.com/eliottcassidy2000/each-problem/commit/57af90aae1026ebc0d44b3501eacb2aaa1640ee4) and [THM-292](https://github.com/eliottcassidy2000/math/blob/e839205abb8c66209b7273725ffae78f151e08e7/01-canon/theorems/THM-292-sum-H-formula.md) are the two literal carriers.
+
+This establishes a finite counting dictionary, not a canonical path-by-path bijection or equality of the other path-cover coefficients. In a nonmatching zero pattern the joint moment vanishes for conflicting rook pairs, so that stronger equivalence fails.
