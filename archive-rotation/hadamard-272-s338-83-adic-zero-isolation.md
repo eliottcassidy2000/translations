@@ -1,0 +1,3 @@
+# Tribonacci corridor ↔ exterior-square recurrence ↔ p-adic injective zero phases
+
+Rank-one separation uses a wedge² transfer with characteristic x³+x²+x−1. Mod83 period287 has four zero phases each with unit derivative; their four actual integer zeros exhaust the phases by valuation injectivity. This is a complete recurrence-zero result, not a numerical cutoff. https://github.com/eliottcassidy2000/each-problem/commit/df290b29451564146d31305c9f3600556474f3b1
