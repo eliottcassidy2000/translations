@@ -1,0 +1,2 @@
+# Borwein endpoint convolution ↔ CRT ternary gap board
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/82b596441015be5ec4e12b32d6cb97373bbcfb7f). A subset of endpoint choices maps to its local residues, and a pair maps to signed ternary differences. The even prime requires a lift sign for real gaps. No transfer of odd harmonic crossing conjecture.
