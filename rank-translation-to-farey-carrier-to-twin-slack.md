@@ -1,0 +1,5 @@
+# Rank translation → unimodular carrier → twin slack
+
+[Rank-jump slack](https://github.com/eliottcassidy2000/each-problem/commit/57ce3304da8756720a58854f6486a688fef85268), [full Farey spectrum](https://github.com/eliottcassidy2000/each-problem/commit/45fd0043d0fadeeca0c795ff084eea0cdebd0782), [AP/GW separating seam](https://github.com/eliottcassidy2000/each-problem/commit/7343091f425da245b3d14c527ad19950246079bf).
+
+Local circle spacing gives an inverse-residue rank-step. Full Farey cells identify a multiplier with the two nonnegative lattice coefficients of adjacent primitive fractions; absence of other small denominators makes its loss their minimum. The AP/GW threshold coincidence persists under a nonzero slack interval; a replacement speed doubles the 12-error and exposes a new seam when the 5 and 24 constraints meet at 12/29. The scalar equality count alone cannot detect that local facet.
