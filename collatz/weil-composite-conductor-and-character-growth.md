@@ -1,0 +1,5 @@
+# Composite conductor cycles ↔ CRT synchronization; character growth ↔ eligible convergent subsequences
+
+[S30](https://github.com/eliottcassidy2000/each-problem/commit/068ebc2a4d347ee6941bb32527ba3f8c1319c7b0): determinant factorization by primitive exact conductor d; odd branch drops d to d/gcd(d,A), even branch acts by doubling inverse. CRT product of local cycles splits into product lengths/lcm global cycles. This fully preserves the nonzero spectrum of the finite compressed linear model; actual orbit characters require cycle holonomy.
+
+[S31](https://github.com/eliottcassidy2000/each-problem/commit/45624cfe0a905e1cb9ecf3e48d262583d659e148): exponent ν_c=max(1, limsup eligible e_n), eligibility by cyclic residue module. Scalar real-frequency growth exponent exactly 2ν_c. This is reversible at limsup exponent level; the actual phase/amplitude sequence is not decoded. The universal baseline needs no equidistribution, and the special large-error-saving convergents must be separately selected. No solution of mu(log2 3) or Collatz.
