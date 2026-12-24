@@ -1,0 +1,2 @@
+# Module insertion → crossing certificate
+Color X,Y by relation to a module. A marked X->Y edge, shuffled with old paths, forces an X->Y transition in the completed path. It pays an additional single-run and two-run module cover. Uniform cross-arcs are unnecessary for the shuffle; their use is limited to the module in the slot identity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5f23972ec25e27774451889fcb085b5b3061f849)
