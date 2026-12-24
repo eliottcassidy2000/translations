@@ -1,0 +1,2 @@
+# Translation: affine orbit recovery to triple-value packing
+Every ordered pair determines one affine map; equality of normalized triple parameters is exactly the extra coincidence. Thus distinct triple readings make orbit incidence distance 2(k−2), giving k−3 deletion/bit-error tolerance. This strengthens trivial stabilizer and is distinct from signed color palette counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f98cf91283c592fcce2bb67b81568623d163dba).
