@@ -1,0 +1,3 @@
+# Translation: monochromatic odd cycles → cover polynomial → phase sign
+Every W cycle contains the hub; coloring a length-(2j+1) cycle gives t^(2k+1-2j) evaluations. The four-mode recurrence in k has frequencies t² twice and (t±1)². At t=i/x the two conjugates dominate the real remainder strictly on phase walls. This maps combinatorial enumeration to pure imaginary simple roots, without an RH implication.
+https://github.com/eliottcassidy2000/each-problem/commit/0cc9545f3014cef5c00974289082d83fe18be442
