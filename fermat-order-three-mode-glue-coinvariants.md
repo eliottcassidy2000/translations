@@ -1,0 +1,3 @@
+# Order-three modes and integral fixed-phase glue
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/57ffe52f65b31b36131224240467112536f55d17). For a lattice with T³=I, rational invariant and Eisenstein dimensions r,2s do not determine the coinvariant group. The integral joint lattice has index 3^k over the two eigensublattices, 0≤k≤min(r,s). The true coinvariants are Z^r⊕(Z/3)^(s−k), and fixed C_m readings number m^r gcd(3,m)^(s−k). At the first permutation triple r=s=k=1; the rational split count overcounts at 3. This local field-free integer translation does not construct absolute shtuka cross-prime descent data or arbitrary allowed graph embeddings.
