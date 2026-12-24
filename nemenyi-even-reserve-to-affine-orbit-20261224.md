@@ -1,0 +1,2 @@
+# Translation: actual endpoints before quotient
+A [secondary Collatz seam](https://github.com/eliottcassidy2000/each-problem/commit/0b0cddfcd705fe1ab72c8363f6724af264b035bd) requires true orbit equality; [Paley affine deletion](https://github.com/eliottcassidy2000/each-problem/commit/cf7ef59d6221dfc9b78ce50d5971463591dcb916) preserves cycle counts by automorphism or converse, with [endpoint orbit congruence](https://github.com/eliottcassidy2000/each-problem/commit/62335dc5a0b2a065845da0c7ad48fa4549ca95a8). Do not infer the actual lift solely from a scalar count.
