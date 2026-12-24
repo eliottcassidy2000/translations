@@ -1,0 +1,2 @@
+# Mixed powers to exact gapless integer arithmetic
+Normalize high digits to <h; keep the low coefficient, not just the residue. Use complement semigroup membership and carry intervals to choose a physical digit word in one of two adjacent depths. Lower bound supplied by explicit Frobenius gap witness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/994e6daab69c266515fbee4468796d9fcc21afad)
