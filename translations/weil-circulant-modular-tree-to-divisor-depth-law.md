@@ -1,0 +1,3 @@
+# Full rotation → ordered multiplicative prime-depth law
+
+The canonical module partition of a rotationally fixed tournament is a congruence partition. Conditional on root quotient size d, the prime quotient count is g_d and the child fixed-cycle count f_(n/d). Iterating gives g^{*k} at depth k. For odd composite n with least prime p, the nonprime mass is asymptotic to (2−1[n=p²]) f_p f_(n/p); almost every nonprime orientation has precisely two modular-prime layers. [Transfer 277](https://github.com/eliottcassidy2000/each-problem/commit/8e1d7ba3e0fe062848abc42ce1b8a6eccdbd463b). These are labelled fixed orientations, not unlabelled orbit counts or arithmetic prime distribution.
