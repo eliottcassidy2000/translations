@@ -1,0 +1,2 @@
+# Curl ↔ cyclical SCC words ↔ permutation character
+Source signed curl, target cyclic SCC list. A fixed list may rotate by order d; each label-cycle has length multiple d with odd quotient because the internal tournament automorphism has odd order. Named cycle phases supply d^c, division by starting gaps buys d^(-1); class count in quotient is coefficient log T. Exact fixed point character and valuation obstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/83fecabd72e78677278c0954e11a91488c39b06e). No equivariant connected-graph identification.
