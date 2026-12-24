@@ -1,0 +1,2 @@
+# Translation: prime-power orbit budget → weighted quotient tournament
+Sum all block orders instead of choosing majority path. Real internal endpoint counts factor exactly; random orientation is symbolic expectation only, not actual independence. Each orbit price p^e φ(p^e)/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/375e52fff7f641d0683eab5b4f70b83692495bd7).
