@@ -1,0 +1,2 @@
+# Binary rectangles → named edge perspectives
+Four symbol-coloring Burnside law gives rooted edge perspectives. Fixed sector tournament automorphism product acts on cross rectangles; forgetting marks yields 64→36 and unique mixed-shore fivefold pair. This is an actual marked chart, not same as unmarked size5 tilings. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/31f228da962f8d218ea21eb2a7d150a9f02599ee/tournament-metagraph/erdos-named-02399-s213-four-sector-64-chart.md)
