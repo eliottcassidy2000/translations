@@ -1,0 +1,2 @@
+# Translation: odd-cycle packing polynomial → central factorial lattice
+The extra exterior excursion factorial updates the central basis scale by (j−1)!, not an independent scalar. Context gcd equals weighted evaluation gcd on j=1..ceil(n/2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/302b77bc75baabc7b5ce521d67a9a2eb03a91e0f).
