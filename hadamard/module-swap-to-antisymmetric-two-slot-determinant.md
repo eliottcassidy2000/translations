@@ -1,0 +1,3 @@
+# Uniform module swap → antisymmetric two-slot determinant
+
+When an inner block is replaced by a module with a known partial ordered path-cover profile, every physical outer run skeleton gives a nonnegative coefficient. Swapping two modules instead subtracts their products; only the asymmetric part of the template bank survives. For the four-vertex diamond with distinguished roots, the swap contrast is q_X h_Y−h_X q_Y. For the old 19/23 modules it has magnitude720, although all odd single-cycle counts agree. [Exact proof and physical masks](https://github.com/eliottcassidy2000/each-problem/commit/4973abba3ffe6952b63964b3bd6b09e3ecf85232). This supplies an actual cancellation route, not a universal +2 selector.
