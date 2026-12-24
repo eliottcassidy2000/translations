@@ -1,0 +1,2 @@
+# Dual support → rooted module observer
+Pair the selected indices, attach one root per pair with actual C/D template masks85/75, single mask2 for odd support. Top Walsh coefficient never vanishes, all proper-subset characters can be subtracted in ascending-weight basis order. Separately mask53 creates exact superincreasing scalar code. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc0ecf7198e6b32450fe44c0e0bf7a4f56db431f)
