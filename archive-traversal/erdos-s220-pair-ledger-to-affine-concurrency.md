@@ -1,0 +1,2 @@
+# Pair cut ↔ affine concurrency
+Pair orbit equivalence in the S220 observer ledger translates to two linear equations in a shared translation. All distinct pairs are soluble; joint compatibility requires c_t−t c_X−c_Y matched for every remaining slope t. This is the exact higher-order obstruction, not merely a shared numerical count. It is an audit template for HYP-2963, not a counterexample to LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0bc9f08564fde3763a7d40d4d0f14b0066c6698).
