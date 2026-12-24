@@ -1,0 +1,3 @@
+# Graft powers ↔ Smith lattice ↔ Hensel row
+https://github.com/eliottcassidy2000/each-problem/commit/e2a9dd1fde845f18076a252b6ec5301722a314a6
+The residue ell(lambda)·x is the unique coherent wild register. Integral depth floor(v2/3), parity depth floor((v2−1)/3). All three complementary invariant factors are units. A finite integral predecessor need not be a tournament state; arithmetic and graph realization are kept distinct.
