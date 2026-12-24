@@ -1,0 +1,2 @@
+# False Moore clique → named column charge and Latin equality
+In the punctured affine chart, the false 48-clique's eight low labels must lie in one column, giving charge multiset {48,48×7,7×0}. A true-star chart with this same signature creates a saturated idempotent 7×7 Latin square, and a local example exists. This is a comparison of named local charts, not the global Moore-57 graph. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7a1562f1d9fc337db8352a5f687f8eae8d235ad6).
