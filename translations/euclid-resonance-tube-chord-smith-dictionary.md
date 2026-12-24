@@ -1,0 +1,5 @@
+# Translation: from local mixed differences to global seam receipts
+
+Sources [S119](https://github.com/eliottcassidy2000/each-problem/commit/3530bd72249a18307e57ab46ca19a12c7ab30f7f), [S120](https://github.com/eliottcassidy2000/each-problem/commit/429a91a29f5876ea2388b139f42690b2fede5fb1), [S121](https://github.com/eliottcassidy2000/each-problem/commit/341f37352c958eb1450decf7944b98fc1580eadc).
+
+Clock plane basis -> primitive circle plus common transverse parameter. Piecewise observer jump sum -> metric transport cost. Shortest dual relation -> Hermite planar area bound. Longitudinal gauge -> weighted median pin. Exact integer event merge -> no floating Fourier tail. Chord graph mixed rectangle -> rotation relation x+R x=0. Shortest chord row -> one remaining global seam. Odd length orbit -> order two; diameter with odd half-order -> order four after elimination. A local relation can have a complete integral presentation even when a local metric approximation leaves an unresolved finite region. Use as separate mechanisms, not a claimed equivalence of the underlying conjectures.
