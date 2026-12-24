@@ -1,0 +1,2 @@
+# Matching connectivity -> physically square-sum seam -> Ferrers spectrum
+Abstract perfect matching union becomes a disjoint union of even cycles after vertical seams, so all connectedness entries now have induced arithmetic realizations. Known Jack-content spectrum gives positive/negative/zero inertia; the one-edge indicator explicitly reads negative modes. The numerical embedding depends on the pair, not a uniform port labelling. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9108adb7e4f1960e1a550d91a207d09c38d7406).
