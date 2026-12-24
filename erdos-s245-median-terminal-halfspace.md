@@ -1,0 +1,2 @@
+# Translation: route validity -> convex cuts
+A specific discharge OR is not the same as a sidecar-legal state. Median truth corresponds to a coordinate halfspace. On S245, the label is not median-preserving; actual pair seams share ten debts. Concretely transfer a legal-center audit into a minimal certificate-completion problem, not a scalar route score. https://github.com/eliottcassidy2000/each-problem/commit/215980076bf5cd91981764e5e44bf9ea9139e5b8
