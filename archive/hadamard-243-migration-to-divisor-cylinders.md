@@ -1,0 +1,2 @@
+# Translation: physical migrating module → exact progression arithmetic
+7-adic isometry pins cofactor residue, nested common-order refinements do not disturb existing factor valuations. Bounded prime support nowhere dense in profinite exponents, no conclusion on infinitude of prime cofactors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d611c2613e390cc63abf9004801af784b3566c27).
