@@ -1,0 +1,2 @@
+# Burnside → gcd-weighted sieve
+Odd cycles → partition lengths; fixed arc orbit → gcd; 2-adic order → permitted defect count; orbit multiplicity → integer denominator; forbidden prime residues → CRT floor interval. Exact mod64 in O_epsilon(n^(1+epsilon)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/085d353e23ae396d2eb37fcabc0ae18d213595d0)
