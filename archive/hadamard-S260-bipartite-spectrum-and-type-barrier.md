@@ -1,0 +1,2 @@
+# Threshold cutoff → spanning-tree deletion cones → physical support
+Positive monotonicity gives complete search without all labelled matrices. False-twin quotient retains adjacency and multiplicity, counting possible quotients yields a true information budget, not a failed particular recurrence. Connected domination primes force growing type count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2e0ca1a8ff8106557806a0e2692aad366050ef4).
