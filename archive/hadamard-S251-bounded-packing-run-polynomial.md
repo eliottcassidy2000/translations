@@ -1,0 +1,2 @@
+# Template cycle capacities to binary/ternary exponent coordinates
+Compress actual paths into named directed closed walks. The bounded per-block run count controls repetition; inclusion-exclusion over unused runs and parity filter yield the precise OCF weights. At packing cap two retain 2^m,3^m,(-1)^m; C3 simplifies to three scalar products with exact positive correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed515d6c852a30eb0fe3190bb188589137f65467).
