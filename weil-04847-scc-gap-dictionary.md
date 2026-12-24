@@ -1,0 +1,2 @@
+# Translation: multiplicative SCC degree → spacing law
+Unique SCC multiplication, h=3^r → r marked R5 separators in dominant fixed-r ensemble; weak compositions → continuous uniform simplex; bivariate pole → Gaussian C3 count. Growing r requires separate multinomial saddle, not fixed-degree rationality. Forgetting arrow wiring is irreversible. [Derivation](https://github.com/eliottcassidy2000/each-problem/commit/4d0428e4f217b7b243576dede20043dba2740b56).
