@@ -1,0 +1,2 @@
+# Word compiler → modular prime gate
+Actual JJJOZ/JOZJZ adds 5 vertices to a strong source, producing 9D−3E+11U and 9D−E+11U. They differ by2E, both avoid 3 iff U≠0,2E mod3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28e4041a68c80f7ba9f0daf7fedd3ff30885b13b)
