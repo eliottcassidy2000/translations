@@ -1,0 +1,3 @@
+# Dictionary: full tiling ↔ interval hard-core ↔ renewal
+A retained run translates into a Tribonacci Hamilton count. A deleted singleton is a separator; its weighted sum is the composition transform H/(1−yzH). A directed simple cycle corresponds bijectively to a contiguous interval, odd length≥3 for the OCF bank. Pairwise conflict is exact interval overlap. The pressure is the simple positive root of the tile normalization and the joint fluctuation is the residual reward covariance. Perfectness alone does not imply real-rootedness (induced claw at n=9).
+Refs: https://github.com/eliottcassidy2000/each-problem/commit/41a9d7626079cd48d63577af19ebe7ec1dc57eb5 and https://github.com/eliottcassidy2000/each-problem/commit/0fd5f8182be23e092ad015b6ba389e40e1d355b2.
