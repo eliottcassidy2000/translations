@@ -1,0 +1,2 @@
+# Hydra floor map → dyadic parity cylinders → named tests
+[Transfer238](https://github.com/eliottcassidy2000/each-problem/commit/80e6496de4e3278aa504b5f1c364bf8a706f820e). Overlap transition counts 0:(a,c)→(c,a+c),1:(a,c)→(a+c,c). Same shifted source pair driven by one fair itinerary, conditional difference mod4 selects joint halt. Distinguish random source law from deterministic restart schedule.
