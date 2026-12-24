@@ -1,0 +1,2 @@
+# Tribonacci ↔ literal arc frequencies
+A forward arc absence counts two side compositions minus the two adjacent singleton violation; backward arcs count the physical split of an occupied interval. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f75368aeb3dba2dc6e02ba89fae4798ac1bbf10).
