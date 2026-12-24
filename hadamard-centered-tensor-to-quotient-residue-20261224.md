@@ -1,0 +1,5 @@
+## Proper independent layers → tensor correction
+All proper marginals force the discrepancy into the fully centered product component. At h=4,6 its Gram row sum yields the exact feasible chi-square optimizer even at odd depth. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2765129cfa3068cabbc25a5c09235f247026d503).
+## Target bank → one-hot quotient
+For unequal base depths in a p-adic multiplication wedge, a minimum-valuation column reads exactly the visible row quotient. Each joint Smith factor is one. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/96cbd0ec83c4502bca2608863ee220cedf44cbcf).
+The [Haar moment correction](https://github.com/eliottcassidy2000/each-problem/commit/a7f744fcf160ae319e795ae1c1e37ca19ae8f5a9) uses exact cancellation of constant coefficients rather than inferring an independence relation.
