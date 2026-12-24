@@ -1,0 +1,2 @@
+# Flux to triangle-level conditional kernel
+Set d=n−3 and S=2(Delta−1). Endpoint inner products form two cliques K_d plus a negative matching of size d−1. This explicit signed graph generates both conditional mean and conditional variance by pair overlap, instead of assuming independent marginals. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4697b71ffae288748f322abcc749543ea7590ce0)
