@@ -1,0 +1,5 @@
+# Odd-p repunit gate ↔ named zero supply; fortress ↔ rank-certified static failures
+
+The [odd-p deletion screen](https://github.com/eliottcassidy2000/each-problem/commit/6b352a0a6c9320bf2ed6a1b2566babd1f8ea06e9) exactly counts necessary source budget at finite N: c=2+v_p(D), g=c+1, mark d∈{-1,0,1}, deficit D−d, binomial zero supply. Reversible for the individual finite budget test, not for absorption.
+
+[Safety game's robust fortress rank](https://github.com/eliottcassidy2000/each-problem/commit/8188bfdd96f62dd412313c2cb110ad341db35654) is reversible between losing region under adaptive faults and one static per-vertex allowed denial pattern, given a first-entry rank. No such real first-entry representation is known for general Collatz. In contrast, [prime fixed-endpoint tournament](https://github.com/eliottcassidy2000/each-problem/commit/5df37ea7def9d8de6af664e6c199da89ec1db759) admits individual resource witnesses without a joint spanning itinerary. A Hall resource bank alone therefore cannot replace rank or named endpoint control.
