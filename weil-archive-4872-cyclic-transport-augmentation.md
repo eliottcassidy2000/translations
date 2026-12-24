@@ -1,0 +1,2 @@
+# Named cyclic root transport → augmentation filtration
+[Transfer227](https://github.com/eliottcassidy2000/each-problem/commit/e07419083fc7fd03172ed8841e0d7b88454eb049). D_i=g_i−1, p-weight W, unique equal-weight carry at j=p^(A−1). Ambient nilpotence and top-band dimensions valid for any abelian p-group regular table, arbitrary modules inherit upper bound only. Use for integral boundary transport, not substitute for homology or coinvariants. User root split 0994a7e.
