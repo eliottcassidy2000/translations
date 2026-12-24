@@ -1,0 +1,2 @@
+# Hamilton cycle stabilizer ⇔ Legendre elliptic points
+F(m)=Σ_{τ primitive QR} #E_τ(F_p)/8, p≡3 mod4, m=(p−1)/2, E:y²=x(x−1)(x−τ). General F(d) via length2m/d coset-transversal path, stabilizer inversion. When m prime total punctured cycles ≡F(m) mod m. Distinct from BD rank or full H formula. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ff6cf9c73d59867d4f6d0be4c27db7b9d116bbd8).
