@@ -1,0 +1,2 @@
+# Interlayer rank-one XOR → triangular tournament edge register
+Choose base and order in each shared layer k. Difference of left/right potentials modulo constants gives bits indexed(i−1,k), exactly all edges on n−1 vertices. Independent layer action differs from simultaneous tournament relabeling. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/19cba5b0fe75fbbeca7741d6ea48eaa49adc1c08/tournament-metagraph/erdos-named-02401-s215-layer-seam-tournament-cube.md)
