@@ -1,0 +1,5 @@
+# Three-center Farey capacity → equality packing → marked boundary port
+
+[Three-center rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e97347e299768d9d5fd6c5332b08c5015d39fff6), [B5 sign cutoff](https://github.com/eliottcassidy2000/each-problem/commit/a4d272cc3fb8af4905bc37a12bdae5310d35cd3f), [first-extra-speed port](https://github.com/eliottcassidy2000/each-problem/commit/ff459ea7ee6802eb3e0cc08ad822ec6a4ed0bbfa).
+
+Three bad witnesses become three rational centers. Distinct centers cost two reciprocal denominator gaps; repeated centers consume two multiples of one denominator. Either cost exceeds the h-bounded allowance unless all three coincide. At the threshold the h phase-points become an exact circle packing, giving the live equality grid. A single extra speed produces a Farey mediant and (with the old endpoint retained) one double-center seam. The translation preserves the physical label and the strict/open boundary; a moment alone does not detect the equality witness.
