@@ -1,0 +1,2 @@
+# Flexible pentagonal palette: two exclusions per extra odd block
+For proper six-colouring, sixth-class links have biconnected bipartite blocks or simple odd cycles. Root each connected link at one allowed odd block, others may force the parent attachment in at most two of six palettes: strip equal-color backtracks until a literal named wedge remains. Total extra odd blocks ≤2 implies one global palette, hence #151. Exact sharp examples exclude 2,4,6 palettes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d10b8e0f7c78d49598ce8351980b0800a95c78e).
