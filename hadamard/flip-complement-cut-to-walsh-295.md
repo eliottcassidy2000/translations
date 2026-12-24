@@ -1,0 +1,2 @@
+# Complement cut ↔ named base mode
+Averaging the fixed port flip over base arcs gives exact score gap but its first Walsh energy distinguishes mixed ports even when that mean vanishes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3545797a295eb22dbb3027a22134ebb7886f63e3).
