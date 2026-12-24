@@ -1,0 +1,3 @@
+# Three strands ↔ general prime-power character annihilation
+
+A local residue-set polynomial divisible by Phi_(p^s) exactly when child residues balance within each parent. Product Fourier support retains which orders remain unannihilated. Six-phase two slots require a separate primitive-six check; the Jacobi symbol likewise links valuations discarded by separate parity reads. https://github.com/eliottcassidy2000/each-problem/commit/e157698b3ac4788e9cdb236799cad2b84fe4c042
