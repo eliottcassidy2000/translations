@@ -1,0 +1,2 @@
+# Carry reset → local density → evaluation digit
+Endpoint congruence plus a unit difference gives an explicit Fourier spectral gap rather than two independent marginal densities. Fixed prefix/suffix cells preserve phase; THM-5128's region slicing transports it to by-value F1. The second evaluation digit is an affine unit read of carry, so all bases have uniform second digits. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d03b960119f9f35e39a01834095eaaa9e92b84be).
