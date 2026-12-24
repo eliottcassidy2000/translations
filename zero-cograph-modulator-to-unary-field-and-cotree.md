@@ -1,0 +1,3 @@
+# Exceptional zero contacts ↔ unary-field cotree
+
+Fix bits on r exceptional vertices. Every cross zero-contact becomes a unary score change of ±3, plus a fixed payment; after this the exact cotree cardinality DP costs O(2^r n²). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cca89d917b266acb5316dfa08da96d601d4d8035). Compare [signed cycle erasure](https://github.com/eliottcassidy2000/each-problem/commit/530c94a4bb4ad22ce16eb998b6e48586d21e3cd7), where fixing observed nonzero contacts similarly leaves only disconnected constant modes.
