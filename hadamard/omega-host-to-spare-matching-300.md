@@ -1,0 +1,2 @@
+# Cycle overlap host ↔ maximum spare matching
+N_min(G)=|E|+Σ p_v−ν(G[P]); physical feasibility requires identical orientation on doubled shared sites. This is induced carrier realization, not full-carrier polynomial preservation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f779a8dd5a1e62002603cdd80de9f2984503442e).
