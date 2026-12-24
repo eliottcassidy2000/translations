@@ -1,0 +1,2 @@
+# Reflection fixed half-tiling ↔ anti-reversed physical Hamilton path
+Canonical representative selection and Rédei yield surjection onto every self-converse type and every anti-involution. Reflection quotient on all path words overcounts ordinary unmarked classes; self-converse fixed fibers are odd. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b70e974b46079291a0c3d658b2a015acb31005e7/tournament-metagraph/erdos-named-02403-s217-reflection-fixed-path-fibers.md)
