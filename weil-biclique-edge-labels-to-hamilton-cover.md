@@ -1,0 +1,2 @@
+# Translation: square-sum edge labels → Hamilton path reading budget
+When each cross label has one edge, covering every label is equivalent to edge cover by Hamilton paths. Pair adjacent cyclic matchings then join cut-marked blocks. At odd shore size all redundancies are a literal matching. Does not establish arithmetic decoration. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a26f1f31512c89d62d6d15f27381c0629e9ccf33).
