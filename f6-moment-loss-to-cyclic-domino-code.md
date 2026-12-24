@@ -1,0 +1,3 @@
+# F6 coefficient loss ↔ cyclic domino code
+
+Translate degree loss into top Fourier moment zero conditions on named cosets, then polynomial difference support into Hamming distance. Index 256 gives a repetition word with one exceptional site; index 320 gives the exact local move (zero,rare,common)→(common,zero,rare) along multiplication by −1/256. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5e21aaa0ba7274e0f6e0f97de0966662e405dd6a). Analogue: additive reanchoring [degree-seven primary bank](https://github.com/eliottcassidy2000/each-problem/commit/6d3f361434788f6a589845250d205b75d648abd4) splits a cyclic phase orbit into valid runs by extremum interval. Not a pi-specific statement.
