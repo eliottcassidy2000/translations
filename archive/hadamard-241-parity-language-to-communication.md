@@ -1,0 +1,2 @@
+# Translation: Collatz survivor prefix → exact threshold message
+Capped ones count gives optimum state. At cut k exact one-way needs ceil(log2 m_k) bits for valid prefix, augmented fail otherwise. Literal zero-then-one suffixes form unitriangular acceptance matrix; infinite observer infinite rank over all fields. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1c086d1cab224772fe60dfaa96808c9afdf8a308).
