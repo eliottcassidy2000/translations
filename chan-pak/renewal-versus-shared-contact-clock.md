@@ -1,0 +1,9 @@
+# Renewal compiler ↔ joint contact clock
+
+**Exact forward/finite inverse:** single-chart H(y)=K_j+cy+hf(y) for the Fibonacci right receiver maps its literal binary address to an ordinary Hamilton count. With homogeneous terminal bits and certified zero carry one inverts by f(2^t(w+1)−1)=f(w), g(2^t w)=g(w); prescribe an integer exponent iff the finite w set and dyadic valuation test succeed. This removes Mersenne primality for sufficiently large p in fixed charts. [S6068](https://github.com/eliottcassidy2000/each-problem/commit/a3a601e23485643d680a4b17d94ab8802d24b364).
+
+A separate arithmetic representation of perfect-center E_p gives the exact parity language OE, EOEE, OOOEE with arbitrary upper prefixes after width5. The nonzero-square discriminant renews each new bit. [S6067](https://github.com/eliottcassidy2000/each-problem/commit/3e41d0eeb4fd93426e1edbfd9057b3eefee37c2a). It describes phase availability alone.
+
+**Joint precision gate:** two fixed physical lower contacts satisfy F(Δ_i−2)=P(U_i+V_i x)−2F with x=1+(A−1)P. Common upper phase forces odd gcd dividing (a+b)(bU1−V1a)+2Fb²(A−1), a=U1−U2,b=V1−V2. Unlike rational elimination with a denominator, this retains singular primes. The shared 13-adic precision is only one digit even though each contact separately has arbitrary precision. [S6070](https://github.com/eliottcassidy2000/each-problem/commit/141b0ca27ce1b74af71eefc5799711f09e41c593).
+
+**Preserved:** physical chart only within its exact compiler, arithmetic phase under CRT, named common exponent in simultaneous precision. **Not preserved:** the existence of a physical upper seam by merging independent phase successes. **Proof burden:** an additional structural construction or a uniform obstruction over varying charts, not another local read. [Concept card](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/renewal-gates-and-shared-resultant.md).
