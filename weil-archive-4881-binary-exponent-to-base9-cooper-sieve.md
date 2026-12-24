@@ -1,0 +1,2 @@
+# Binary exponent phase → base-nine digit product → CRT coefficient
+[Transfer236](https://github.com/eliottcassidy2000/each-problem/commit/4bc4f775b74cc3150237da3aa5541b7b20b43db0). Exponent classes lift by j+uP_r, retain 2^j mod9^40 and weight; zero lower digit never repaired by upper. P_r=6·9^(r−1). First unique representative layer 8,780,345 candidates (J=10^12), only five survive40 digits. This is a finite arithmetic certificate and density-zero exponent bound, not all-exponent classification.
