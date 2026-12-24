@@ -1,0 +1,2 @@
+# Translation: affine clock → finite prime guard
+Eliminate z between t and defect δ. For first chart resultant primes23,157 exclude bad power classes universally. For second chart 281 excluded, 19/61 failure phases incompatible. Physical R^kNR words achieve guard. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7bbae8b18aae0d3b4c869b3593f3338820cb8118).
