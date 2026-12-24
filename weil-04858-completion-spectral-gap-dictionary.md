@@ -1,0 +1,2 @@
+# Translation: score vector → rank-one spectral coupling and exact energy defect
+Completion scales the distinguished coupling by sqrt(n+1) in the unnormalized skew matrix. Its second spectrum determines prior all-ones resolvent; DRT equality recognized by Rayleigh quotient and exact fourth trace. Signed defect row sums yield discrete64 tariff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b64f1286d13d6044065ac7d90965f371fad3216e).
