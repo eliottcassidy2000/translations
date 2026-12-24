@@ -1,0 +1,3 @@
+# Square-sum fixed-port template ↔ escort tensor product
+
+Match signed offset parities; three pairs are exposed, nine erased, center exposed. Normalized parity-fiber weights factor into one ordinary and three square-tilted copies, independent at each recursive node. This is exact marked information transfer, not a claim of cofinite sizes. https://github.com/eliottcassidy2000/each-problem/commit/e8d1da12b4b25f521b54be5c73b38740de516432. For the circulant overlap defect the disjoint triple occupancy polynomial plays a related information role, https://github.com/eliottcassidy2000/each-problem/commit/22a3e400afc712b25dbdf6c446233bec7e578b72.
