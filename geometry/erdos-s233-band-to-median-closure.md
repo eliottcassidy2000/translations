@@ -1,0 +1,3 @@
+# Hamming band -> median closure
+Source S233 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45565; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/c755482eba05c7bb10feda491a9f513807a9e506/tournament-metagraph/erdos-named-02419-s233-middle-level-median-completion.md).
+Coordinates missing from majority occur at most once; those present at most three times, giving 3a≤n+2m. Achieve any m<a satisfying this by adding three disjoint outside supplements to the target. Complement for upper bound; repeat target within band. This provides an explicit marked state per required majority, and a two-round compiler for all odd middle-level graphs. Arbitrary LRC feasibility is not inferred.
