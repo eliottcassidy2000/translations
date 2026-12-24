@@ -1,0 +1,2 @@
+# Stay-word matrix → weighted cyclic Hamming energy
+Multiplying the reversed bit registers V,U yields cyclic correlations; subtract local adjacency to obtain a mean-zero weighted cut form. Geodesic triangle inequality replaces finite enumeration, and balanced intervals characterize equality. All proper mixed blocks have persistent linear defect, so cannot be exact affine digit generators. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48a9f36886817c13ab08ed7d150744216ae9f2dc).
