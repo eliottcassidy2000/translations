@@ -1,0 +1,3 @@
+# Dictionary: port-incidence coefficient -> literal tournament arc
+
+Source: same named module sets and sizes, two quotient orientations. Target: XOR metagraph coordinates, one bit per pair. Map: select 2n-2 port incidences giving two paths with child endpoints u,v. Choose n or n+1 ports so total collapsed weight is odd. Half-Hamilton contrast top coefficient mod2 equals the XOR of u->v. Child interiors are forgotten, named quotient differences retained. No inverse for interiors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b42b993419f31cfbc8514ab0e4640c7bd007d12c). Cost exponential in quotient size, and the two-port version remains open.
