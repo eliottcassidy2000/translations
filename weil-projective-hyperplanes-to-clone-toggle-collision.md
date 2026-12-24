@@ -1,0 +1,2 @@
+# Translation: projective incidence → clone root order and physical orbit loss
+A translation vanishing on a hyperplane produces three fixed gap sites; all other forms give a three-cycle. Uniform incidence maximizes the minimum cyclic count. Same cycle index as regular-plus-fixed action is not a marked permutation-set equivalence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d4eb9a86967ea698f5a44c545e66b2b4080969e2).
