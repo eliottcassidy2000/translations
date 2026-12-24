@@ -1,0 +1,4 @@
+## Crossing chains → finite residue charts → arbitrary prime-power lift
+Keep the common outer exponents mod the joint order. A unit slope 2(U+Vx) or 2(U+Vy) at each prime yields independently correctable higher digits through CRT, after a base witness is fixed. Marginally surjective charts may have no shared witness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b046f9aa5718520f0be13233ee05dcb915e7fa7b).
+## Binary gain → weighted Ferrers inversion board
+An interior bit charges the first or last endpoint; min of two powers of two gives the symmetric Ferrers staircase. The exact old count minimum is a Fermat-type square or adjacent product, which prevents a fixed old height from giving dense absolute selection. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a043722bc06258a2911efe8893467f52a85afb89).
