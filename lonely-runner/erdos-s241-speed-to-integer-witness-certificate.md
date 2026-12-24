@@ -1,0 +1,3 @@
+# Speed rows -> proof-bearing rational-time witness
+Source S241 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45007; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/39d2c0fd72553759769c041b23a3d46c990511b3/lonely-runner/erdos-named-02427-s241-actual-rational-witness-bank.md).
+Check all13 integer inequalities 14*min(a*v mod q,q−a*v mod q)≥q directly; this proves reach threshold without putting the conclusion into the packet. Strict > gives open safety. Common bank via endpoint arrangement, closed needs endpoints included, strict open cells suffice. For true maxima test opposite-slope intersection denominators v_i+v_j plus same-speed 2v_i. Original Lean shell not recompiled; numeric certificates finite only.
