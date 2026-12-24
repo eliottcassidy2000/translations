@@ -1,0 +1,3 @@
+# Packing pairs ↔ deficits ↔ mirror padding
+https://github.com/eliottcassidy2000/each-problem/commit/708e64b80be0719d120591ab4c953b0582bd642f
+Deficits a=k−i,b=k−j. Word growth reduces them to 0/1/2 prototypes; symmetry and nonpalindrome controlled exactly. Residual actual lines use six-vertex outer padding, one-sided increment2 or both increments2 with free endpoint witness. Construct all allowed black/blue pairs at every order; sign-bias conjecture separate.
