@@ -1,0 +1,2 @@
+# Canceled cubic poles ↔ zero lattice
+At q>1 the branches ±√q have zero residue at λ=0 but reconstruct two exponential terms under λ=t/n. Their simple nonreal zeros persist by local uniform convergence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1347ac927b53604ee05bf4ffad749bb0c2d6a820).
