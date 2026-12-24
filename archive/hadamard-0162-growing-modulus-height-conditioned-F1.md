@@ -1,0 +1,3 @@
+# Translation: effective modular mixing → joint height-cell law
+Every dyadic two-word box can be partitioned by top/bottom bit guards. Monotone height in one continuous coordinate gives O(2^{3j}) boundary cells rather than O(2^{4j}). Combine explicit free-digit mixing with uniform cell errors and small words to reach growing odd moduli; relative local factors hold for m³ log log X=o(log X). Representation, not occupancy.
+https://github.com/eliottcassidy2000/each-problem/commit/c6d0b9230be85388294e021f0a7381927eeb0a13
