@@ -1,0 +1,2 @@
+# Translation: named frame deletions → normalized binary projections
+Normalize corner before comparing lower reports. Oriented card forgets incident chords only; phase-only also forgets shortcut. Adversarial e errors/f erasures cost D=2e+f+1 visibility per free bit, majority decodes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/08586fba5aeca7a07c6d5ad066db8ba766795e79).
