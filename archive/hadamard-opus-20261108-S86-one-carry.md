@@ -1,0 +1,3 @@
+# Odd-cycle packing ↔ two triangle shores ↔ base digit
+https://github.com/eliottcassidy2000/each-problem/commit/1fca0812b0ea99de91d7810be907c33f492fdcb6
+For alpha2=1, two shores C3,C3 with a single transitive bridge and 3×3 backward mask. Two bridge vertices force star; one permits all-nine exception47. Spectrum C consists of a finite set and three dyadic progressions. For m<2b, H_b=1+bm iff m∈A or m−b∈C. The second block has only logarithmically many carry rescues.
