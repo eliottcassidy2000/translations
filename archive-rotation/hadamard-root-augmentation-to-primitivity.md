@@ -1,0 +1,2 @@
+# Root transport to an integral free generator
+Keep forbidden blocks at the named root, retain displacement in Z[C11]. Character ranks bound rational dimension; augmentation read plus local resolution index certifies primitivity. The individual card is handled by uniform seven-shore inclusion or direct zero rank, not averaging. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ab1853f75221706d78e9ba9e9a8627d25e472ef4)
