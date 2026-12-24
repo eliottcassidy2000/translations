@@ -1,0 +1,2 @@
+# Translation: directed Laplacian determinant → Walsh tree imbalance
+Reference arc bits give rank-one updates. Bilinear signed/unsigned incidence compresses to a determinant on observed edge support. Tree Cauchy–Binet yields imbalance; conditional reads retain exactly included supports, not merely their count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/50409505bfbf03659437fa36a3b4055d4ed03827).
