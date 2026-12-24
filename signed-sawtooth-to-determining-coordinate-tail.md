@@ -1,0 +1,5 @@
+# Signed sawtooth → punctured rotation → largest-coordinate envelope
+
+[Fixed-core signed sawtooth](https://github.com/eliottcassidy2000/each-problem/commit/a236278c2124b0cbdc5a411780bad5e9e2b90da7), [Nearest-pole outer tail](https://github.com/eliottcassidy2000/each-problem/commit/a6b05cbe8ad0b55e46678c6cce23b0db83367429), [Largest-coordinate absolute envelope](https://github.com/eliottcassidy2000/each-problem/commit/2f64ca19ac849553b5b6c1167101ecc824e2b893).
+
+Centering before expansion preserves the actual support sign. Integration by parts turns the variable last frequency into a periodic signed arithmetic read of fixed endpoint jumps. Near a pole, only the actual residue orbit and puncture decide the reciprocal weight. In the unrestricted outer envelope, a linear relation determines one coefficient, so choosing the largest one removes its coordinate from the free sum while retaining its reciprocal as a cutoff. A layer-cake harmonic integral replaces the higher-dimensional slab analysis for the total tail. It does not price a specific signed coset or resolve LRC.
