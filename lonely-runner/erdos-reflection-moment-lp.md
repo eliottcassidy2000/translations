@@ -1,0 +1,3 @@
+# Biquadratic analogy to exact Vandermonde transport
+
+The four-moment LP folds into one pair-sum coordinate and one signed difference. At the symmetric dual roots, Lagrange transport of count levels 3 and 6 gives an exact feasible-primal test. All 9893 span14 rows pass, but wider geometric rows fail. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c8af3909f38d9acd706639436c37215f9461a2b8).
