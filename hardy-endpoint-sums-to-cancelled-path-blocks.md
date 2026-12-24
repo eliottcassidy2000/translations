@@ -1,0 +1,3 @@
+# Endpoint sums → cancellation of unrooted odd paths
+
+An off-diagonal transfer coefficient retains two marked endpoint blocks. On summing the second endpoint, if an unrooted odd path exists, its two endpoints give opposite orientations and cancel. Otherwise each unrooted block contributes the same total signed amplitude: singleton directly, even path by its two endpoint choices. Thus the multiplier is B−1. The [row law](https://github.com/eliottcassidy2000/each-problem/commit/1106641cc3836cb1c5a24b22c4c44decb028f7ea) converts the root support to an exact coefficient/energy read. This is an averaging identity, distinct from permutation anti-equivariance of a self-converse witness.
