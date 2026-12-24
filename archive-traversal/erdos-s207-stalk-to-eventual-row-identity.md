@@ -1,0 +1,2 @@
+# Coarse topology → exact-width finite residual
+S199 infinite collision rays use a coarse width. Exact full tail width encodes tail height; distinct fixed core measures then encode drop at sufficiently high tail. At w45306 the last exact counterexample survives even with component count. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/e1db47f41e03325e8857f2dddbea447958415c21/lonely-runner/erdos-named-02393-s207-exact-stalk-collision-ceiling.md)
