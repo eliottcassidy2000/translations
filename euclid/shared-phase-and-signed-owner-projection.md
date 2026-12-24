@@ -1,0 +1,7 @@
+# Translation: local phase glue versus hidden interaction versus weighted energy
+
+- CRT factor graph -> exact separator of repeated prime-power coordinates. Shared exponent is second largest. Private prime powers never require a global phase read. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8c63f61cbdd66fb01692d976f8a7525a1e4f323).
+- Rule90/Gilbreath XOR parity cube -> signed projection kernel. A five-bit alternating measure cancels on every proper marginal, including pair and four-way reads. Shift average yields affine-invariant probability laws with equal uniform lower marginals but distinct terminal K6 expectations. This is a formal distribution correspondence, not a prime-data or physical runner realization. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3bce56884c69904f9ab3ff6334514a31c8e166bc).
+- Cyclic Fourier comb -> group averaging after push-forward. Exact n-mode condition e|nw; same spectral energy becomes variance of the cumulative real signed jumps. All signed cross terms are a covariance, so a cancelling sum need not be orthogonal. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/32ad91fa07533e508fc70745103d726d1dca4b90).
+
+Applications to tournament tilings: retain named orientations when forming the quotient, then test the actual cross-observable. Do not conflate phase-lattice index, quadratic variance, or count measures. The above three statements are exact in their specified models.
