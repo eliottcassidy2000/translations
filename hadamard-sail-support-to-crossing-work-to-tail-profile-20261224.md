@@ -1,0 +1,4 @@
+## Determinant-one face and minimum work
+For (r,q)=ka+nb, the exact source sail count is k+n; the work minimum is k det(a,(r,q))=kn. Its independent derivation uses the convex secant over consecutive lattice points. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8612c5fbf0645933cf5ec6843c4b5e54689d2714).
+## Scalar moments and local profile
+At macroscopic depth the work correction integrates to -(26/3)d³+2e²-16e³. At fixed depth in the archived Haar limit, the endpoint profile is v²(6-4log(4v)) or 2v-1/8. These exact changes of observer do not commute with dropping the work coordinate. [Mean](https://github.com/eliottcassidy2000/each-problem/commit/d0e6acf6da9e1b3cfb92304e83af2e8a25bd36a2) · [Tail](https://github.com/eliottcassidy2000/each-problem/commit/19a716222c58b848d6e06a0955b0900df361a053).
