@@ -1,0 +1,2 @@
+# Translation: mixed pair + distinguishing triangle → exact contact charge
+Single forward edge supports42 odd cycles of weight2. Additional disjoint edges supply matching terms, spare endpoint alignment read. A distinguishing third imposes normalized cost5; below that mixed components uniformly face outsiders and quotient is transitive. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/12f59ead407d026f79076696668842509ec52f11).
