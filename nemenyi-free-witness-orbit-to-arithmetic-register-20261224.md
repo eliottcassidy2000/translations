@@ -1,0 +1,5 @@
+# Translation: orbit counting → divisibility → binary class parity
+
+Keep the actual witness first. If a labelled object with invariant h has h freely acted-on witnesses, normalizing one witness converts n! labelings into h-count weights. Prime orbit fixed points provide the stronger all-prime factorial divisor; a reflection acting on residual witnesses gives exact parity. The two operations are analogues of carrying all endpoint labels through a transfer, rather than assuming unmarked moments capture them. In the self-converse setting, fixed points of reflection correspond to anti-involutions and symmetric Hamilton paths modulo the centralizer.
+
+[S81 factorial Sylow fence](https://github.com/eliottcassidy2000/each-problem/commit/bee1c75b3241831038c718b611562b2d7a37fb6e) and [S27/S28 path-reflection parity](https://github.com/eliottcassidy2000/each-problem/commit/138b8682f7a2a4f9b1d55ba7cf518ed60b0896da).
