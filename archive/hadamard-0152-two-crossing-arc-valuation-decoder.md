@@ -1,0 +1,3 @@
+# Translation: crossing gaps → scalar → marked gaps
+For 1<=r<p<q the crossing-two-arc count has H−1=2^(p+r+1)+2^(q+r+1)+2^(p+q+1)3^r. First v2 isolates p+r+1; divide, subtract1, v2 isolates q−p; divide, subtract1 leaves 2^(p−r)3^r. Unique factorization retrieves all three labels. Thus two arcs already have cubic logarithmic spectrum growth, matching upper entropy.
+https://github.com/eliottcassidy2000/each-problem/commit/1c8ea609b9a395a99855625248092820eee39609
