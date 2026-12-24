@@ -1,0 +1,2 @@
+# Proper-divisor projection → signed hyperrectangle
+Every proper modulus reduction can agree while full joint histogram changes. Top prime digit differences tensor together at rank phi(M); minimum nonzero support 2^omega(M). At q14 a literal two-positive/two-negative move changes binding vs strict gate. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/625cc74bdff7e1d6cdb3f5a821d54fb5fccf025b/lonely-runner/erdos-named-02395-s209-divisor-lattice-hidden-tensor.md)
