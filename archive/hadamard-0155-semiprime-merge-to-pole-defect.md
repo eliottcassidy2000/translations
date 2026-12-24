@@ -1,0 +1,3 @@
+# Translation: unique factorization → semicomplete SCC grammar → Laurent poles
+A word's deficit in maximal factor count equals the number of prime merges. Leading coefficient factors over the prime exponents; first composite correction is the semiprime core inventory. The true count carrier is a semicomplete adjacency matrix, not a tournament, and loop-decorated weights retain stabilizer orbits.
+https://github.com/eliottcassidy2000/each-problem/commit/3b48251a830aa6fe8f00bc1ccfa909b2ec1b0268
