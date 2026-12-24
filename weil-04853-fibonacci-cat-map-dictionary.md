@@ -1,0 +1,2 @@
+# Translation: Fibonacci matrix → cat period bank
+Cayley-Hamilton transforms Q^(2k)−I into L_k times unimodular odd return or F_k times integral determinant−5 even return. CRT and gcd reveal actual fixed states, not merely the largest Pisano order. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5c89069c9535d062ec2f4b5f207e74ae36d2ba4).
