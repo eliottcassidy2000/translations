@@ -1,0 +1,2 @@
+# Translation: matching of reversed cross arcs → avoidance of tensor support
+Each product cycle is legal if chosen subsets on shores contain no complete matching edge. Enumerate 11 winding-one cyclic subsets per shore, cover deletion cards. Actual integral primitivity checked with full forbidden-row elimination. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bf9026c3360abb26e489b0c846f1d7e56a38d426).
