@@ -1,0 +1,5 @@
+# Common-core signed path transfer to a rank-one receiver
+
+Source: [Hardy's transfer S19b](https://github.com/eliottcassidy2000/each-problem/commit/6aa38461b0457f76147d40d447302dd565c43ca0).
+
+Carrier: fixed tournament core with distinct variables x_i satisfying x_i²=0, and a bank of outside vertices. Each outside incidence p_a determines B_a=1+p_a^T X(I−AX)^−1 1; h=1+1^T X(I−AX)^−1 1. The signed transfer from a to b, counting all disjoint core subsets, is M_ab=B_a B_b/h. The recovery of the bank from a reference row M_ao and unit M_oo is M_ab=M_ao M_bo/M_oo. This translates the tournament path counts into a squarefree matrix seam without loss at the series level. It does not recover p_a from a single scalar coefficient. The degree-one coefficient of B_a does recover its named incidence vector; changing outside-to-outside arcs leaves this common-core read unchanged. A full numeric matrix of coefficients can have rank greater than one. Compare the [single-return seam](https://github.com/eliottcassidy2000/each-problem/commit/df4f77cca86b810d9bac31fd8b56eeb2f59634c2) where keeping the named shared physical arc is indispensable.
