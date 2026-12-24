@@ -1,0 +1,2 @@
+# Translation: square-sum birth counts → periodized interval overlaps
+k and l=floor sqrt(2n−1) define two real intervals; rescale about k=(1+√2)j; overlap slabs of lengths 3+β and 2+β, β=√2−1, give a circle convolution. Exact phase and limiting distribution are distinct from Hamilton path feasibility. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e6f64887cbd7d35399e7c82a549ab01c949cabfe).
