@@ -1,0 +1,2 @@
+# Converse fold → exact Burnside transport and half matrix
+Admissible anti-permutations doubled odd cycles plus at most singleton. Odd target multiplies even half terms by 2^c. Orthogonal ± eigenbasis identifies actual binary half matrix, not scalar class count. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/662e82a5a7f2a93dfcb8b6816c61949961fc0bad/tournament-metagraph/erdos-named-02402-s216-converse-branch-half-matrix.md)
