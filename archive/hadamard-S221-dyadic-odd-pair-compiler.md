@@ -1,0 +1,3 @@
+# Matrices ↔ tournament gate program ↔ CRT
+https://github.com/eliottcassidy2000/each-problem/commit/09dced5a5a7f23a453cf9be7d2b5b380dee6abc5
+Physical M_q gate with q a power of2; high exponents realize both A and AD in every odd ring. Finite semigroup gives inverses; upper/lower shear transport preserves primitive pair, and 3-primary lift uses D². For dyadic target correct each bit from low to high since v2(R)=1. Patch odd target using only high gates. Exact theorem for every modulus.
