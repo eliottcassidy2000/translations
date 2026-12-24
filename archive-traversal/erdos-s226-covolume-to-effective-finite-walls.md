@@ -1,0 +1,2 @@
+# Minkowski relation lattice → effective finite wall ledger
+Use primitive e and covolume ||e||; named residue fibers are cosets of qΛ_e. Weighted top-pair dyadic comparison yields uniform absolute tail independent of speed ratios. Any requested error is achieved by deleting a finite set of literal relation walls. Large spread alone is insufficient: (1,2,3,4,N,N+10) has full-support height-one relation for all N. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/66c5694e777a387243f21660e4237832808bb2a1).
