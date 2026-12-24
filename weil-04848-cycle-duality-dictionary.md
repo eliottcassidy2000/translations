@@ -1,0 +1,2 @@
+# Translation of tetrahedral Fano duality
+Binary cycles C ↔ dual of edge quotient by cuts, inherently equivariant; a point-to-point linear identification with C* exists exactly for odd n≥4. Tetrahedral face relation controls all invariant pairings, and even bicycle labels must survive as sidecars. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e047cb7fffc18784dc0035df77b1e103373a2ed2).
