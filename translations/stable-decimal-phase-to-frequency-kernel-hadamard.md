@@ -1,0 +1,2 @@
+# Stable decimal phases ⇔ protected prime alphabets ⇔ multiplicity moment kernel
+d100..190 total 9^100+65608. 101 has x^25 witness, no equivariant nonzero phase at d≤24 under order≥4 subgroup. Unrestricted earlier minimal degree remains open. 9091 blocked by three-coordinate exact moment bank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/af980ff54d1fd87895dee8c1f702e6e64f2ba8c9).
