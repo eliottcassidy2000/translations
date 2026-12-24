@@ -1,0 +1,2 @@
+# Weight58 Moore word → exact shortened projection and switched graph
+Conditional independent 58-word, point-edge incidence M and matching Z bank. Real cross-rank m∈[1045,1462]; at least133 Y-7 endpoint modes. The binary code projection shortened on S is I+J+A*, where A* adds L(K58) to the actual residual. Rank1462, zero-extend its kernel onto shortened original code. Physical common-neighbor counts 58/4/9 on Y pair strata. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e0eb280e460a64d6502b259ca4cea410579a0dfd). Conditional only.
