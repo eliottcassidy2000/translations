@@ -1,0 +1,2 @@
+# Translation: sparse doubled reflection centers → local bit/hole constraints
+Two centers interleave lower and reflected upper shores; same-parity same-bit AP tests on full even stride bank. Third arithmetic center contributes another equality chord without a dense reflection interval. Window certificate charges only disjoint physical supports. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35ab34ace2011dcf5034fd5a93f70183aa20754b).
