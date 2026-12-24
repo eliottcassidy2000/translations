@@ -1,0 +1,2 @@
+# Translation: path pairs to cuts
+[Root insertion discrepancy](https://github.com/eliottcassidy2000/each-problem/commit/b8e9c676fc92a7318181a7ff611d817f2d5a48fe) is a quadratic Walsh ledger. [Principal minors](https://github.com/eliottcassidy2000/each-problem/commit/6f691ddc5b76a6b8a1ae13f3c95205a6b94bb993) provide an independent induced-subset OCF check; [root-star flips](https://github.com/eliottcassidy2000/each-problem/commit/1866d28f2587425caf5df64601d1c03d877d5339) are a minimum-cut completion given endpoint counts, not global maximization.
