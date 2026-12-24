@@ -1,0 +1,2 @@
+# Bounded integer box → three-phase cost
+S242's four-variable min collapses via sorted marginal surcharges and F increments 3,5,3. Read the final two slots for the exact onset; read the single residual1 for the exceptional correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c439e6d29087d570cbe576d613e36f196b55c801)
