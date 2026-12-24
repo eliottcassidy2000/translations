@@ -1,0 +1,2 @@
+# Exact joint local incidence profiles ↛ Hamiltonian count
+Source strong order16 tournaments: two regular circulants plus x→0 sole outgoing port. Exact E (and converse E), global transitive polynomial, and joint local E with in/out-neighborhood transitive polynomials agree while path counts differ. Therefore local joint statistics remain insufficient for global paths, closing S38 missing order16. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5ed962fddfae099288e3e54dad5c19e08be5a95). This is not a metagraph-counterfeit realization.
