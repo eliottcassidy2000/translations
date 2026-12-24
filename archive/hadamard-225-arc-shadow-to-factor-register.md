@@ -1,0 +1,2 @@
+# Translation: tournament SCC → buffered factor register
+Local core W/H, endpoint vectors s/H,e/H; global observer multiplies by H and forgets core order; arbitrary internal block duality reverses the seams. Count lost isomorphism states by multinomial times binary signs times positive compositions. Peer Euclid S6017: a single good-fiber point protects torsion, analogous only in guard locality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2778eca14db021a4c148eaa47686872f07e11ae7).
