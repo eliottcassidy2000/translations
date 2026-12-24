@@ -1,0 +1,2 @@
+# A000568 successor → joint cycle/fixed-point Burnside register
+Vertex perspectives weight s, whereas next unrooted size weights 2^c/(s+1) and rootless slice. Higher vertex-root factorial moments recover s-distribution, not c joint register. Exact relation and permanent strict separation. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d2ce9a76bba09e5bd2cfacd0fc48790755584db8/tournament-metagraph/erdos-named-02397-s211-permanent-perspective-break.md)
