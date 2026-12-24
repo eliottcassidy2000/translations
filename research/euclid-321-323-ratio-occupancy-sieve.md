@@ -1,0 +1,5 @@
+# Translation: core selection, occupancy moment failure, exact modular covering
+
+Proofs [321](https://github.com/eliottcassidy2000/each-problem/commit/9be40bc78ef186f30a01b4794ef5961726533b0b), [322](https://github.com/eliottcassidy2000/each-problem/commit/1a0e096a4eb3eb188000e868dcba6026e8d8f8bd), [323](https://github.com/eliottcassidy2000/each-problem/commit/34c73575252ceb67c243efca9ea9e0fcd4bdfc23).
+
+The graph translation retains actual speed ratios to force a seven-core with overlap threshold 1/52 (peer extension 1/51). The inclusion-exclusion translation retains count C rather than only pair counts and reveals the negative binomial tail penalty, with an exact consecutive-packet limit. The modular translation is a set cover problem over folded numerators; factor it into signed unit cycles and nonunit divisor witnesses. A small residue bank may pass even when a comparable speed family is large, but passing a different modulus gives a distinct certificate. Do not infer that global seven-core mass solves phase placement, that a negative B5 refutes loneliness, or that the finite modulus tariff gives a universal passing q.
