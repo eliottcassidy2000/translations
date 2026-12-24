@@ -1,0 +1,4 @@
+## Relative repair → additive subset-sum register
+For matched prefix steps d_j and δ_j, the final relative height difference is a sum of the selected δ_j/d_j, not an ordinary binary count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c25474383932d47c78ddd7cedf1b725224fbe7fd).
+## Fourier pin → named point spike
+Constant coefficient multisets at exact Haar length translate the nonuniform complementary pin into a point mass plus flat baseline. Adding one coefficient preserves the total joint TV. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/550efa36b1821606a77e0ca1d035284b75aba26b).
