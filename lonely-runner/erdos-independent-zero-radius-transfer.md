@@ -1,0 +1,3 @@
+# Independent sector transfer versus correlated phase transfer
+
+The independent occupancy operation is the differential map T=I+(1-z)d/dz /7, preserving exterior disks. Physical phase addition depends on the original missing-sector set; monotonic zero radius fails on a concrete correlated pair. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a78ad28dd2eabfa75375994a165dd190b12746da).
