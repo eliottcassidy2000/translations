@@ -1,0 +1,2 @@
+# Reflective extension ↔ symmetric binary matrix
+Given a self-converse retained core, pair the removed shore with new vertices. Reversal forces all but the cross matrix, where B_ij=B_ji. Conversely a minimum extension intersects its image under reversal in the retained core; no new-only invariant orbit can remain. This is exact finite reflection gluing, not a claimed absolute shtuka construction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2f7aa18de0dc4d0a0eef4206a9a4bf257fc6d2eb).
