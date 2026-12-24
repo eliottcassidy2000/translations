@@ -1,0 +1,3 @@
+# Cut geometry ↔ weighted quotient ↔ path covers
+https://github.com/eliottcassidy2000/each-problem/commit/cf6ce74ab97eb2845fff7a6b94be0bcd45054bbd
+External arcs contribute n_i n_j for full modules; otherwise internal regular cut is quadratic. Strict concavity excludes partial multishore minima. Singleton cycle seam Hamilton count (h_A+q_A)(h_B+q_B)+2h_Ah_B; two-path cover register is enough, scalar H alone not.
