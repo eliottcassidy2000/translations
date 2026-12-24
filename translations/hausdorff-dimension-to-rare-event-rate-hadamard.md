@@ -1,0 +1,2 @@
+# Hausdorff phase spectrum ⇔ rare-event exponent
+A_(S,k) counts exact k-fibers; with N sampled blocks p_N=2^(1−N), finite observer probability Σ_S p_N^|S|(1−p_N)^(D−|S|)kA_(S,k)/2^|S|. Leading exponent e_k is minimum marked support; geometric deficit equals negative log probability divided by ND log 10 in limit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4627a762dbc637ba37defb380db8b54626c3ef8).
