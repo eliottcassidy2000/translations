@@ -1,0 +1,3 @@
+# Route tree -> exact median register
+Source S236 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45026; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/44eaf2d62d2699f04e3cc92fbfbcc2fcaa06569c/lonely-runner/erdos-named-02422-s236-route-tree-sharp-median-observer.md).
+Compute marked branch leaf counts after deleting each candidate; e3 counts its distinct triples. Restrict center set to positive e3; physical cut bank consists of induced partitions, not arbitrary tests. In this tree the six singleton spokes yield exact fixed/adaptive depth6 and repeated-error budget 6(2e+f+1). Changing clique route metric to tree is not isometric; actual packet legality remains separate.
