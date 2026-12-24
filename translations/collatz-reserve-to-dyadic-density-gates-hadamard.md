@@ -1,0 +1,2 @@
+# Reserve parameter ⇔ exact local induction gate
+Odd v uses w=v2(3^j z+1) and affine integer Rq>K; even v resets to 2^(w+1)q'−1 and good seam closes half of conditional classes if p'<n. Disjoint dyadic masses and mod3 CRT give remaining potential minimal-counterexample profile density <0.06401 of odds. Not unconditional convergence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f70bd9d0b1bb412ba92d5e7bde121d0846e054c).
