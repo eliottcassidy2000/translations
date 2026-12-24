@@ -1,0 +1,7 @@
+# Three exact shared-parameter translations
+
+1. Square-pair register → CRT product: choose common c subject to (mλ−1)c=0; local unit-square count is powered by pair count, then sum over c. [Source and extension](https://github.com/eliottcassidy2000/each-problem/commit/9e854dc909d0ef555c77a068f03577142debf135).
+2. Signed speed multiset → unit stabilizer: orbit sizes at valuation j are t p^max(s−j,0). Primitive depth counts are divisible by the actual H, not by the largest possible H for that valuation profile. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d3c61674d9cb4af0534210477176d0a813341a4c).
+3. Aligned nearest-integer slopes → gcd/max narrow clock: if common named root survives, any finite intersection of stalk events equals the union-stalk event. Count all/primitive q multipliers exactly and invert rooted subset moments by binomial inversion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f3e901df3f32f29e7b7c4c004714826209e4865).
+
+The translation is a shared-register algorithm, not a claim of equivalence among full conjectures. In particular the dyadic square condition is not a universal Fermat-prime obstruction, and aligned-root counts do not control colored edges.
