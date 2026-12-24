@@ -1,0 +1,3 @@
+# Endpoint binary word → dual-radix response
+The same marked word encodes normalized endpoint tending to uniform [0,1] and normalized rooted response tending to a scaled Bernoulli convolution of ratio 2/3. Low/high finite truncations separate exactly, while the residue relation S−2^(m+2)N≡2^m epsilon_m−epsilon_1 mod3 retains two boundary digits. This preserves the physical graph and response, not global Hamilton count coverage.
+https://github.com/eliottcassidy2000/each-problem/commit/d8ab44b5a53bb483f6175537bc0da81a8c8029d4
