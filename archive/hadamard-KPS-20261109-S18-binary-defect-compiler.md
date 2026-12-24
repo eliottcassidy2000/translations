@@ -1,0 +1,3 @@
+# Binary word ↔ literal one-missing digraph
+https://github.com/eliottcassidy2000/each-problem/commit/20821ca79d0932c19183736f7d7744914b2425bd
+Read digits H−1 from low to high. O adds global sink, Z adds vertex beating only root. Both maintain the same missing pair; d=E=0, U doubles, Z adds U. H=0 empty arc pair. Strong even seed gives H/2−1 similarly. One reciprocal seed (2,0,6,2) under Z^j yields all 2^(j+2).
