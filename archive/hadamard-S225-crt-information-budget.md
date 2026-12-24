@@ -1,0 +1,3 @@
+# CRT branch likelihood ↔ classifier margin ↔ precision budget
+https://github.com/eliottcassidy2000/each-problem/commit/f041c459076387983612943c2d43a994ce2610e8
+Branch product measures equivalent to Haar, L² convergence by sum p^-3. A/B≥1−9/(8p²), B/C≥1−p^-2, so prior margins dominate all possible likelihood loss. MAP accuracy exactly9/16. Conditional tail info after primes>P is O(P^-2), and beyond a p^k read O((k+3)^2 p^(-3k-2)). Fixed-length limiting experiment only.
