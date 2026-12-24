@@ -1,0 +1,3 @@
+# Signed carry register → coupled digit sphere
+
+Carrier: complete mixed-radix blocks, arithmetic-progression carry signature u in {−1,0,1}^{k−1}. Linear checksum mod2^{k−1} with coefficients differing recursively by powers of two eliminates every nonzero signature. Common checksum + squared digit shell yields actual 3AP-free sets even with internal raw-bit carries. Universal additive detector needs ≥2^{k−1} states by subset-sum collisions, so exact tariff; not a lower bound on shell-conditioned detection. Full base6 shell example 744 vs precise centered half-box layer 672. Missing: improving asymptotic or signed error bound for actual r3 extrema. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/b8bff6f1a795e87f9276ae6ed72578b6b420ca80).
