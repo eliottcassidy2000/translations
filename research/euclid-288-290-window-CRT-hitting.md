@@ -1,0 +1,5 @@
+# Translation: continuous margin → arithmetic address → physical hitting constraints
+
+[288](https://github.com/eliottcassidy2000/each-problem/commit/6bcd925a01f7197cdf4b63b03b02e2548616bfdc), [289](https://github.com/eliottcassidy2000/each-problem/commit/156933402b0131244700c5fd90bec674209c58d8), [290](https://github.com/eliottcassidy2000/each-problem/commit/fb51e466053205df0c397fc91a0cd0cf8a2d1fc5)
+
+Use a longest core interval and the exact translated comb capacity to reduce the weak-target tail to 199/99. A CRT construction assigns the first raw modulus p^e by preserving a missing prime-power slot, even though the continuous maximum is unchanged. For a bounded-speed family every pair-sum denominator lies in the finite phase bank. Constrain all physical speed labels at the same time: a strict-bad hitting set would refute the lower bound, and paired binding masks plus weak-bad hits would create a gap maximum. Exact finite search excludes both through B=50. No general stability or covering theorem is proved.
