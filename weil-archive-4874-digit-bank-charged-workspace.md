@@ -1,0 +1,2 @@
+# Charge debt → exact digit bank
+[Transfer229](https://github.com/eliottcassidy2000/each-problem/commit/f830d06e21ab8fd5b4696cd23e982b182c075179). Distinct group-charge partial sums trace literal workspace states, restores initial because representation bijective. Balanced p-adic digit blocks optimize physical slots at fixed direct event width; arbitrary cyclic carries couple blocks even though states factor as sets. No native resource supply inferred; S46 distinct owner and fixed pins necessary.
