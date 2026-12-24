@@ -1,0 +1,2 @@
+# Absolute determinant → cyclic hypergraph → signed NAE
+Triangle support recovers SCC partition and strongly connected induced modules. Orientation inverse becomes DSU equality and signed NAE clauses: same Boolean grammar as #151, no claimed equivalence. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/e623528507b558fd0bc0a730d05e0499077e0f18/tournament-metagraph/erdos-named-02398-s212-unsigned-pfaffian-nae-inverse.md)
