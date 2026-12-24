@@ -1,0 +1,2 @@
+# All-origin scheme fibre → compressed symmetric/alternating box pairing
+Actual original Loc is point-count N^(r+1). The comparison ordinary scheme fibre has length 2N^(r+1)−2 binom(N+r−1,r+1)−binom(N+r−1,r)−2 binom(N,r+1)−binom(N,r). The two complementary quotient ranks come from symmetric and Vandermonde-weighted alternating traces in the truncated box. Characteristic and local model assumptions in [the proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/b7243eb0fcd3474740f7700539c4000694a8a48a) are essential. This is not a proof an absolute shtuka exists.
