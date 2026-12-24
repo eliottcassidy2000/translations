@@ -1,0 +1,2 @@
+# Score flip response ↔ Hamming shell transform
+Number of t-step flip words to a fixed endpoint depends only on Hamming distance d; first nonzero term at t=d has coefficient d!. All-time endpoint distributions and score-by-distance shell counts are equivalent by triangular inversion, but branching conditional reads may separate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6e3c23464138097977903dcdbc3ec5274a40ad21).
