@@ -1,0 +1,2 @@
+# Interval selection to signed inclusion repair
+Cyclic gap of m deleted labels -> three mixed y values -> four common x values -> induced C7 on each shore -> local signed cycle whose parent class equals an undeleted-parent matched triple. The local chain relation transports by inclusion; it would be invalid to infer preservation just from Betti numbers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d8bc6c2741add09a58d33485fd82c3f8ed2903f4)
