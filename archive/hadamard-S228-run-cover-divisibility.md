@@ -1,0 +1,3 @@
+# Marked root runs ↔ local path-cover gcd
+https://github.com/eliottcassidy2000/each-problem/commit/a6a77d76b93b5236177f41fcd288094a9b3c3ed4
+Specify actual run words, empty segments and constrained endpoint block indices. Unmarked blocks split freely across active segments, giving Q_i(s). Multiply local gcds, divide lcm of products over <=2c boundary blocks. The gcd stabilizes after block order via unitriangular binomial transform. Holds for all ordered path-cover bins and deletions.
