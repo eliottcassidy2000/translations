@@ -1,0 +1,3 @@
+# Translation: planar commutator → affine normal form → positive residue words
+The formal group has lambda=2^ell and dyadic alpha,beta,gamma with alpha+lambda gamma=0 mod3. The equal-weight subgroup has lambda=8^ell. Relative horizontal words and their commutator remove the modulus3 false obstruction on state reachability; finite inverse orders replace every formal inverse by actual positive words modulo m. Absolute h height is not preserved by this substitution.
+https://github.com/eliottcassidy2000/each-problem/commit/63229b9b5f5159ee08e1448f4ad8b49a08ae569c
