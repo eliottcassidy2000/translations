@@ -1,0 +1,3 @@
+# Degree-five phase bank ↔ exact named CRT query tree
+
+Read a real phase value exactly, then recover its four primary components by modular complement inverses. Eight nondominated choices suffice; four fixed, three worst-case feedback, uniform mean 244/135. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f286fdfe73e7896e55f06baa35391f3404bafe20). The independent periodic phase quotient [here](https://github.com/eliottcassidy2000/each-problem/commit/05ec135ee259f5a987a6cffeef76205da0461116) divides actual anchors by occupancy before counting cycles.
