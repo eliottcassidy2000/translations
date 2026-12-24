@@ -1,0 +1,3 @@
+# Packet field words -> exact cross-route code
+Source S237 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45098; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/30c78197964905e251acfea126af2bb47a8042bc/lonely-runner/erdos-named-02423-s237-LRC-actual-residual-contrast-lattice.md).
+Within a fixed coarse fiber, compare categorical words only across different routes. A field subset separates after e errors and f erasures iff every opposing pair mismatches in >=2e+f+1 positions. With ten non-overlapping field choices exact min sizes 1,2,4,8 at distances1..4; distance5 impossible. Signed one-hot differences give actual rank21, mu restores full23; certificate realization still independent.
