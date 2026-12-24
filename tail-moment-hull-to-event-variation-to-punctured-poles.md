@@ -1,0 +1,5 @@
+# Tail hull → event variation → aligned pole law
+
+[Two-tail leverage hull](https://github.com/eliottcassidy2000/each-problem/commit/d03540b6147191a6caed200c60b62af95dd0cf28), [Exact packet replacement margin](https://github.com/eliottcassidy2000/each-problem/commit/9957a1444109d146a7ffede6f97f063262ad24bc), [Aligned punctured line](https://github.com/eliottcassidy2000/each-problem/commit/0d36fc4e9b2e9762aec9a5191f68597896e82501).
+
+Two moment coordinates turn the exact Bonferroni debt into a concave piecewise-linear carrier. For one large outsider the quartic debt is an integer-labelled step function; integrate its actual jumps against a bounded oscillation primitive rather than bounding every cell independently. On an arithmetic relation line the pole distance and outer index are retained; only at integral alignment do coprime denominators force both pole centers integral. Exclude those two lattice sites, telescope harmonic rays, and obtain an exact zeta(3) envelope. This is not a proof of the original universal absolute-tail ladder.
