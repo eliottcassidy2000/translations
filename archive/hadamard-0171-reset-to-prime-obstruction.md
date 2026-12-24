@@ -1,0 +1,2 @@
+# Legal reset → conserved multiplier
+Track named D,U across the canonical repeated-state image R=(2U,2U,D,D). A zero 2×2 determinant yields pλ,qλ and the next special pair (p+2q,p,p+2q,p)λ. No physical representative of the normalized ray is required because monotone positivity proves the quotient never falls below3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fa5a3823e70eaf8ce1f4b77f3f1fd8c8dd11a7f9)
