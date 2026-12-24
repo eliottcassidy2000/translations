@@ -1,0 +1,2 @@
+# Haar square → ideal closure
+S201 q23 diagonal retains a common scalar maximum, but the exact primitive direct gate below N is A\\C(B). The all-order two-chain closure proves each distinct high double-hole square opens off diagonal at least once. Longer hole lists can share closure and hide both crosses; this does not assert failure of LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/62715d7046ae90194cdfb7dc514ebd2d892c1806/lonely-runner/erdos-named-02387-s201-two-level-divisor-haar-square.md)
