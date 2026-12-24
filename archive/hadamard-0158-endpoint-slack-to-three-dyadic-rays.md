@@ -1,0 +1,3 @@
+# Translation: second endpoint slack → three dyadic endpoint rays
+Strong H−2N=3 occurs exactly for N=3·2^k, 3·2^k−2, 5·2^k−2. The two shifted rays have a transitive interior and two marked positions at gap1/2, and the unshifted ray has a unique C3 interior component. All nonpowers outside these rays require H≥2N+5. Boundary count is not full count universality.
+https://github.com/eliottcassidy2000/each-problem/commit/6995d3406d6c8e0a5c9bf8fae1d72bb987163b12
