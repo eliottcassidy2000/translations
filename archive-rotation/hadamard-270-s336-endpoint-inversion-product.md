@@ -1,0 +1,3 @@
+# Strong intercyclic word ↔ weighted inversion ↔ independent endpoint uniforms
+
+The far inversion kernel is the product of two binary endpoint expansions; discarded reverse pairs have tiny normalized mass. Exact finite extrema and mean survive. Hub-free outliers are not seen by the limiting uniform class law. https://github.com/eliottcassidy2000/each-problem/commit/0a94723892bb556c42dfe97885e568c6aaddb264
