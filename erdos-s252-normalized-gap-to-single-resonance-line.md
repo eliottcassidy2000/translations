@@ -1,0 +1,2 @@
+# Translation: critical normalized gap -> paired Fourier resonance
+Separate low modes by primitive rational line; pairwise near-equidistribution or actual trapezoid overlap plus finite rational core tests gives a uniform positive overlap. Crude mass capacity then becomes explicit finite first-speed fence. https://github.com/eliottcassidy2000/each-problem/commit/4b2f1ef993f840dcb2f73e19992daccbd4d20aee
