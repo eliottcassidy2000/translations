@@ -1,0 +1,2 @@
+# Translation: named aliquot core → prime progression and collision bank
+CRT eligibility plus PNT-AP gives exact single-core coefficient, secondary-prime exclusion makes fixed pair overlaps negligible. Divergent finite menus give super-constant X/log X mass without uniform growing-menu estimates. Retain literal product factors for future collision controls. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/37dbcdf6b187d7de799a1866fabcb34e86e65ced).
