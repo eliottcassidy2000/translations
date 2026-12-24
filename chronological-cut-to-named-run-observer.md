@@ -1,0 +1,7 @@
+# Chronological cut to a named run observer
+
+The [one-chord DP](https://github.com/eliottcassidy2000/each-problem/commit/73b3855e5fb48499aa2b5878061e025c4899d8c4) transfers the idea of a finite-state boundary register to Hamilton paths.
+
+Given an ordered tournament, A_i is the set of vertices in the processed prefix that receive backward arcs from future vertices. All others have uniform forward contacts to all future sites. For a final Hamilton path, its induced runs on the prefix have at most |A_i|+1 components, and every nonfirst run starts at a distinct marked target. The state stores the order and endpoints of those runs, with every other endpoint represented by one ordinary symbol. The four insertions of a new vertex are singleton, append, prepend and concatenate through that vertex. Unique restriction by deletion proves exactness; no global vertex subset state needed.
+
+The [path tournament omission interface](https://github.com/eliottcassidy2000/math/commit/bfb122eba3130f104f19834e78d57640254bed68) uses a different run structure: omitted vertices create ordinal SCC joins, so named q-cover counts multiply. Here a small set of live backward targets bounds the number of chronological runs; it does not make them independently multiplicative. Both are literal run decompositions, but only the latter needs endpoint coupling. [Mechanism card](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/sparse-observers-lag-marks-staged-repair.md).
