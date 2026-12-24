@@ -1,0 +1,2 @@
+# Translation: subgroup-average twist counts → cyclic-dual generator sums
+Average over H projects to characters in H-perp. Choosing cyclic C=H-perp gives triangular Möbius tomography of generator sums, but not each marked phase. Divisor-lattice fixed-family zeta uses base extension d; physical ternary mark collision uses observer cosets. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b85f5a59c0d2b2cb1a1580f13a3f3b9ac213e04f).
