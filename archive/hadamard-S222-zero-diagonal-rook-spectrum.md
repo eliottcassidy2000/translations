@@ -1,0 +1,3 @@
+# Diagonal tile growth ↔ core permutations ↔ occupied slots
+https://github.com/eliottcassidy2000/each-problem/commit/9110b2979d2579fb02accc6452692893e460abaa
+For max low a and min high b, r>=max(0,a−b+1) separates endpoints. Each admissible core word with k upward crossings has k+1 slots, t forbidden down crossings requiring occupancy; sum inclusion-exclusion (k+1−i)^s. Maximum bipartite matching nu gives leading exponential base nu+1 and weighted endpoint-placement count gives coefficient. This is a constructive lift, not an induced embedding.
