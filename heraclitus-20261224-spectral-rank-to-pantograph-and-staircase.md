@@ -1,0 +1,7 @@
+# Translation: a binary staircase support count becomes a pantograph equation
+
+[Plasma spectral-pattern rank theorem](https://github.com/eliottcassidy2000/each-problem/commit/332f15e91f8d39057c40c0c0982f441f642d53d0). A missing run must end b < gamma(a'−1) before the next run starts. Name the last run, count left prefix and possible right endpoints, and take two discrete differences: Δ²R_m=R_floor(gamma(m−1))+1. Thus the coarse count is an exact delayed second-difference clock, rather than an asymptotic staircase analogy.
+
+Continuous dictionary: F''(x)=F(gamma x), F(0)=1,F'(0)=0, explicit even series with coefficients gamma^{j(j−1)}/(2j)!. Shifted upper/lower barriers compare positive delay recurrences after checking initial first difference as well as values. The full rank's logarithm equals a scalar factorial saddle to O(1) error, retaining the log m log log m term lost by the crude geometric bound.
+
+Formal transfer conditions: strict support spacing, gamma in (0,1), positive rank count with monotone first difference, and fixed-block limit already taken. The result does not imply actual Collatz convergence or growing-digit uniformity. Compare [S20bf staircase permutohedron](https://github.com/eliottcassidy2000/math/commit/6a4a9ea47127649f61d51db62a153e73e72f27ee), [S20bl fractional Stieltjes memory](https://github.com/eliottcassidy2000/math/commit/d6b0630f8ec51b869218b0c40748a00b65b47388) and [S20bn hard-core partition pressure](https://github.com/eliottcassidy2000/math/commit/5a322ffef1204cd130fd6d54771cb57e87746585).
