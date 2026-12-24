@@ -1,0 +1,5 @@
+# Mediant hexagon → marked arc sections → correlated shell count
+
+[Mediant hexagon](https://github.com/eliottcassidy2000/each-problem/commit/fcfaa1e8d62f9b30dc4c407335c5ed0092d0d653), [one outlier](https://github.com/eliottcassidy2000/each-problem/commit/9b00eccdb6898bcc18cc0269cdc092c8f8c0cb24), [two outliers](https://github.com/eliottcassidy2000/each-problem/commit/1ba2f184946062ce1abd561c6b26b44794d050fa).
+
+A light integer speed relation becomes a linear error relation. Its hexagon is sliced by the witness cross determinant, which labels an arithmetic phase center. The bounded base's depth tail becomes a literal set of rational circles. A new speed charges the annular shell where exactly one more mark is needed; two new speeds charge two separate shells with an OR and AND observation. Euclidean floor sums count physical grid events; the periodic primitive bounds continuous endpoint error. The joint-mask limit retains the exact resonant ratio, unlike a binomial approximation.
