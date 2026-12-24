@@ -1,0 +1,3 @@
+# Block l1 distortion ↔ marked attachment metric ↔ cut price
+
+Interior within-shore distances of a complete bipartite crossing block are irrelevant to bad edges: any such bad edge would create a triangle. Preserve only port distances and crossing edges, then glue block coordinates. Exact local classification is via a star or square, not full distortion. https://github.com/eliottcassidy2000/each-problem/commit/0d8269e573eb2707841184a652173d3b8b55863e
