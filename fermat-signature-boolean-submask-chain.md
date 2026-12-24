@@ -1,0 +1,3 @@
+# Signed-path parity as a submask-chain count
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5303a28f21ad8ce092e070063430340e5bbdbf87). Path-release Möbius inversion modulo two keeps precisely the carry-free compositions. Their cumulative break indices are the chains of proper nonzero submasks of the vertex count; hence the signature parity is the parity of all chains in the induced marked submask set. Popcount one gives all odd; popcounts two and three exactly half; popcount four gives 7424/16384 by complete chain enumeration. Other break bits are spectators with respect to parity, not ordinary Hamilton counts. This does not transfer to integer path-height equality.
