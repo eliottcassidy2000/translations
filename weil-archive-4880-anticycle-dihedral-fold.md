@@ -1,0 +1,2 @@
+# Cycle-marked Eulerian orientations → joint dihedral register
+[Transfer235](https://github.com/eliottcassidy2000/each-problem/commit/70f25c41c26d17a08b95209b3a46b5e20da9ad17). Rotation residue orbit multiplicities L−adjacency, inversion folds actual arcs into (xi+xj),(1+xixj),(1+xi) factors. Keep R-fixed count per divisor then Möbius and odd affine reflection fixed point. Separate native C-lines from rotation/dihedral orbits.
