@@ -1,0 +1,2 @@
+# Translation: Lucas–Lehmer trace → named projective norm-one orbit
+Trace=2(b²+3a²)/(b²−3a²) with unit denominator; infinity marks −1, zero marks 1. Prime Mersennes fully binary basin, unlike Fermat affine cycles. Earlier factor hits detected by terminal numerator gcd. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6bfadf2b00a1f44bbb91008dbe4f2aa14a096769).
