@@ -1,0 +1,3 @@
+# Asano proposal to exact joint phase law
+
+The single-tip occupancy labels do not contract into a product of coverage events. Use conditional missing-mask occupancy for independent tips and triangular overlap on named missing sectors for fixed offsets. Explicit tent primitive bounds close the entire offset search. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5399fc440bf1c54f65df97b66373eb8496a7c9b8).
