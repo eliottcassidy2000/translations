@@ -1,0 +1,2 @@
+# Odd plane → dual line → saturated star
+PG(4,2) odd planes dualize to selected lines, degree≤8. Type A gives linear row ℓ_x, Type B gives affine-complement-with-one-exception. ≥80 forces typeB, and at most18 saturated A; rank4 bilinear star pattern has a 31-row xor contradiction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc829a0152df494680be556e5f52870cad838143)
