@@ -1,0 +1,3 @@
+# Bounded arc alphabet → sharp conductor bank
+
+On odd cyclic arithmetic transport with H-invariant k-option complementary labels, an even-support collection of binary primes first has a pure invisible difference at amplitude min(p−1,(q−1)/2). Thus the needed bank changes exactly at k=1+that number. Tensor-reflection integrality proves simultaneous omission. Pure conductor differences show the minimum fixed read cost under t errors and e erasures is 2t+e+1 distinct frequencies per kept conductor, if available. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c9ffca25ae769482b9f3327a720be0c196a276cb). This is a restricted physical orientation model, not arbitrary colored graphs or global shtuka.
