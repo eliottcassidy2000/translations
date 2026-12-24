@@ -1,0 +1,3 @@
+# Top Fourier orbit ↔ affine half-carry
+
+Translate the dominant ±b^j Fourier modes after odd convolution into an affine map L(t)=bt+1, centered on S/2. The half-integral carry imposes Σ|y_j|≥r/[2(b+1)]. A global tangent inequality forces alternation at odd r, yielding exactly two eventual maximizing residues. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0028c088c384ea6746e1f65871b85fbda20f014e). Distinguish this fixed-r large-m result from the earlier first-excess large-b result.
