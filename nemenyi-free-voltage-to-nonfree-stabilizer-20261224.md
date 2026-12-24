@@ -1,0 +1,3 @@
+# Translation: voltage loops to nonfree orbit maps
+
+For free orbit actions a quotient cycle lifts by its voltage. For nonfree actions replace voltage by an equivariant bijection of named fibers; composition induces a permutation whose cycle lengths determine actual lift lengths. Stabilizer inclusion-exclusion supplies stronger prime-power congruences. Demonstrated exactly on Frobenius and mixed-plane orbits in Paley27. [Paley27 semilinear mod1053 proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb849fbf2c0ce438a76ecd925a8edcebb43c09)
