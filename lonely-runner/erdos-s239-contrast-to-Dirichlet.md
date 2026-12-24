@@ -1,0 +1,3 @@
+# Length contrast incidence -> electrical network
+Source S239 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L44933; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/b21450aeb322f70fc823a96a0475c51068a88e41/lonely-runner/erdos-named-02425-s239-actual-length-dirichlet-forest.md).
+Use length values as vertices, cover->Q contrasts as oriented unit edges. Observation is divergence. Weighted forest after coalescing three parallel edges gives unit integral rank21. Boundary voltage Schur map preserves minimum Dirichlet energy exactly; add harmonic-interior deviation energy to recover original arbitrary voltage energy. Mod3 correction needed for integer parallel flow. No assertion these currents are real certificate generators.
