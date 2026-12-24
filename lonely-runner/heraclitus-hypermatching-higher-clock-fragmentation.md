@@ -1,0 +1,2 @@
+# Joint interval fragmentation: compatibility of all proper triple subsets can fail globally
+Speeds (1,4,8,13) at L=1/3,d=2/3: every triple achieves separate maxima, four-clock loss5/312. (3,5,7), L=d=1/4: all pair penalties zero, joint loss1/60 prevents cover. Exact subset losses compose via fractional hypermatching; not sufficient since overlaps also matter. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2f466aa0bb7dc58f651dfb1b8d0c4935160785d3).
