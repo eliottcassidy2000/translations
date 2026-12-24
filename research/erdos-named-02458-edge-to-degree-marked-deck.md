@@ -1,0 +1,2 @@
+# Edge witness ↔ vertex incidence marginal
+Project each (four sector counts,tail deletion) to (tail outdegree,child type), divide multiplicity by score to recover the exact marked vertex-deletion bank when no sinks exist. The translation doesn't identify individual vertices across different deletion cards. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/d502f7096b926eb3d0613aad59df5f592a43f825).
