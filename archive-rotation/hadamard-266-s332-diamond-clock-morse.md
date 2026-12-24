@@ -1,0 +1,3 @@
+# Geometric diamond ↔ 2-adic eigenline ↔ seven-adic branch Morse normal form
+
+Physical commuting diamonds generate H_m=37H_(m−1)−10H_(m−2). λ odd and μ even isolate eventual 2-phase; 7-adic derivative is unit except r=0,8 mod16, where the shifted scalar is a unit square. Joint CRT phase counts are exact, while absolute target support is lacunary. https://github.com/eliottcassidy2000/each-problem/commit/fe3635061be8ae30a2b7971eeefa1d4f26c5c504
