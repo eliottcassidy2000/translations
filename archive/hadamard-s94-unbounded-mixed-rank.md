@@ -1,0 +1,2 @@
+# Mixed moving marks → Stirling expansion → rank
+Remove ordinary vertices, retain named gadget ordering and occupied interstices. Uniform ordinary-to-named arcs make all onto assignments feasible. Counting max-block arrangements gives triangular-times-factorial leading coefficient; truncations have nonsingular determinants at every depth. Separate positive CRT bank uses the named carry unit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9bec3de686aaea44fa14b0429034e50d2ea65841).
