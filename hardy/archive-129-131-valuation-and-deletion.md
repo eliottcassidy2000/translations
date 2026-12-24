@@ -1,0 +1,5 @@
+# Dictionary: from scalar valuation to actual cards
+- Weighted binomial basis <=> weighted evaluations via monotone factorial costs and integral triangular inversion. Fixed palette's product => min of finitely many valuation affine forms.
+- Full uniform continuation mod9 <=> three evaluations with parity constraints, all 99 physically realized. Ordinal product = coordinatewise multiplication; third coordinate falls to zero after a join. Cannot transport selective-port operations.
+- Complement-line representation <=> corner-normalized chord bits. Internal card is all visible chords with local shortcut phase restored. Agreement exactly support contained in deleted-vertex star. Blue differences add reflection invariance.
+[S294](https://github.com/eliottcassidy2000/each-problem/commit/fd0644d3fcee6060bbfcf94314e610a22207ef74), [S295](https://github.com/eliottcassidy2000/each-problem/commit/0367f048e7d719f9c276c089c8985d651373b03e), [S296](https://github.com/eliottcassidy2000/each-problem/commit/df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34).
