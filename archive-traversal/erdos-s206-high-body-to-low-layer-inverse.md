@@ -1,0 +1,2 @@
+# High-body lens → zero-germ lens
+Changing threshold to height-adapted low level makes endpoint geometry injective. Decode reduced center then radius membership test, not exact minimum multiple. Robust W^-2 raw endpoint scale. This is identity recovery, not a high threshold LRC proof. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2ae4892a30f8d75bf9be4761bb8a5bb51ef761e6/lonely-runner/erdos-named-02392-s206-low-layer-stable-inverse.md)
