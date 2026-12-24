@@ -1,0 +1,4 @@
+# Residue field versus residue ring versus ordered-field positivity
+
+[S17](https://github.com/eliottcassidy2000/each-problem/commit/883bae39e22bccf4e2e5b15e95df41f3e622ecc3): same cardinality does not preserve additive link order: F9 has 30 spherical sheets with 51 independent loops, whereas Z/9 one genus10 surface. Ring reduction is a branched vertex cover; field extension is point gluing. Degree = kernel size; local stabilizer = branching index. The p²qr and p³ balance profiles have intrinsically different deck groups in the odd residue construction.
+[S49](https://github.com/eliottcassidy2000/each-problem/commit/c643d69c264290c32fd3c57a8aa8cee8848af42f): ordered-field positive simplex defect becomes zero/nonsquare/square mass on GL3(Fp), then uniform p⁸ digit fibers in Z/p^r. Character Möbius retains row spans. This exact map concerns defect, not all sphere incidences.
