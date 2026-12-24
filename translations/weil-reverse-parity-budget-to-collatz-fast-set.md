@@ -1,0 +1,3 @@
+# Forbidden-delay envelope → physical Collatz stopping-time bound
+
+In an inverse block the even-delay parity is forced mod 3. The residual delay has one forbidden class mod 3 because a divisible-by-3 output cannot admit a further odd inverse. A weighted row cap controls named integer reverse histories without independence. Exact dyadic parity uniformity applies only to the first log2 n shortcuts; positive affine height then joins two reverse budgets. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9cec574bda634dc31a4742490e69e9d72240a184). The output is an elementary power-saving upper bound for very fast total stopping times, not a uniform descent statement.
