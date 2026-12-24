@@ -1,0 +1,2 @@
+# Marked odd interval endpoint integral ↔ Robin boundary problem
+A two-state continuous opening/closing transfer gives the ODE c''−γc'−tc/2=0. The conjugation c=e^(γx/2)y exposes the self-adjoint zero detector and a distinct boundary-root threshold. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a42343fb6b33381e572ab93d9458f27c3a1841d9).
