@@ -1,0 +1,3 @@
+# SCC birth fibers ↔ numerical semigroup ↔ pole calculation
+https://github.com/eliottcassidy2000/each-problem/commit/1267f60c7f5da0b8f4dafe214c48226a023e9998
+Optimum cost a/b, charge δ_j=b n_j−a j; zero-charge exponent gcd g. Minimal residue charge D_r gives eventual b(n)=(a n+D_r)/b. Finite charged words interleaved with optimal gaps have N(n)=Θ(n^l λ^n), S(n)=O(poly(n) λ^(n/2)) if λ>1. Actual unrestricted bank may have additional efficient atoms.
