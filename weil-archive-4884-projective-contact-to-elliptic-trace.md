@@ -1,0 +1,2 @@
+# Reciprocal projective incidence → trace-zero pair → elliptic trace
+[Transfer239](https://github.com/eliottcassidy2000/each-problem/commit/77c3e93e2687afe8e7496fe21a92091809cf5451). Additive character orthogonality yields Kloosterman sums, Artin–Schreier elliptic model y²+xy=x³+cx, recurrence. Reciprocal contact trM² distinct from singular norm. Inversion/additive closure yields scalar subfield, hyperplane obstruction. Respect typed polarity and no native blocker extension.
