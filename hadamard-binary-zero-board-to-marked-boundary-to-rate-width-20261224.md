@@ -1,0 +1,4 @@
+## Binary zero-board → partition geometry
+The 420 maximal liftable eight-zero patterns are the transversals of three disjoint pairs; the 2100 maximal four-zero patterns come from switching between two complementary partitions. Equality of weights does not identify supports. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/918c9dfb84500980ca87dd829a40891795ab604b).
+## Boundary support → rate width
+Choose a support untouched by cancellation (two rows), or a favorable population larger than the whole adverse population (unequal marginal rate functions). Both are explicit lower witnesses, not an independence approximation. [Ferrers](https://github.com/eliottcassidy2000/each-problem/commit/5efb7500a630074297f3fc37dea1cbf0984adb41) · [Hall](https://github.com/eliottcassidy2000/each-problem/commit/19957f25c8453f253307368dd1b937eba034e4f5).
