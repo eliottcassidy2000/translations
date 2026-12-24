@@ -1,0 +1,5 @@
+# Farey sampling → marked phase deficit → multiplicative tiling
+
+[Pass249](https://github.com/eliottcassidy2000/each-problem/commit/ea377ea2064e92d7f7f7aab214bf5227acb5eb0d): translate an interval component union into top-gap capacity rather than uniform grid cost. [Pass250](https://github.com/eliottcassidy2000/each-problem/commit/fa2ba1b29122061ced79309aa718e48cfb34b5b3): translate nearly equally spaced seven-circle marks into bounded integer determinants; zero determinant forces a complete residue alphabet. [Pass251](https://github.com/eliottcassidy2000/each-problem/commit/1d22772228b25785d592e4325c6bb88faee9a6f1): translate five forbidden-residue sets into a tiling problem in the multiplicative 12-clock. Projection mod3 leaves an impossible 4/3 class count. Unlike a generic CRT presence read, the selected numerator and shift carry the actual time window.
+
+Independent lens: the Katz/Frobenius-style quotient is only a finite cyclic obstruction here, not an absolute shtuka or global Lonely Runner proof.
