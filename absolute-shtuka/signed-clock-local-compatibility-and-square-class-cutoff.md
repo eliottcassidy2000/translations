@@ -1,0 +1,7 @@
+# Shared signed clock: local lift and global compatibility
+
+[S6170](https://github.com/eliottcassidy2000/each-problem/commit/ce30714f6adca6469351d3fd5df5bb7ce7bdb528) gives a complete finite arithmetic model for ±<2> inside (Z/H)^×. Each local prime-power has an order and a phase. A global element chooses a single exponent and one global sign. Pairwise CRT phase compatibility is stronger than independent local membership. In a square-class quotient F2^r those two generators span at most two directions, excluding completeness for r≥3.
+
+This is a particularly explicit finite analogue of the difference between independently available local realizations and one globally compatible transport. Prime-power lifts may enlarge common order gcds or lose local order at a Wieferich prime, destroying a previously valid section. At base 21 the whole unit group is available; at 63 it is not, whereas all 11^a13^b pass. The exact cutoff is a statement about this subgroup, not a characteristic-one construction, Frobenius descent, or general local-to-global theorem.
+
+Compare [ambient margin lattice and literal gluing](ambient-margin-lattice-to-literal-gluing.md), and [the chamber H1 gluing defect](https://github.com/eliottcassidy2000/each-problem/commit/23983b13aa5c53214ba2ad13197eab7152f92cf1) where even individually saturated readers leave a nonunit cross-chart index. These are distinguishable obstructions; the common task is to retain actual phase or integral lattice data beyond individual numeric ranks.
