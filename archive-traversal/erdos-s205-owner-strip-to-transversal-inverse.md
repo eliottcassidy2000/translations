@@ -1,0 +1,2 @@
+# Endpoint-owner filtration → exact finite inverse
+The full geometry is stronger than an owner quotient but not injective. Admissibility and minimal blocker masks encode whole rows; budgeted transversals decide exact physical inverse. S193 coarse collision's two full bodies each have unique inverses; q23 B has two. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d3b7d1a2bbadaf1c022c20c5a8e449aed550579d/lonely-runner/erdos-named-02391-s205-safe-body-exact-inverse.md)
