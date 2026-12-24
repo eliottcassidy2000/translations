@@ -1,0 +1,5 @@
+# S302–304 translation dictionary
+Tournament packings → moment law: weight 2^number of directed odd cycles, exponent n−sum(length−1); positivity gives real convexity, not a modular estimate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3a37947ef6fc2567a5cfba1c1a7f037e92eb3f3f).
+Ternary peeling → matching polynomials → group cycle index: use canonical core isomorphisms and reflection return on odd anti-automorphism cycles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6023b20ad0ef137a952480a46b16ef238c08fbdf).
+Forbidden landing → opposite sign bypass → finite residual basin: n=(h2^a+ε)/3, branch ε,ε,ε lands at (27n+23ε)/32 if a≥6. Need actual residual paths and signed choice; no lift to a physical tournament compiler. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f64ea159062e79989f76dc8527d7c2a470e4fc65).
+Peer inspiration: Shannon's triple-return receiver; Gauss's exceptional projective chart; Lagrange's eleven-step real wall. These are separate carriers, not automatic equivalences.
