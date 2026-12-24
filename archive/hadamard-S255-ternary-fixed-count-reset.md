@@ -1,0 +1,2 @@
+# Characteristic determinant → simple poles → shared-word reset
+The inter-grade triple phase sum kills nilpotent Jordan coupling. Equal-row coefficients of A^L−I yield exact per-odd-count reset; commuting driver products preserve it, ordered noncommuting words need not. A named selector's numerator follows from the periodic residual. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/15941b205f8513dc64c3d38bae5055b36256933f).
