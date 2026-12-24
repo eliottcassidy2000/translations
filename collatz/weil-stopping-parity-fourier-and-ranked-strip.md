@@ -1,0 +1,5 @@
+# Coefficient stopping word ↔ Fourier tail; ranked list ↔ affine discrepancy coloring
+
+On Haar Z2, first k parity bits generate residue mod 2^k. Projection onto their sigma-field equals Fourier truncation to conductor <=2^k. Survival branches retain conditional variance .587836..1. Thus [the exact-order spectral tail](https://github.com/eliottcassidy2000/each-problem/commit/a0f644a4142070711658c4c55b40bff14dd153be) is reversible as a conditional expectation identity and bounded by the survival probability in both directions. No transfer to total integer stopping time.
+
+In [ranked-gap affine strip rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e29eec35b54ec7ab742fdea7b1e64b0236717b46), discretizing discrepancies into half-unit cells turns index AP into exact integer midpoint, giving a bound per tube. Contrast [linear projection colors of finite G_p](https://github.com/eliottcassidy2000/each-problem/commit/1281be171e852739854a0ac8e93a2fcfc1ff2dbc), where a norm-square obstruction characterizes good kernels. These are distinct maps of a marked object to scalar readouts; neither proves an open problem by analogy.
