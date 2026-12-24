@@ -1,0 +1,2 @@
+# Translation: repeated-maximum PG(1,3) → arithmetic gap constraints
+Four projective directions form a literal Gaussian rectangle, but cannot be read as additive Schur triples. Primitive triangle ratio and prime-power factorization detect impossibility beyond projective incidence; hereditary scaling retains that exclusion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/be1bebe1be34f4d443e8bb2ebe322673f22920fd).
