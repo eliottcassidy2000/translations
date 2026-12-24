@@ -1,0 +1,2 @@
+# Geometry 5/6/7 → exact cyclic face obstruction
+An oriented triangular surface converts cyclic face choices into two-coloring the retained dual graph. The sphere cycle-cut duality translates this to even odd-vertex mass within every primal removed-face component; genus contributes handle periods. Odd q=5/7 forbid a wholly cyclic face orientation, even q6 permits one on the simply connected tiling. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e38e398221bdee9d46a0eb4abee555368ef4c02).
