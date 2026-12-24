@@ -1,0 +1,3 @@
+# Translation: degree → bit, leaf ports → parity
+Replace a bit at position r>=3 by a spider B(r,0), and store the remaining three low bits as arm length on one named hub. Distinct hub degrees keep odd components from swapping. A K2 is a free two-vertex padding symbol. Complementation gives a no-universal even graph and transforms excess e into d=2^n-n-1-e. This is a domination count, not a Hamilton-path count.
+https://github.com/eliottcassidy2000/each-problem/commit/75dc49e572d7698c5e74e7552d7c90da227b0163
