@@ -1,0 +1,6 @@
+# Three exact maps, one correction reserve
+
+1. The shortcut backward tree projects onto 3-adic digit fibers. The arithmetic average does not identify the fixed root. Conditional means 9/7 and12/7 leave a surviving variance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f598002c775c93e86f9e41069bec2fab88fcefaf).
+2. A shifted chess torus projects to three short line invariants and one actual column. Lift an independent CRT slope to all named columns with a carry coordinate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d8f846251e49bdc46a2696542e4e0fe558176ee3).
+3. One outward-enclosed irrational cut transfers to a million exact rate ceilings. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/221779fefab146440a341365eb4ae2d5cc52739f).
+4. In the singular Johnson bank, unlike the nonsingular cases, a lower harmonic nullspace can absorb a denominator and produce a primitive top trade. At r3 the four-term input is literal, not inferred by rank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2e3690bab97a2744a8f9863ca70cf51ec1b8dbf). Peer and independent computations agree. Larger singular mixture saturation still open.
