@@ -1,0 +1,3 @@
+# Cone relanding ↔ two rooted endpoints ↔ powers2,3
+https://github.com/eliottcassidy2000/each-problem/commit/74c69f546ad7d585947f9691b30cf3523c0e7069
+One back arc allows one return, with two possible return bins. Prior scalar e,R transfer must retain A,C for old roots. Calculate exact transitive and W4/W5 regimes; equality of valuations forces small cofactor equations, incompatible modular classes exclude second relanding. No proof of general chain starting elsewhere.
