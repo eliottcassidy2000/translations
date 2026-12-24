@@ -1,0 +1,3 @@
+# Quartic stabilization analogy to a signed finite-difference obstruction
+
+The fifth finite-difference vector on a six-cell count law annihilates raw moments through four yet shifts zero mass. Matching normalized fourth cumulants also permits a hostile Bernoulli count. Thus phi^4 resemblance is not a physical coverage bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/be608b6e9e6e5e456defbfcd44e61f5e6581fd05).
