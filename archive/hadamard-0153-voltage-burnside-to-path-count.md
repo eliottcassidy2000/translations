@@ -1,0 +1,3 @@
+# Translation: fixed cycle packing → voltage quotient → weighted Hamilton sum
+For every g in a tournament automorphism group, fixed colored packing count equals product_d d h(W_d). Burnside average yields coarse orbits; discard identity term to get exact excess over free path quotient. Odd d removes the voltage parity constraint, but not the need for equal-length factors. The weighted quotient is explicit from orbit-to-orbit arcs.
+https://github.com/eliottcassidy2000/each-problem/commit/d15a7736fa3d9228ebcb07c519d739730bcd3da7
