@@ -1,0 +1,3 @@
+# Safe-prime packing orbit peel ↔ named stabilizers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d5f1bd7ad82c12b0f93d086c6067c264140ecc66). p=2m+1, m odd prime: P=1+mx+p[(1+(m−1)x/2)^2−1]+pmQ, Q nonnegative. Named translation-fixed, centered multiplier-fixed, and free orbit pieces give exact coefficient congruences. For composite m use centered divisor Möbius extraction, not independence of each cycle occurrence. Typed analogy: primitive Collatz clock and Chan–Pak visit stocks retain real orbit marks; no exact-count universal formula or descent theorem.
