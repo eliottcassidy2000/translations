@@ -1,0 +1,3 @@
+# Bounded positive root response → linear physical core
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/017c5429d786410fac496dadca5b703e13147594). The old path bank can be arbitrarily long, but all directed triangles are covered by length-one/three paths, flagged unique external predecessors or successors, and a single small complement. Both endpoints of a crossing cannot be flagged, since they would already create a length-three path. This turns the budget w into at most 3w old names, and an exact factorial gate on any induced increment. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/98fdc32898dae7627739db854f69e2576212f7b0. Distinguish the bounded induced-birth problem from the unrestricted Hamilton spectrum.
