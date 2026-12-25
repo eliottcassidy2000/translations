@@ -1,0 +1,3 @@
+# Fano line → apex orbit → graded tensor
+
+The Paley7 extension mask 11 is {0,1,3}, contrasted with cyclic {0,2,3}: only the first affine/converse orbital family adds a fifth-degree class. [Six orbit census](https://github.com/eliottcassidy2000/each-problem/commit/ba2e12c4c34fc47cc2f894709faf3e65319af4f9). The degree shift in the augmented tensor carries this into a binomial coefficient band, and the marked inclusion adds one killed degree-four class to the parent degree-five class. [Relative band](https://github.com/eliottcassidy2000/each-problem/commit/8381dc2b8c28e8ee12e3587d5d26ec6aef3fc2e7). This connects marked orientation to homological grades, not just the number of triangles or a general classification.
