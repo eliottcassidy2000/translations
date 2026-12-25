@@ -1,0 +1,3 @@
+# Prefix-conditioned native join
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de6bb7ddededd229ee25a0bf745b7f207157b0cb). The affine endpoint on a fixed dyadic ray has coefficient 2^(L−h)3^r. Invert actual shortcut blocks with a ternary carry: the first r odd divisions are forced, and subsequent ones choose one trit. A strict slope reduction plus eventual positivity gives a real smaller seed. The union of new cylinders is intersected with the actual dyadic residual masses, never the marginal successes of separate roots. The new bound <0.7232% concerns least-counterexample profiles only. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/25009ddf27f4225080a514229d617c1f03b1ad47.
