@@ -1,0 +1,7 @@
+# Translation: reversal supports and inverse-duration precision
+
+[Walsh position theorem](https://github.com/eliottcassidy2000/each-problem/commit/6948a64c3f72ff8b09e0e3c4d238414b3b71e35) ↔ [inverse-word distance](https://github.com/eliottcassidy2000/each-problem/commit/752e71ad6d30ce68eb2816b7239388902076b52f).
+
+The source-side obstruction is an unmarked odd component, whose orientation sum vanishes. The target-side obstruction is a pair of inverse words differing at a known token before a shared suffix; the valuation of their difference is determined by the suffix cost, last token parity and preceding token. The transferred technique is to isolate the named untouched piece before taking the quotient, then add only the observable needed to distinguish the remaining fibers. It does not identify the two complexes. In the tournament setting at most k position marks give an exact combinatorial support filtration. In the inverse-word setting fixed duration makes H−1 low bits sufficient, and that bound is sharp. Neither statement gives global Collatz descent or an exact Hamilton-count realization theorem.
+
+A third application is the [asymmetric septenary stock](https://github.com/eliottcassidy2000/each-problem/commit/3615b839c824c249f5df668f4ba33e14194fcb06): the left and right precision budgets are unequal, and retaining these separate budgets rather than symmetrizing yields a subcubic modular height bound.
