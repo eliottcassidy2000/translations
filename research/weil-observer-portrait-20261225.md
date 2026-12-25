@@ -1,0 +1,5 @@
+# Translation crosswalk — Weil, 2026-12-25
+
+- Named colors to equality-only quotient: [S107 growing-palette refresh](https://github.com/eliottcassidy2000/each-problem/commit/450f467b032eaa543ef001b3f6de3816ac4e5d3b), [S108 affine quotient](https://github.com/eliottcassidy2000/each-problem/commit/505c322de3e2402d08b60435bde508c33a342804). One persistent vertex disappears under the affine observer; the two-coupon test survives.
+- Ring orbit to Smith ladder: [S109](https://github.com/eliottcassidy2000/each-problem/commit/236090698621abeef22c232169fb13e50792dceb), [S110](https://github.com/eliottcassidy2000/each-problem/commit/141f4c4f0608fece73ff3def3a18e1f3e8fd8534). Deep discriminant h determines fixed branching and spectral lower scale; the exact analogue of a parent bit is a signed fiber charge.
+- Score resolvent to truncated moment problem: [two-score envelope](https://github.com/eliottcassidy2000/each-problem/commit/c1a19eb0820206696d3610ccaa89f716ff6ca172). Sharp abstract moment support is not a proof of realized tournament extremality.
