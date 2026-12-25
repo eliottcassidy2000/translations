@@ -1,0 +1,3 @@
+# Remaining frontier → exact possible gain
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3cd7cc606474b33210583b47cb9dc8ee0eda1372). Compile the next 48 disjoint reserve classes and add only the new dyadic and ternary residual reductions. The entire untouched tail then has upper mass <0.000001861 odd-start profiles, so further broadening alone is capped. Work on the already compiled live classes is necessary to drive down the larger bound. No claim about convergence. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/43c59cd0037278ac290b5de7f65eef9e67e7c45a.
