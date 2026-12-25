@@ -1,0 +1,3 @@
+# Translation
+[Historical S8](https://github.com/eliottcassidy2000/math/commit/180dfd50e8b7f2b63aff3a870c72ff802b3ea2b6) → fixed anti-involution ensemble → [exact symmetric path matching moment](https://github.com/eliottcassidy2000/each-problem/commit/9ce0373951bd883f9494c5fd79e7f0d894957344). Does not predict the conditional SC+SF kernel.
+[Hadamard palindrome macro](https://app.slack.com/archives/C0CR5PHT4LR/p1798230383115739) → same-displacement commutator, binary-place cancellation → [logarithmic macro bank and constant missing trit](https://github.com/eliottcassidy2000/each-problem/commit/5636ae61cfaf34a07646dabc89142e036e77d6be). Fixed phase-period dependence remains.
