@@ -1,0 +1,3 @@
+# CRT suffix bank ↔ occupied ternary decision tree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b5f423c096f0620a99a43689241fdb155bd5f907). Read renewal residues in the physical progression index i, not in an artificial uniformly sampled 3^d bank. The branch state tracks an exact affine inverse; endpoint lower/upper budgets allow an entire class to be discarded or accepted. Each nonempty internal class splits into at least two occupied children until singleton, giving an exact bound 2K−1. This translates the Haar tail's trit precision to finite counts only after adding the rounding term.
