@@ -1,0 +1,4 @@
+# Boundary-observer dictionary (transfer 371)
+Source → retained data → consequence → limitation:
+1. [DRT S5](https://github.com/eliottcassidy2000/math/commit/3c8057bd2a987c9ec902a4a4c3373a50cd25ba71) → parity components of the marked characteristic polynomial → [exact port Gram eigenvalues](https://github.com/eliottcassidy2000/each-problem/commit/fe6ba93fc5f18dc917434e1fc4f3e5ad30b63cd0) → does not recover named Hamilton paths.
+2. [Prescribed-duration prefix transfer](https://github.com/eliottcassidy2000/each-problem/commit/75c2e7e09301e7f14c63b3e4b79874268980c016) → weighted inverse tree for one exceptional class → [exact noncentral binomial likelihood](https://github.com/eliottcassidy2000/each-problem/commit/75d08e655acaf6ac6c8789d6e7c2ab9f957653dd) → unrestricted residue and full-depth problems remain open.
