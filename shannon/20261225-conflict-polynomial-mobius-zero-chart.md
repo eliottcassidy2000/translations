@@ -1,0 +1,2 @@
+# Translation: parity transfer → Möbius circle → Cauchy vertical line
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5d540c6a5f5c0822a54eed28dcfd47b2b73cc1be). The two parity factors z+10 and z−2 balance on Re z=−4; their ratio is a unit-circle coordinate. A third interior factor becomes exponentially negligible off the seam. Leading-coefficient bounds transport angular equidistribution to the Cauchy law, while a separate real monotonicity argument counts the surviving real roots.
