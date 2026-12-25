@@ -1,0 +1,6 @@
+# Rooted clock compatibility versus absolute regeneration
+
+- [S328 skip-free rooted selector](https://github.com/eliottcassidy2000/each-problem/commit/a5f49d111544358e4664803972389cecff7b428e): a common right-seam word preserves four exact clock coordinates while rotating the two Hamilton responses into a 99-unit family, giving a bitwise reversible modular selector. The word-to-residue map is reversible at fixed clock, not at prescribed absolute H or Q.
+- [S329 all-length two-port cutoff](https://github.com/eliottcassidy2000/each-problem/commit/bf5446cd625ff14ffc2edfbe86e22e5575682155): prime/7p output from a finite seed bank implies a regular restriction on internal reset blocks. Exact reachable-state inequalities price each block; the weighted language has finite mass at exponent 999/1000. This is a one-way necessary restriction, not sufficient for primality or literal realization. It proves this grammar cannot furnish cofinite count coverage, even when all positive block lengths are available.
+
+Collatz parallel: the native integer carry and exact marked return state cannot be discarded merely because projected phase registers are equidistributed. No implication between Collatz and Chan–Pak is asserted. The remaining coverage burden is a genuinely larger regenerative interface.
