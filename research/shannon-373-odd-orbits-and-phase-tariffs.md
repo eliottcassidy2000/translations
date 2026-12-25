@@ -1,0 +1,3 @@
+# Translation
+[S7](https://github.com/eliottcassidy2000/math/commit/4309986ad80b5899ad16e5d6516eeb70f3f075ec) → named five-cycle plus swapped runs → [odd-order path-pinned self-flip quadratic rate](https://github.com/eliottcassidy2000/each-problem/commit/686ed1dd1d419978ea0d8b035ff6742334403a71).
+[Sublinear tilted mode](https://github.com/eliottcassidy2000/each-problem/commit/fc93b90138e282c13512e32646a87aaae476c9a2) → full first-digit phase bank → [10.2% certified linear prefix](https://github.com/eliottcassidy2000/each-problem/commit/b6abcdae234c7a31506c3da0a6d6b708b6bbb777). A finite retained bank with a uniform tail can strengthen a real comparison; it cannot replace the complete ordinary Collatz orbit.
