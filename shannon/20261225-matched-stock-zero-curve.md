@@ -1,0 +1,2 @@
+# Translation: matched H → two competing wrap stocks → angular root measure
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/62e218aec3c274397d98be91d4ba100f15811ac1). The first stock stays A^m and the moving stock is B1^(m−j)B2^j. The signed term is uniformly subdominant near their equality curve. Radial monotonicity gives a single contour; a holomorphic ratio unwinds it to unit phase, with a single separate near-zero root. Preserving H of blocks is not preserving packing-root geometry.
