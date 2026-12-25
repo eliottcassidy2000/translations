@@ -1,0 +1,3 @@
+# Translation: a cyclic-apex deletion ↔ singleton cyclic-composition slot
+
+A positive-H1 tournament has zero H1 after deleting v exactly if v is a cyclic apex, i.e. T=C3[v,A,B] with nonempty A and B. Every other cyclic apex is a singleton shore of this same decomposition. [Exact labeled census](https://github.com/eliottcassidy2000/each-problem/commit/fe468296bff80e06309854606a6d63c0ddcf6b1c). Separately the three-star mass read for three positive-H1 child lifts has zero diagonal and positive off-diagonals, hence nonzero determinant. [Read proof](https://github.com/eliottcassidy2000/each-problem/commit/93bcc35dd58ed080006c50a8ce423fd8a2941238). It does not convert the positive-parent classification into the zero-parent conjecture.
