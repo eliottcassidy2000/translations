@@ -1,0 +1,3 @@
+# Signed multi-stride tapes ↔ joint phase register
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ccd800c0f83e36931106b42fb1d4f671a1a74da2). Quotient Euclid combines actual differences of a single binary tape, not independent marginals; maps the remainder to gcd stride with exact cyclic alternation and all-period multiplicities. Rational decimal strips reduce via gcd(10^h−1), and g original digits certify membership. Exact analogy to shared physical phase of CRT endpoint wraps; candidate translation to Collatz mark receipts and Chan–Pak contact equations only if literal transport is shown. No convergence or coverage claim.
