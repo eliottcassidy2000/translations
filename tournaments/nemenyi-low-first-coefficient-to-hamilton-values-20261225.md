@@ -1,0 +1,2 @@
+# First coefficient → exact low Hamilton menu
+For alpha1≤5, every nontrivial SCC has at most five vertices by directed cycle lower bounds. Allowed SCC costs (alpha1,H) are (1,3),(2,5),(4,9),(5,11). Add first coordinates and multiply second ones over ordinal composition. This preserves all possible pairs in the stated bank, but is not a complete isomorphism classifier. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d012444199ed43c9963073acb09209e6d96705d1).
