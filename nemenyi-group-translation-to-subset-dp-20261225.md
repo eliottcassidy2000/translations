@@ -1,0 +1,2 @@
+# Translation: endpoint path table to rooted group mask
+For any Cayley tournament on G, translate endpoint x of the remaining path to identity via x^-1. This preserves arc legality and turns an endpoint-indexed subset state into a rooted subset state. It saves the factor |G| in the state space without treating the distinct subsets as equivalent. [Full F21 replay](https://github.com/eliottcassidy2000/each-problem/commit/f20bc0e884ce647e0654e71bccb78128df6129f9).
