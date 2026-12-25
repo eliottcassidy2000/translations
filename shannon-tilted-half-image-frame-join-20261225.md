@@ -1,0 +1,3 @@
+# Bit-reversal collision → strong tournament modular tape
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/c0fdd3fb1b6f760d80025be9479f2d298f4106f5). Translate concatenating binary frames into F(P 2^w+v)=F(P)+F(v)+ceil(P R_w(v)/2). Choose a high frame so its tilted image modulo M is larger than half by sampled-slope averaging. Two images cover all residues; the otherwise troublesome cross term is itself a tilt, not a reset requirement. A leading-one and terminal-zero tape gives actual strength. The cost is 4e+4 vertices for all odd residue classes mod 2^e and every larger fixed size. No height guarantee for arbitrary exact counts.
