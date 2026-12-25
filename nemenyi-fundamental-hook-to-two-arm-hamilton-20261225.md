@@ -1,0 +1,2 @@
+# Translation: hook Schur coefficient to summit path count
+F_{[k]} isolates s_(n-k,1^k), since initial consecutive descents force the first column and no further descents force the first row. Read Rédei–Berge's individual fundamental terms as a k-edge incoming left path and an (n-1-k)-edge incoming right path to the same summit. Subset convolution counts these exactly. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/437d7715873827e61df8f213185a7f23521b6c27).
