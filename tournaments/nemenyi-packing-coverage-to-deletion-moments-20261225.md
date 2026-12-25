@@ -1,0 +1,2 @@
+# Odd packs → deletion-deck factorial moments
+Each colored pack with c covered sites survives binom(n−c,d) of the d-site deletions. Summing gives coefficient of t^d in (1+t)^n F((1+t)^−1), F marking the covered sites. Translation preserves average deck and, when actual d-subset transitivity is proven, every card value. It does not preserve full named card data without that condition. [Proof and Paley11 comparison](https://github.com/eliottcassidy2000/each-problem/commit/4e96d225e95113130097665db2ac0362eadc2741).
