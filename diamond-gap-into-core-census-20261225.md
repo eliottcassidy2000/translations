@@ -1,0 +1,3 @@
+# Pfaffian defect → rooted compression → eight-per-pair tariff
+
+A diamond contributes 8 extra to its fourth-order skew principal determinant. The switched-source SCC sign equation forces at least 4 triangles in the noncarousel core, so clean spectator pairs cost ≥8 diamonds. Root compression reduces a candidate below 4(n−5) to at most 19 vertices. Enumerating the 1503 feasible low-defect cross-margin cores proves the sharp inequality and the seven-site founder attains it after neutral padding. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e41326f3feedd0570b5ca376b67ff383f5584c1e). Translate to e2(Q) excess D/2, not to ordinary Hamilton path count.
