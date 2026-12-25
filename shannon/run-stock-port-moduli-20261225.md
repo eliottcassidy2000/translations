@@ -1,0 +1,3 @@
+# Contracted parity → run-stock moduli
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/cdd72809517274216ea4897d84313c7edf6fb6f0). Equal-order equal-H stocks have even signed differences on contracted degrees of one parity; their Stirling transform consequently produces multiples of twelve (odd size) or twenty-four (even size). The two-way stable merge encoder keeps each named path subsequence and a color word, giving the sharp fixed-port alphabet k+1. Combined with the bounded induced-birth core it gives a logarithmic necessary gain. This constrains stock substitution and nested induction, not the unrestricted spectrum. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/0f4bb1bd56974817618ac3ac2bfd750798247806.
