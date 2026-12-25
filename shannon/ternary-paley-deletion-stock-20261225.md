@@ -1,0 +1,3 @@
+# Ternary Paley depth ↔ ordered path-stock recurrence
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de92765b8fa920d51852542606618eddc0f12f0f). First differing digit names the pair-deletion orbit; exact C3 module visit kernel L=(x+y+z+xy+yz+zx+3xyz)/(1−xyz) contracts ordered path stocks. Cycle trace divides by the actual number of first-shore runs. Recursion reaches 81 without global subset DP. Typed translation to Chan–Pak marked +2 grammar: nontransitive stocks carry all visit counts; no proof of a constant response or dense inverse. Collatz signed ternary carries are a methodological parallel, no descent reduction.
