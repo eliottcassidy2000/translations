@@ -1,0 +1,3 @@
+# Root TypeII residual ↔ marked arc derivative
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/87a482cbae014abf381b7d67f7db09093321cf34). A−D = −1/2 weighted cut of actual H flip differences across root TypeII contacts. Conditional mean and variance retain score divergence and named arcs; uniform mean zero exactly, normalized N(0,1/4) from root-score interaction with uniform higher-degree tail. Typed comparison to Chan–Pak constant +2 seam: actual split-path counts, not score neutrality or expectation alone. No unrestricted H or Collatz result.
