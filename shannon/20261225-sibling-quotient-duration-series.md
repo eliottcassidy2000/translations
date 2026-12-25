@@ -1,0 +1,2 @@
+# Translation: actual orbit lift → graded inverse word series
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9596196ca9fd94ee0dd62a2af687d2a89d81a2e2). The terminal native step contributes t^e and the unique source lift contributes geometric series 1/(1−t²). Multiplying by 1−t² recovers the primitive quotient without inventing new entropy or erasing signed carries. Minimum-cost words and tie order survive exactly. Restricting initial source to units needs an additional mod-three mark.
