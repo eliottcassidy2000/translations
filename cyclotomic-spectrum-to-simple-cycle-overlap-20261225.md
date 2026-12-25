@@ -1,0 +1,3 @@
+# Spectrum → multiplier versus spectrum → corrected walk
+
+At prime order, λ+conjλ=−1 and the cyclotomic minimum polynomial turns one matched eigenvalue into the exact connection-set equality. At composite order, polynomial remainder keys preserve the full spectrum but not the marked cycle overlap. [27 witness](https://github.com/eliottcassidy2000/each-problem/commit/0c0c203474ff422a60aeb9bd406c5c6a244ca3bb). The seventh trace is c7 plus overlapping triangle–quadrangle pairs after dividing by seven. These are separately computable from literal cycle supports; the H evaluation remains uncomputed at 27.
