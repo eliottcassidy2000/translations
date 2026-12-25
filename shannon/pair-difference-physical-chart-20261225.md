@@ -1,0 +1,3 @@
+# Physical cyclic difference switch → reflected-converse switching
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5bb66dcfe4e23851881196bd20f3be70378f97f7). The 2×2 contact Hadamard transform exposes pair sum and difference sectors. Every cyclic rung exists iff the anti-diagonal vectors realize all reflected-converse switches of one cyclic-invariant tournament switching class. Count 2^(3k−2+floor((k−1)/2)) at k pairs. The full-rung internal spectra at k=3,4,5 show no unit jump; do not infer the same for exterior contacts or arbitrary larger k. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/dc24c96a27daaa9ecd5e8ad1917660f5d95a9852.
