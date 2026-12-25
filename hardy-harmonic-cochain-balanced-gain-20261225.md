@@ -1,0 +1,3 @@
+# Translation: cocycle sparsity ↔ balanced gain graph
+
+For an integral gain cochain g, potentials p change g_ij by p_j−p_i; a target zero bank is realizable iff every cycle has zero gain. Thus minimum support equals the minimum edge deletion making the gain graph balanced. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9e163db89b42823bafe30487c1a6fc1e3e8e07c7). For normalized H1 tournament witness, harmonic projection gives [w=m_e/n](https://github.com/eliottcassidy2000/each-problem/commit/60e6fa559c82a6a97990b074f46dd3ba2c3282fd); Euclidean minimum and support minimum differ. A sparse observer must specify which gauge and which objective.
