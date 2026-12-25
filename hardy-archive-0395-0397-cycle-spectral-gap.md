@@ -1,0 +1,2 @@
+# Cycle, spectrum and gap
+Simple cycles ↔ rooted subset DP ([proof](https://github.com/eliottcassidy2000/each-problem/commit/07dff91bcf81008b2771e6b16095369f85c08e52)); pure spectral moments ↔ entire odd cotangent head ([proof](https://github.com/eliottcassidy2000/each-problem/commit/f06701636b554901a997a2910524796209d2b8e9)); short forward gaps ↔ primitive H1 ([proof](https://github.com/eliottcassidy2000/each-problem/commit/8f361073b57da456bac126a903ce836d1079728d)). The three objects need separate readouts: even monotone spectral moments do not force monotone cycle ratios.
