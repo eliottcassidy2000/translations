@@ -1,0 +1,2 @@
+# Common-prefix repair ↔ rational shadow
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/6df775472cfa18b01a69cdd5f614da6aa18d7cd9). Normalize 2^s times rival shifted state minus reference by 2^s−1; the shared affine token then transports the shadow exactly. The last token prescribes its terminal rational state. Integrality forbids even savings under the cap and bounds the inverse word mass for every odd saving via three residue rows. A late physical example can exist while its formal cylinder mass is exponentially small.
