@@ -1,0 +1,3 @@
+# Translation: retained face boundaries ↔ grounded graph
+
+Choose a star-tree root. All retained transitive root-triangle relations eliminate their corresponding basis elements. Each remaining transitive face has zero, one or two surviving cyclic-root terms; zero does nothing, one kills a basis vertex and two identify signed directed cycle generators. The resulting quotient is integral and free, one generator per ungrounded component. [Proof and finite selected-star cover](https://github.com/eliottcassidy2000/each-problem/commit/4476f40a24c279487fb27ffaa433776d008d4bcb). Arbitrary aggregate alternating sums are not necessarily graphic and can introduce [torsion](https://github.com/eliottcassidy2000/each-problem/commit/0ba69beabdd206ff90000965fc36f147c52c0c2e).
