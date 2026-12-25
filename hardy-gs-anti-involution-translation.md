@@ -1,0 +1,3 @@
+# Reflection tiling ↔ anti-involution ↔ odd partition
+GS bit reflection = reversing anti-involution with a directed mirrored spine. Its orbit count is Burnside on C2 wr S_m; only odd-order elements can fix a tournament. Odd cycle parts give pair orbits via circular distances and gcd. Per-class GS count instead is the number of invariant paths divided by the centralizer inside Aut(T). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/31abcaf5ba47923d31de4c599bfa8b96e7755c35).
+The distinction between physical seam and partition count parallels the Delannoy support register, but is not a Walsh identity.
