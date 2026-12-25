@@ -1,0 +1,3 @@
+# Complementary phase ↔ physical radical grid
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/26923eade55754aed24a143ff7ef5cc9c2bc5174). For M=10^k±1, complementary prefix differences force all signed digits and therefore exact canonical phase (0 or 4/9). Any noncanonical phase has at most half the full packing, with finite precision M10^(1-L). Reduced physical numerator phases exclude the abstract optimum. Typed comparison: exact marked inverse moment identifies an orbit; separate finite precision; Chan–Pak opposing contact rails and Collatz marked carries would require literal realization of this observer. Not a proof of pi digit supply or convergence.
