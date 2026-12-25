@@ -1,0 +1,5 @@
+# Translation: Fourier coset switches to voltage conservation
+
+Prime-power cyclic mask -> cyclotomic quotient -> coarse radical histogram. Each mutable residue-coset pair contributes p signed copies at opposite projected residues. The zero projected residue is invisible; for a nonzero pair the number switched in each direction must agree. Product-binomial choice count reads the exact fibre intersection. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/64173e5387f83e6f09291e613929f78da4f142d1).
+
+Collatz-related protected cubes -> digit-state sieve: retain U mod3, weighted inversion F mod3, and last parity; gains give at most two prime-pair candidates. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca2a0126e580422527f81bc026b5e352e68b8817). Pisano clock -> regular and singular 3-adic lift bands: the singular derivative loses one digit and preserves sixfold multiplicity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4199a50a3fff94810d9b07fa94ff17d81aa50270).
