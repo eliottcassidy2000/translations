@@ -1,0 +1,3 @@
+# First-excess twisted carry ↔ odd-orbit boundary
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7468731ff1432feceec850edb2a375fc820d4bab): unique high digit bank, exact three-state carry with antiperiodic boundary, 2 winners at odd lane count and 2r at even lane count for r≤2^(eta b), eta<.377443751, large b. [Odd-orbit reset contrast](https://github.com/eliottcassidy2000/each-problem/commit/32f3f11b8721cf8e1a40ece82e4f5b5ec388c48a) separates exceptional clock length by parity projection. Candidate translation: a physical signed multiplication-table or tournament contact chart that actually realizes the anti-trace. Uniform static convolution does not establish physical Collatz or Chan–Pak coverage.
