@@ -1,0 +1,2 @@
+# Equal-duration join ↔ marked carry lattice
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/aecd331b03c0e0717f56be183dc6c7528f258a6f). Source: two physical quotient blocks after a prescribed common prefix. Target: same cost and carry residue modulo 3^(j+q+1); positivity and congruence lift to actual starts. Guarded cost constrains carry magnitude, giving a no-collision width lower bound; the exact finite census keeps the min guarded carry and max unrestricted carry separately.
