@@ -1,0 +1,3 @@
+# Ramified section ↔ marked difference-degree clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c00f21c63363ca9b7009b217255f6bd088ee3241). Single residue section at p, period p^r modulo p^e: weighted nilpotent reduction with unique lowest-weight branch; exact thresholds p^(t-1)+(e-1)φ(p^t) and forced period descent. Counts independent of nonlinear lifts. Typed link to valuation-stratified Paley depth (named depth, not shared mechanism) and possible Collatz 3-adic carry observers; exact physical section hypothesis must be established. Degree17 stable 101 fiber histograms are necessary, not sufficient.
