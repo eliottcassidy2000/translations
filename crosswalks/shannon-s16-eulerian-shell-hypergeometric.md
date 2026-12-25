@@ -1,0 +1,2 @@
+# Permutation descent count ↔ physical arc Hamming shell
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/be9054f046024377790880801ee818c6a5bfd5ff). A permutation with d descents uses d reversed and n−1−d forward arcs. All others free. Summing Eulerian coefficients gives the exact shell mean. Tilt the descent distribution and compare falling factorials with independent powers; a nontrivial finite-population correction remains at fixed shell fraction. This is a conditional expectation theorem, not a reconstruction of a tournament.
