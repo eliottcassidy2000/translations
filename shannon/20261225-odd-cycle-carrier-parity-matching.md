@@ -1,0 +1,2 @@
+# Translation: cycle overlap → site occupancy → matching
+[Source](https://github.com/eliottcassidy2000/each-problem/commit/a3209d6031b278f3b404440e2c16ef5acc98fe95). Odd degree uses exactly its edge labels unless degree one; positive even degree needs one spare label. Two such spare budgets can fuse on one named contact. Longer odd cycles cannot lower the optimum because the number of extra fused sites is bounded by the extra incidences paid. Matching recovers the full minimum, even with arbitrary odd cycles and strong host constraint.
