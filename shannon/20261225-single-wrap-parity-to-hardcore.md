@@ -1,0 +1,2 @@
+# Translation: hard-core parity sampler from ordered tournament blocks
+[Exact source](https://github.com/eliottcassidy2000/each-problem/commit/c4d623bc0edd33e69e02a515a29996f2fb3196d2). A single reversed extreme arc acts as an exclusive wrapping cycle. Its local pieces factor before one parity constraint. At fugacity 2 the parity character cancels on each nonempty block; one missing register is sufficient to hide the global constraint from any proper collection of blocks. The result counts the full conflict graph and yields one additive seam over two product stocks.
