@@ -1,0 +1,2 @@
+# Translation: POS grid to marked fixed-count slice
+A GS chart has fair bits on reflection orbits. Distinct POS tiles belong to distinct orbits. The first-endpoint score uses exactly n-2 such bits. One POS orbit touches that score bank at even n; conditioning on half outgoing leaves that bit fair. At odd n≥5 two marked bits give a hypergeometric slice. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5e0da8d91d7d759407d42b24b3f6fa10f913a4eb). This is literal chart symmetry, not uniform isomorphism-class mass.
