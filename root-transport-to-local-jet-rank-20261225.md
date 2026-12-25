@@ -1,0 +1,3 @@
+# Root move → jet expansion → module shape
+
+The first face of an allowed word shifts the root by s and multiplies its root-normalized symbol by t^s. At characteristic3 and period9, replace t by 1+ε: each local divisor ε^a contributes (j−a)_+ rank to the jth truncated ring. Consecutive differences recover valuation counts, leaving alternating 1 and8 exponents for the nine-site founder. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a015a8c6116dfcdbc1fb835e13def61a2f63521e). This is not equivalent to the Collatz ternary gate, though both require higher digits beyond the base label.
