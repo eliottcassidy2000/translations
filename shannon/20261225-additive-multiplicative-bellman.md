@@ -1,0 +1,2 @@
+# Translation: circular Bellman semiring change
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/fc079a8122e845cc2b7f3b7e590a68a60d679281). The cyclic exponent coordinate is unchanged: min(1+cost) changes to max(x·reward). The average over fresh trits is outside the action optimization; swapping those operations would change the information model. It yields a mean-price vs rare-event pair of exact certified inequalities and preserves the retained-state register. Actual correlated forward histories require further input.
