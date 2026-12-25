@@ -1,0 +1,3 @@
+# Marked positions → separate reciprocal factors
+
+A maximal consecutive group of marked edge positions spans a vertex segment and distinct groups have disjoint segment supports. Reversal of one segment complements only its forward-edge count, proving separate reciprocity in its variable. Every odd segment length forces one factor x+1 after univariate specialization; transitive graphs attain precisely this multiplicity because relative rank orders in disjoint segments are independent. The [proof](https://github.com/eliottcassidy2000/each-problem/commit/c933dc5c2ff4d3aad33151240bbd8715770cfbbb) retains asymmetric marks and makes conditional fairness for isolated positions explicit. It is not independence of the longer run counts on arbitrary tournaments.
