@@ -1,0 +1,3 @@
+# Translation: a Hamilton telescope ↔ spanning tree gauge
+
+For antisymmetric cochains the potential recursion p(v_{i+1})=p(v_i)−z(v_i,v_{i+1}) zeros the tree edges. Chord values equal closed cycle evaluations. [Proof and marked path census](https://github.com/eliottcassidy2000/each-problem/commit/da8d90522ee307018293d2b432a5375661da5a7e). The same lift can have rank zero in C1/B1 because it is a boundary and still be independent in B1. [Integral Smith comparison](https://github.com/eliottcassidy2000/each-problem/commit/2380bc596c9e43afd55808e73b81f4275e1b519b). This is why a reduction in the number of coordinates is not a linear relation on the physical columns.
