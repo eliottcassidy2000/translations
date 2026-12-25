@@ -1,0 +1,2 @@
+# Translation: physical guard → lossless post-guard quotient → exact integer dense transfer
+[Source](https://github.com/eliottcassidy2000/each-problem/commit/3e450a65700c56949f2739d5a607a3e274b37f12). Mod-3 multiplication forgets the highest post-test trit, not a pre-test coordinate. Store a named minimum ratio and cost threshold; coalesce identical residue/exponent states, retaining exact multiplicity. This yields a forty-step CRT carrier and an explicit finite density upper bound, but not exclusion of an individual integer.
