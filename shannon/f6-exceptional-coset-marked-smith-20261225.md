@@ -1,0 +1,3 @@
+# F6 exceptional coset ↔ marked integer bank
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/fd31e2d13a2dee32529581c92f5cdf27ea46f5ab). Exact implementation: normalize the field palette by its majority value, choose the literal integer lift J-NI, then preserve named rows and columns. Integral Smith law persists under tensor J_r, including ramified primes. A proper k-row read is Z plus N-torsion channels in the precise cokernel (Z/N)^(k-1); the full square bank has one free cokernel line. Map to Collatz carry/Chan–Pak port read only conditionally when the actual transfer equals J-NI; matching scalar ranks is insufficient. Demjanenko character basis is the contrasting unramified chart.
