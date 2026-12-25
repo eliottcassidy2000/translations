@@ -1,0 +1,2 @@
+# Translation: named C3 mask to modular path equality
+Use Boussaïri–Ille–Lopez–Thomassé's 2004 theorem plus maximal module-run reversal. Triple equality is exactly equality of the full named induced Hamilton deck and unrooted signed W polynomial family. This does not preserve marked endpoint data; the weighted row law [here](https://github.com/eliottcassidy2000/each-problem/commit/6a9b18e3f7bbbd4941263eca1828b514f70d7e3c) tracks that extra direction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/99df7ed63570f14487523d3a9098f55e11de5e67).
