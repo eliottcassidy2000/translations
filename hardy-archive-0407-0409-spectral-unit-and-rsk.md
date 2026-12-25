@@ -1,0 +1,2 @@
+# Spectral units and physical word shapes
+Lexicographic modes ↔ affine determinant dilation ([proof](https://github.com/eliottcassidy2000/each-problem/commit/bdb17f33f94df45aed7d8a1d4d4f9c8af4f27b80)); integer reciprocal fugacity ↔ Lucas trace recurrence ([proof](https://github.com/eliottcassidy2000/each-problem/commit/769cd70a6ab9e514669be4f0f9aae66c5d1b774e)); fixed-run paths ↔ RSK nondecreasing color subsequences ([proof](https://github.com/eliottcassidy2000/each-problem/commit/1855553efedf50a7aba7d9436d74440e35c53546)). No unrestricted Hamilton claim.
