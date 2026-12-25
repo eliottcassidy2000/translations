@@ -1,0 +1,2 @@
+# Quadratic vertex deletion → exact integer interlacing
+For P=1+cz+bz² and Q=1+Cz+Bz² both simple negative-rooted, define l=B−b, r=Bc−bC. The interlacing test is l²B−lrC+r²≤0, the sign of their common-root evaluation product. First failure at order seven; smaller boards follow by direct disjoint-pair bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1227fc8bf662730163d07a2ee0194f58722996f). This does not refute reality of either polynomial.
