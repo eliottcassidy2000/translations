@@ -1,0 +1,2 @@
+# Arc-transitive one-point extension
+Translate a cycle containing the new apex to its even-vertex path on the founder plus disjoint old cycles. Two ordered port-orbits suffice; regularity makes the two cut counts k(p−k)/2. Preserves entire length-refined pack polynomial, not individual named supports. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/32fd0f2836e02aa636153317d1c09ca69fa5a85e). The same polynomial can hide whether the extension is self-converse; the fourteen-vs-seventy census gives the obstruction.
