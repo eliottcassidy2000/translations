@@ -1,0 +1,3 @@
+# Eulerian Laurent pole → graded cumulants
+
+For each defect 2s, the Eulerian term A_{n−2s}(e^z) has a universal centered principal pole factor (2sinh(z/2)/z)^(n−2s+1), with analytic relative error starting at n−2s+1. Multiplication by the defect factor (e^z−1)^{2s} restores the common exponent n+1 and pushes every error to n+1. Thus centered log-MGF is universal Bernoulli term plus log of the weighted defect polynomial through degree n. [Exact finite jet](https://github.com/eliottcassidy2000/each-problem/commit/c4b2e93a03702f26f9132381a316281982018f83). It is a precise transformation of aggregate cycle packs into cumulants; it does not assert exact global analytic factorization.
