@@ -1,0 +1,2 @@
+# Named marginal and shifted beta
+Cycle deletion ↔ complement derivative ([proof](https://github.com/eliottcassidy2000/each-problem/commit/2f719a7eb5c3c9516b03a41330df321ff97c154d)); simplex Sigma ↔ rank-one spectral measure of 1 ([proof](https://github.com/eliottcassidy2000/each-problem/commit/7cdc2a2dee85de734c3a2219aaac468fcbae34fe)); endpoint-wrap support stock ↔ signed beta slope switch ([proof](https://github.com/eliottcassidy2000/each-problem/commit/a92d35dd1744b51ae77bc2e50b2201b19092f666)). None makes a scalar read sufficient for unrestricted H.
