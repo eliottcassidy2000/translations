@@ -1,0 +1,2 @@
+# Modular clock and endpoint orbit register
+Pascal odd/even interleaving ↔ Kummer binary carry and Lucas ternary digits. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/19ba28c934cea87f1bfa46f0e36f6a8a07f2a5e1). Paley affine quotient of Hamilton paths ↔ two normalized endpoint classes (square vs nonsquare), with reflected reversal as a further involution. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ed08022738a141badc3daac84213f605edf7ff8). Scalar coincidences do not imply common modular dynamics.
