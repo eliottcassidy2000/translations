@@ -1,0 +1,2 @@
+# Translation: odd cycle packing to signed Hamilton path hierarchy
+Squarefree exponential of the weighted odd cycles/singletons gives H_{1/2}; cutting scalar bridge edges gives H_r=1+E/(1-rE). Solving the first specialization gives E=2tanh(L/2). Hence each Walsh level is an ordered-partition convolution on named odd blocks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/beee05e302ef5b50ac3df7fdb930ba777ee247a9). [Fourth and ninth-site explicit reads](https://github.com/eliottcassidy2000/each-problem/commit/99f489e13b283884ff6eda6ee2a83da7f8fe026b).
