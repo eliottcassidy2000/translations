@@ -1,0 +1,3 @@
+# Affine action → two sparse blocks → certified rank
+
+For Paley p, ordered endpoints form two affine orbits: relative difference square or nonsquare. Every forbidden deleted face has its old endpoints so every rank calculation separates by these blocks. Unit pivots certify rank over every field, unlike mere agreement of two modular ranks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6efb4216cb8655c20292a829d40697f544ec8a2d). Literal reverse-negate involution can further split each block in odd characteristic, with sign depending on degree. [Degree 7–8 certificate](https://github.com/eliottcassidy2000/each-problem/commit/c7430a66066c3908c90e2768be1cdcea62a85b20). This computes constrained chain modules, not all homology maps.
