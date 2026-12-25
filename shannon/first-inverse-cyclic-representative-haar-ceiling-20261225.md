@@ -1,0 +1,3 @@
+# First slope drop → cyclic representative count
+
+Proof https://github.com/eliottcassidy2000/each-problem/commit/bbcf2e7acab3ddf67179a6f7aaa002088cca9969. A positive-exponent inverse word crosses its slope budget only at its terminal symbol; any nonidentity rotation crosses early. This yields a full factor d reduction of compositions before summing their ternary cylinder masses. The infinite Haar union has mass <.495 despite exact enlargement at depth 21. Haar measure is not a statement about the natural density of an infinite union of integer classes. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/238f9a82ad556b22739f0ac6cd6b7fdea2f10036.
