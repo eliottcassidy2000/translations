@@ -1,0 +1,2 @@
+# Strong tournament substitution ↔ signed parity inventory
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5f96c62bb86dff19dab87b14b61bfd3bfa74d782). Source: transitive fiber at a vertex with one incoming external arc. Target: three named stock polynomials Q,O,E, representing avoidance, odd projected cycle, and even projected cycle. Lift map Q+XO+(X−1)E. The two stock weights differ by one empty-subset boundary; keeping both permits a proof of infinite ULC failure on actual conflict vertices. This does not prove an unrestricted Hamilton stock theorem.
