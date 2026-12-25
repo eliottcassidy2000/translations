@@ -1,0 +1,3 @@
+# Translation: raw path size ↔ odd-cycle support
+
+Apply the binomial transform w_j ↦ Σ_j binom(n−j,k−j) w_j, using w_j weighted disjoint odd-cycle packs. Its signed evaluation gives 1+(−1)^{n−1}w_n, not the Euler characteristic of the path chain complex. [Proof and 32,768 checks](https://github.com/eliottcassidy2000/each-problem/commit/ca461d57d6586a1bd549db04b39a2ad11b2f595f). Translation back by binomial inversion preserves support size, does not recover cycle length partitions. In contrast, [marked integral apex filling](https://github.com/eliottcassidy2000/each-problem/commit/a9129eaf2ac36001435361a69826f72ba5c09d60) respects actual boundary maps.
