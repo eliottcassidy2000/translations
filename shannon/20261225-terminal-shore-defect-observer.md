@@ -1,0 +1,2 @@
+# Translation: alternating roots to a causal suffix cut
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/0dd016440e6ce84e23254167e2674ad824bb3511). Hamilton-path subset convolution → squarefree matrix resolvent → named defective contact → ordered SCC terminal observer → forced suffix deletion. Nonnegative missing-contact weights permit the last implication; signed weights can cancel. For the Chan–Pak construction use this as a partial port audit, not a global path-count claim.
