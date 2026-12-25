@@ -1,0 +1,3 @@
+# Second unit birth budget
+
+Proof https://github.com/eliottcassidy2000/each-problem/commit/21351596271e95cedfc6650afec0f377ebfc26ad. Two positive complement stocks must both be one. One literal cross arc requires a unique three-edge path; two literal cross arcs must share an endpoint, since disjoint cross arcs concatenate with a reverse arc. The equality bases are transitive and a single strong four-site block. This is a complete induced-birth obstruction at the first two positive even gains, not an unrestricted nonrealizability theorem. Structural index https://github.com/eliottcassidy2000/abstract-structures/commit/f8d4d50420a986118a91352a69e0e5bed2c9156e.
