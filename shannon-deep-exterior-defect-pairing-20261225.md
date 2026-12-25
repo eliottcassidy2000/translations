@@ -1,0 +1,3 @@
+# Forced-contact expansion to parity projection
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/17a1c1ed50ebc6284d55c3a4a43859e6eb2abb3e). Module arcs changed only between widely separated marked chain sites and the outside. Expand increments at directed adjacencies, then enumerate fixed run words with nonempty-slot inclusion exclusion. Selected degree one ⇒ opposite parity of neighboring slot counts ⇒ zero mod 2^e at long gaps. Selected degree two ⇒ singleton excursion ⇒ ordinary module replacement. Exact restricted transfer from positional defect to prime-power information loss; no arbitrary tournament modular equivalence.
