@@ -1,0 +1,6 @@
+# Transfer 339: bulk versus terminal observers
+
+Source: [S11](https://github.com/eliottcassidy2000/math/commit/b14bb211a7696fb529c6e023beeee8f94b8ce539).
+- [Odd-cycle packing zeros](https://github.com/eliottcassidy2000/each-problem/commit/c6d728fc7b34bb977605fc3981d1673667c02e84): physical singleton -> evaluating path inventory at -1 gives zero -> one exponential term vanishes -> different Möbius circle chart -> distinct limiting Cauchy root measure. This is an exact mechanism.
+- [Collatz cooling alphabet](https://github.com/eliottcassidy2000/each-problem/commit/88138cf30489c6314b08531f562171ea7e5070d4): named blocks -> intercept mod 3^a -> mixed-radix separation -> high digit interval counts.
+- [Long letter plus fixed terminal dial](https://github.com/eliottcassidy2000/each-problem/commit/f7e1b5d1e9035f09db135bfacf6e1452c832e498): first-passage ballot count supplies the whole order; a fixed terminal bank forces comparable least-representative heights. A finite correction is enough for coarse placement but not fine uniformity. The imported uniform residue bank is a peer lemma, not a universal Collatz proof.
