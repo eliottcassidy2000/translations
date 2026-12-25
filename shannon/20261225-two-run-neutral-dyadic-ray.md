@@ -1,0 +1,2 @@
+# Translation: one named exit to two-run stock to dyadic ray
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/39341484d325ead484ad96be733f3c33a1f0a798). Unique old exit caps the number of block visits; each ordered pair of nonempty blocks costs 2^b−2. Equal return stock across a matched rational reflection therefore preserves a nonzero ±2 defect at all lengths, even when absolute H grows. Five distinct offsets show that preparatory mixed contacts are an essential register. Not a complete count compiler.
