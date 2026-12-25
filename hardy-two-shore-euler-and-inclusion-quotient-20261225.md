@@ -1,0 +1,3 @@
+# Translation: component enumeration ↔ bivariate Euler transform
+
+For k named matrix entries with 0 absent, row/column quotient matrices are named bipartite graphs, and the multiset of connected components yields Σ B(a,b)x^a y^b=Π(1−x^a y^b)^−C(a,b). [Exact replay](https://github.com/eliottcassidy2000/each-problem/commit/cee88fff2566ba43a5b8d07a7ae2b4471f7861f2). Total vertex specialization preserves the component product; diagonal extraction does not. Separately [rank-two H3](https://github.com/eliottcassidy2000/each-problem/commit/56a4b7fec077769e3d89dbaed943ae92e05e84d8) shows that even the sum of individual inclusion images is not always the entire absolute group. No general analogy implies either missing register is recoverable.
