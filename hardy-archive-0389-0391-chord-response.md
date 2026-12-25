@@ -1,0 +1,2 @@
+# Chord response translations
+QR representation ↔ eigenvector gauge, not eigenvalue order ([proof](https://github.com/eliottcassidy2000/each-problem/commit/868cfbded194978af8cda98467289a6bbbc6314c)); independent chord flips ↔ Walsh coefficient filter ([proof](https://github.com/eliottcassidy2000/each-problem/commit/78475dc3bfb40bc774de25e25fc616bf20f721f3)); local maxima ↔ widest path in physical metagraph ([proof](https://github.com/eliottcassidy2000/each-problem/commit/bbaf8bf86f0117f3e76920e4aaaa66adf22ca8d3)). Distinct observations of the same finite object can disagree.
