@@ -1,0 +1,2 @@
+# Translation: ribbon deletion to weak composition to Poisson series
+[Exact source](https://github.com/eliottcassidy2000/each-problem/commit/9efc033274c768c1a9b50fa9b56f45947397574a). Ordinal gluing makes the count multiplicative, so logarithms isolate the summable residuals of the dominant Tribonacci root. Uniform deletion at the square-root scale yields one independent limiting occupancy coordinate per short gap length. This is a physical tournament deck rather than an approximation of numeric spectrum coverage.
