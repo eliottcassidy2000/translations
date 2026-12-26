@@ -1,0 +1,2 @@
+# Walsh degree ↔ noise attenuation; wedge-square ↔ quartic motif
+Independent orientation noise multiplies Walsh degree e by ρ^e, so normalized Hamilton correlation is ρ²+(ρ⁴−ρ²)/n+O(n⁻²). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f8d869677f41ccb49a42b19a0b55da9a31dc389). The four-motif score-square residual retains overlap information instead of sampling only the degree. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1b7440a9476e62000fb9fe1193f39f3887f2337).
