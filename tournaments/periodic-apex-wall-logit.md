@@ -1,0 +1,3 @@
+# Periodic apex ↔ cyclic interval deficit ↔ logit product
+
+Read the literal binary contact tile as cyclic wall positions. The weighted interval mismatch counts recover exactly the Jordan coefficient B, not the leading or constant coefficient of the Hamilton path count. Each wall response obeys a one-dimensional affine recurrence; the sum is B and product odds is 2^(-p). Marking wall count 2T yields a strict Jensen floor and characterizes equality by equal run lengths. The responses and run lengths determine one another via their labelled recurrence; B alone does not recover the shape. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/098bf206ba841e34b3364b01a3dcd7ee72d4a010). The two-apex and unrestricted Chan–Pak questions are separate.
