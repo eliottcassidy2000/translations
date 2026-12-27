@@ -1,0 +1,3 @@
+# Run-cover and permutation descent transform for Chan–Pak carriers
+
+If A_d counts permutations with d forbidden adjacent arcs, every ordered l-path cover is a permutation with l−1 cuts, all d mandatory. Therefore R(z)=(1+z)^(n−1)A(z/(1+z)) is invertible as a polynomial transform. A named module in a quotient can be visited multiple times: each skeleton with l visits uses R_l. Reconstructing this vector from only H=R_1 is impossible in general; regularity gives some top coefficients but not all. [Explicit prime-times-seven pairs](https://github.com/eliottcassidy2000/each-problem/commit/ddf0cd75b8111c14d9abc7214274ae9f5123511a). This constructs two targets, does not prove all odd heights.
