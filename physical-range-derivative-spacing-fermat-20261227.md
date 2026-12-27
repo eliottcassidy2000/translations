@@ -1,0 +1,4 @@
+# Two physical observer translations
+
+- Actual shortcut orbit: parity alone -> coefficient slope -> distinct positive heights -> harmonic carry price -> linear seed horizon in bounded strips. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6e27aee368d6cde0990b5295f6408cb8600baefa). The last step fails if repeated states are counted as distinct; the separate cycle slope estimate handles repeated periods while the strip persists.
+- One-apex chart: binary prefix and reverse-complement suffix -> signed derivative -> exact spacing -> at most one short-gap port. An independent second apex is not a scalar reparameterization: [explicit twin-prime pair witness](https://github.com/eliottcassidy2000/each-problem/commit/cdda54c2e0678e32c852f11a7564583463803c7f). The ternary fence is restricted to the marked one-apex family, not a statement about all tournament counts.
