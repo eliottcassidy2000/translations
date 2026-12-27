@@ -1,0 +1,5 @@
+# A hard finite itinerary is not a long-lived itinerary
+
+At each gap-two step refresh a binary mark; at gap-one steps carry the old mark. Use the left deadline floor(β(j−1))+1 before subtracting the mark. Every legal word realizes a distinct parity-cylinder seed; at a positive fraction of crossing lengths the coefficient drops by a fixed factor, and the additive term is only linear. Almost every such word has high empirical entropy even given a slowly growing context. [Exact construction](https://github.com/eliottcassidy2000/each-problem/commit/0174384b1d2457e52ec67f91317c191b5ad53061). This explains why the counterexample-side lower entropy barrier cannot be an all-seed upper barrier.
+
+For a fixed twin-prime rung, freeze the exponent at that rung modulo every primary coordinate except one order factor of each twin. Each small prime then either sees the twin exactly or reads a finite coset in a cyclic group. A quadratic root test counts its forbidden portion without assuming independence. [1091/1093 wheel bound](https://github.com/eliottcassidy2000/each-problem/commit/38a77a1aacb8a412bfb08773aa0f05589cb26c50). Finite avoidance is not primality.
