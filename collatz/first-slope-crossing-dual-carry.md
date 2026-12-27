@@ -1,0 +1,3 @@
+# First multiplicative crossing ↔ a marked ballot carry pair
+
+For fixed k,r, the position inequalities j_i≤floor(i log_2 3) are equivalent to the prefix multiplier never falling below one before the final step, assuming alpha(k−1)≤r<alpha k. The two carries are paired by a constant termwise product; extrema correspond to earliest and latest eligible marks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca8ece8dc2ebe7144258747c58d4bf751543ad34). The position chart is lossless for the finite word, while the product bound is not a decoder. First multiplicative descent on a word does not establish that any such word will occur on every positive-integer orbit.
