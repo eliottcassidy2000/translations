@@ -1,0 +1,3 @@
+# Signed multi-root transfer to positive path packs
+
+[Historical S22](https://github.com/eliottcassidy2000/math/commit/032a7fc68559ae62b71b7c8d38d6a4f210935a0f); [exact map](https://github.com/eliottcassidy2000/each-problem/commit/d9439bf726e858495cc0a9c4ec6110c4c5bed3be). For fixed occupied support, all signed choices of k inward roots give f(k)=[x_U]P(1+cq)^(−k); this is a polynomial of degree ≤|U|. If there are at least |U| physical roots, the full physical register determines f at negative integers. Newton differences of f(−m) give c^j j! times the positive disjoint unrooted-path-pack weight with j extra paths. This rescues a positive observable from the signed transfer, not a probability transition matrix; no loss of the support guard is permitted.
