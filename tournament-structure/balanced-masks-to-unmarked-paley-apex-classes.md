@@ -1,0 +1,2 @@
+# Balanced masks ↔ unmarked extensions
+Classify by affine square-multiplier orbit of each half-size mask, add the complementary size, identify exactly the two root-clone descriptions. Stabilizer order obtained by divisor inversion at the unique fixed center. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/7fefc7aa74f5d83b294135c3e0a3b8624dfec71b/tournament-hamilton-extremality/paley-apex-optimum-stabilizer-and-cycle-census.md).
