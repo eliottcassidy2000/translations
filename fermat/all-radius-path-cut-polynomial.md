@@ -1,0 +1,3 @@
+# Translation: path-cut cover count to Boolean radius response
+
+The physical r-cut expansion equals Σ_k (−2)^k (r+1−k)! binom(n−r−1+k,k) P_(r+1−k). Under the normalized radius transform y=z/(1+z), coefficient extraction recovers exact shell sums. Factorial digit valuation gives a precision-dependent cutoff independent of graph order. Not a count of individual attainable Hamilton heights. https://github.com/eliottcassidy2000/each-problem/commit/d3bcec24758ec14f41589795810326aea8e228b6
