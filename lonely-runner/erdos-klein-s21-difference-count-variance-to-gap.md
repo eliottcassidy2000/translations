@@ -1,0 +1,3 @@
+# Difference-count integrality → Galois variance gap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5370535755f366a9ff0606a1d80a0e2387ca439c). The actual Fourier conjugates counted with equal multiplicity convert integer autocorrelation variance into the inequality mu−g ≥sqrt(p θ(1−θ)/(e−1)), with theta the fractional part of the mean nonzero difference count and e the Galois degree. Rational minimum iff flat (cyclic difference set). This yields an exact p=13 maximum and sharp global upper structure at Paley orders, but no full minimum-gap or LRC statement.
