@@ -1,0 +1,2 @@
+# Eight-site extension → binary cycle-space fiber
+Each compatible marked parity vector has 2^(7n+21) extensions; old parity is preserved by 2^(7n+28) extensions total. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ccc3f5e5029818869d1c4e95ebb2b6a078fbe8aa).
