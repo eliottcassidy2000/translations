@@ -1,0 +1,2 @@
+# Rooted tournament count → weighted permutation cycle partition
+For odd-cycle permutations the number of invariant boards is 2^o where o counts unordered-pair orbits. Marking a root multiplies by the number of fixed vertices. This yields an exact difference and asymptotic series but loses the actual automorphism group of each board. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/25f7b24aeda6f8e4d80c7ad6d6b67b5cedfbf2fa); [S25g](https://github.com/eliottcassidy2000/math/commit/d8f3d98a2b1440b68565bbca07f06cdfa0918ecc).
