@@ -1,0 +1,3 @@
+# Composite cube-floor carry ↔ norm-one clock
+
+The named paired floor is (N²+3q²)/4 + 1[N|q³]. The active guard on a reduced rational ray becomes t|g², not an unmarked quadratic norm. The translated Pell clock tests divisibility in a finite projective unit ring and physical parity separately; conjunction gives an exact odd progression of unit exponents. [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/0be5ef056cf938f99d7c05d49254bde731f7e3b2).
