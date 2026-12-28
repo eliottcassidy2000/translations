@@ -1,0 +1,3 @@
+# Translation: score energy and ordinal margins
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e53ac9d8861adc016805eb7d5ad7c6ed90798321). W→conditional expectation R→product likelihood M: E(W−R)²=O(n⁻²), E(L−M)²=O(1/n) for linear samples. A different chain: parity tape→same-orbit short-image recursion→height visit bound→summable carry→short high-segment exact ordinal comparison. These are distinct types of approximation guarantees, not universal count coverage or convergence.
