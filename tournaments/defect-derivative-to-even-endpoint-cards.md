@@ -1,0 +1,3 @@
+# Symmetric edge defect ↔ even endpoint cards
+
+[Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/acb1a3ba47b6ba01173c18d857392affb89dcfeb). For a,b distinct and complementary base, (partial_ab+partial_ba) H_A(V) equals 2 sum over even subsets U containing a,b of (h_ab(U)+h_ba(U)) H_A(V\U). The map removes the marked arc from the one active even cycle, keeps its two ordered endpoints, and leaves the complementary odd-cycle pack. The antisymmetric perturbation keeps the ordinary odd-cycle formula; no division at zero arc weights. This translates polynomial derivatives, not arbitrary integer path-count coverage.
