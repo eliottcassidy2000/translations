@@ -1,0 +1,5 @@
+# Weighted metagraph to signed graph cores
+
+The eigenvalue d−2k multiplicity counts stabilizer-even k-edge graphs, not ordinary unlabeled graphs. Pair-orbit trace factors include a negative antipodal factor for each even vertex cycle.
+
+[Verified source transfer and replay](https://github.com/eliottcassidy2000/each-problem/commit/458ae48b3ed5184cebc8b6a82291ffc5af5d3a22). [Klein S1](https://github.com/eliottcassidy2000/math/commit/79de929efcb424ddfaf68ba0f93bf429d5f4add6).
