@@ -1,0 +1,3 @@
+# Dense core to short-time resonant clocks
+
+Above 1/(q+1), [1,q−1]∪qK is feasible at height θ iff there is 0≤u≤1−qθ with every ||ku||≥θ for k∈K. Lift u to t=(1−u)/q. For two clocks, k≥2, l>k, let D=qk+1: M=k/D if min(l mod D,D−l mod D)≥k, otherwise M=(l−round(l/D))/(ql+1). The exact formula and unique whole two-tail minimum q/[q(q+1)+1] prove this subclass. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/83e1d255ac399452bb71b17f02098ddf63db5148). Multiplicity-free q-multiple assumption, no unrestricted reduction below the cusp threshold.
