@@ -1,0 +1,3 @@
+# Translation: image/fiber geometry to contraction and arithmetic code
+
+One-step entropy retained r log₂q, lost (d−r) log₂q. Iterated drops in rank(A^j) form a partition, encoding successive memory loss. A reversible lift keeps the lost kernel coordinates; nilpotence makes the coalescence-time ultrametric contract by 1/2. Dynamic contraction needs more than a static tiling factor split. https://github.com/eliottcassidy2000/each-problem/commit/e4eeeb648277d617b90bd9e802a98c7e9ed868d1
