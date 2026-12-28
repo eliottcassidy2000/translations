@@ -1,0 +1,3 @@
+# Dense covering tail ↔ rational cusp integral
+
+For q≥2, W=q(q+1)m, target h=1/(q+1), the exact safe mass is 2/W Σ_{s∈U(q)} F_h(m/s), F_h(x)=floor(x)(1−2h)+clip({x}−h,0,1−2h). At semiconvergent j/(qj+1) the exact clearance is min(j,c_(qj+1)((q+1)m))/(qj+1). The primitive and marked node formulas answer different queries; arbitrarily long complete node blockages coexist with positive sharp mass. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e381394b9cf1b748dc4cd526be12c2c8443aae59). No claim for arbitrary covering sets.
