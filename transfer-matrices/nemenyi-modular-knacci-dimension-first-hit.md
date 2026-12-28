@@ -1,0 +1,2 @@
+# Newton trace → first-hit observer
+Modulo every m≥3 the first dimension distinction between k and l>k occurs at k+1 or k+2; modulo 2 all odd sizes alias. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce8ede9df31af4d1af1412d3ab0157bd386d74eb). Not an unrestricted prime-order criterion.
