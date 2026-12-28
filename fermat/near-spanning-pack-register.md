@@ -1,0 +1,3 @@
+# Path-cover partitions ↔ cycle-packing contraction
+
+Each disjoint cycle packing F contracts its cycles into named atoms before partitioning into j blocks, giving P_j=Σ 2^k S(n-L+k,j). The power of two charges k plus the remaining atom count, so modulo16 it detects only spanning and one-deleted odd cycles. The radius law follows by signed edge cuts and Pascal, distinct from vertex-switch characters. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f317189adac51a3075a868d6e969a26a17cb127).
