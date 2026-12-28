@@ -1,0 +1,2 @@
+# Odd speed combs → dyadic lift failure
+The gcd-reduced odd pair's interval centers differ on a half-integer lattice. Summed ramp overlaps yield an exact signed squared-distance difference. Both-sheet failure is a union of pair events. At radius 1/14 the maximal pair ratio 9 forms a forest, allowing a strict second-peak charge on all other pairs. This is an upper bound on a lower-circle exceptional set, not a complete joint lift reconstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c857fa2320517682adabe0ea1c2c7f154a3b0200).
