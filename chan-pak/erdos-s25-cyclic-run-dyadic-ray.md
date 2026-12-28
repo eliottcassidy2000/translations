@@ -1,0 +1,3 @@
+# Cyclic uniform-module tail → exact dyadic ray
+
+For T=C3[A,B,TT_t] with fixed nonempty modules A,B, growth affine in 2^t requires a singleton fixed shore; otherwise a legal 7-run word gives a positive multiple of 3^t−3·2^t+3. With B singleton the exact mapping is H(t)=(h+f)2^t+(h−f), h=H(A), f=ordered two-path-cover count. The inverse map from coefficients u,v is h=(u+v)/2,f=(u−v)/2. The physical realizability burden remains. Pure sevenfold rays 7(2^(t+s)±1) impossible because h odd,f even, f=0 iff |A|=1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c6be97e9ee9e6eef8b063260711cf043822d4ae5). Partial architecture exclusion only.
