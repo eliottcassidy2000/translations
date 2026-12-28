@@ -1,0 +1,3 @@
+# Sylvester product state ↔ marked p-adic time
+
+After p^a exactly divides a Sylvester term, use y=s_next−1, F(y)=y+y². The map t→(F^t(y)−y)/p^(2a) gives compatible bijections of every p-power time register. To invert a target one extra digit, test t+jp^k for j=0..p−1. Across distinct captured primes CRT gives one shared integer date. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35b6efac6abc639f28d3f353fe160b4022fc6319). This is an exact local transport, not a certificate of future prime capture or global Egyptian coverage.
