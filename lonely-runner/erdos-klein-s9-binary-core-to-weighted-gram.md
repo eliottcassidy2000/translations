@@ -1,0 +1,3 @@
+# Binary core to multiplicity-weighted Gram
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/df663921b7b12121c87e3c229b21fb574071bd8f/lonely-runner/erdos-named-02553-klein-s9-weighted-cyclotomic-gap-exponent.md). On p sites map w to the p Fourier amplitudes; the nonzero spectrum forgets the all-ones coordinate, recoverable using the total mass plus complex amplitudes (squared magnitudes alone lose phase). Enforcing min w=0 gives a unique representative of a signed integer coefficient class, but not necessarily a binary representative. Weighted gap decay is sharp; its existence does not prove a physical LRC descent can realize the weighted core. Verify physical multiplicity and normalization separately.
