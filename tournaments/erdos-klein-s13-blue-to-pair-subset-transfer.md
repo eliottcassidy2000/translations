@@ -1,0 +1,3 @@
+# Blue tilings → half-order named Hamilton paths
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/3abd2f85d02e7d29c9efc708fbebcb69bab6eb4c). Fix a reversing involution tau. Each symmetric path is uniquely represented by its first-half sequence on one vertex from every distinct tau-pair, ending in a vertex beating its partner (even order) or the fixed midpoint (odd). The reverse construction is exact. A subset DP computes F_tau and division by the centralizer gives the unlabeled tiling multiplicity. Quotienting by all automorphisms instead loses the specific reversing involution. Does not imply Chan–Pak or an LRC genus identification.
