@@ -1,0 +1,2 @@
+# Triangle-free contact graph → directed odd cycles
+An edge becomes a named shared site. Maximum matching among even-degree or leaf nodes adds one extra shared site per edge, permitting private padding to each least odd length. Shared double contacts orient consistently. [Exact minimum and construction](https://github.com/eliottcassidy2000/each-problem/blob/d993f7b22bf4db48240bd9fd60ede95f0bd9c4e8/tournament-odd-cycle-conflict-graph/triangle-free-overlap-exact-odd-cycle-realization-order.md).
