@@ -1,0 +1,1 @@
+Equal named scores, full spectrum and pair-triangle histogram amplify to unbounded Hamilton-count ratio under ordered joins. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d2be87bb9b8deba75a6798ad8afdf64555f4a10f).
