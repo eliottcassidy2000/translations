@@ -1,0 +1,2 @@
+# Cycle profiles → factorial intervals
+The normalized sector's leading and next 2-adic bits are read from number of cycles, number of nonunit parts and mutual gcd; full orbit multiplicities are needed beyond the cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f0236b0625ac0558a6a6039f51b5b2b691178383). Compare [older Burnside ledger](https://github.com/eliottcassidy2000/math/commit/0928b696d85d9fb1c3e0022fbb41482d34261213).
