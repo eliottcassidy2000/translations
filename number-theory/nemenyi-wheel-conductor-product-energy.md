@@ -1,0 +1,1 @@
+Wheel Fourier energy, normalized by Parseval, becomes independent named conductor slots with probabilities 1/p. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4db7c0ddd2af329a538b137b9727036561c3c5fc).
