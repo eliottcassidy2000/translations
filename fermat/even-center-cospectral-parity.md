@@ -1,0 +1,3 @@
+# Newton divisibility → a named motif test
+
+At equal ten-site scores use the degree-two difference polynomial on 1,4,9. Its quadratic coefficient counts five-cycles plus twice disjoint triangle pairs. Equal spectrum fixes five-cycles, so its parity halves the allowed register progression. The cheapest remaining radius-gap-two move is −520,1170, rather than 440,−990. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/69e928599411d3b111f671a4ba59c2a87437b4bc). Not an existence result.
