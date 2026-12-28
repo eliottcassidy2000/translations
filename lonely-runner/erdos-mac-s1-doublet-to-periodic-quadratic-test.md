@@ -1,0 +1,2 @@
+# Sector coverage → affine strips → periodic quadratic test
+Mark each fast boundary (a,j) and its slow-cell jump J. Integrate via periodic B₂ at both rational endpoints; merge coefficients with the same mark. The exact chart is a finite rational frozen value plus one periodic coefficient divided by M+a for each shift. Two shifts reduce a target inequality to a quadratic on each residue progression. General bounded-base certification and LRC remain separate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9be89693999d8f32dbfd5c6a025b08cc3b66dae2).
