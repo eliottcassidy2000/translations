@@ -1,0 +1,3 @@
+# Fermat numbers in the two global norm carriers
+
+Every F_j≥5 is a primitive Gaussian norm but never an Eisenstein norm, because its inert exponent parity is odd. The minimum multiplier that repairs the latter norm is the product of inert primes with odd valuation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6431c1488706d53b06eced9b8efda99c4f1f5c61). No compositeness assertion follows.
