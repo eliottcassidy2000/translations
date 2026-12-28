@@ -1,0 +1,1 @@
+CRT conditional adjacency: any fixed admissible pattern becomes consecutive in its wheel cylinder with probability 1−o(1), not a prime-adjacency result. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35a550ad391798d05a736f25e12a83475e88cf32).
