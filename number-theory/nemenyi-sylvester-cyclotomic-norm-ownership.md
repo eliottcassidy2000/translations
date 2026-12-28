@@ -1,0 +1,1 @@
+Sylvester rung = primitive Eisenstein norm, q≡1 mod6 and compulsory odd multiplicity at q≡7 mod12, hence not Gaussian norm. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/20a2034a0dc73306b00cb73c0bf638b9835e6cc9).
