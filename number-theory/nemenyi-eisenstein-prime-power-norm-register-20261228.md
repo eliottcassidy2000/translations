@@ -1,0 +1,3 @@
+# Eisenstein splitting to literal norm fibers
+
+Inert, split and ramified prime powers yield different exact fibers, determined by even valuation, independent product coordinates, and unit ≡1 mod3, respectively. [Proof and 311,451 coordinate checks](https://github.com/eliottcassidy2000/each-problem/commit/4c89c62f64e74eee43b3e9fb50d0581b96a29ed4). CRT multiplies the fibers, not a claim equating computation types with primes.
