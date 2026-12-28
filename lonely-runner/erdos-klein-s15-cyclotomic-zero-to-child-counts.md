@@ -1,0 +1,3 @@
+# Prime-power vanishing → child occupancy equality
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/b60bbee16bb9ff461f833899b65d3026c45b0703). At a character of exact order p^j, Φ_(p^j) divisibility is equivalent to equality of p count coefficients at each residual base. This is a reversible zero test, including imprimitive modes. The residue-tree recurrence counts joint zero masks exactly. It does not recover magnitudes of nonzero modes, establish a universal gap, or perform modular descent to LRC.
