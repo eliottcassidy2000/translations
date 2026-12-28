@@ -1,0 +1,3 @@
+# Polynomial port to local remainder lattice
+
+The marked split reciprocal polynomial factors as (z+1)z^m Q((z+1)^2/z). At a binary root evaluate the small real-ring remainder, not the raw endpoint coefficients. This preserves every valuation, including beyond the first ramification threshold, but does not assert all residues are realized by tournaments. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8a23abb933defdfbb12956a7284101486602e7a0).
