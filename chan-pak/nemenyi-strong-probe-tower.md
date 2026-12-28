@@ -1,0 +1,2 @@
+# Strong wrapper Hamilton readings → complete forward distribution
+Iterated singleton-triangle wrapping reads C_k with triangular factorial index, recovering W from a finite physical bank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb7eeecf92fc996e1a964ada28c9601e89364577).
