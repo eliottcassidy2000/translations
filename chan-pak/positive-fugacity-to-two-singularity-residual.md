@@ -1,0 +1,2 @@
+# Positive fugacity → two singularity clocks
+Keep both ±1 singularities of exp(cz)((1+z)/(1-z))^s and the connected wedge and four-path Walsh modes. They give subcritical parity-dominant, half-order mixed, and supercritical smooth residual regimes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/62d3752057bba69f750d99b1adbee75320c36c66). No deterministic coverage follows.
