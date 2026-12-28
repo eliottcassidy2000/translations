@@ -1,0 +1,3 @@
+# Physical prefix–suffix contact gate
+
+https://github.com/eliottcassidy2000/each-problem/commit/bd4abc11ea618af5460fdf9f0eb3e3deac200761: P is the count vector after named contact symbols, Q the exact acceptance vector of the unused suffix, T_s the transition for a replacement. Their pairing is the literal count of directed Hamilton paths, not a spectral projection. Correspondence to marked affine Collatz inverse words retains the terminal congruence and actual height rather than identifying the dynamical systems. The six previously difficult finite exceptional rungs have exact witnesses. No infinite generator is established.
