@@ -1,0 +1,2 @@
+# Trace triangle → literal circular exclusion process
+Run markers 10^k have exclusion radius k, exact cyclic spacing counts, and a quantitative Poisson zero-event limit on scale n≈2^{k+1}. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2be385a5c28dc23b5740bd6a245476c5e5c943cf). The missing ingredient for an actual prime or Collatz transfer is a comparable named joint law.
