@@ -1,0 +1,3 @@
+# Quarter-turn to Gaussian prime sheets
+
+For odd modulus M the actual projective Cayley transform has no length-two cycles. Its fixed points are precisely x²=−1. At Fermat moduli this gives 2^ω(M) points, matching the primitive sheet-count criterion for primality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fade1635067718f298f08c4e7f72e5bf665f8b80). Mod2 the matrix is singular, so the parity shift cannot be treated as the same projective action. No new composite factor found.
