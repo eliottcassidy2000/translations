@@ -1,0 +1,3 @@
+# Translation: finite block grammar to a rational-height obstruction
+
+Window length L supplies valuation at least aK(L−1), while physical tail offset O(K) supplies rational height O(K). A polynomial of degree N in each variable can have order (N+1)^2−1 at a transcendental limit. A fixed first live coefficient survives the proxy error once L is large. For a rational limit, equality follows directly from high precision and bounded height. This transports compactness only under the actual scalar source hypothesis, not to arbitrary integer dynamics. https://github.com/eliottcassidy2000/each-problem/commit/a9d3e1d5b37fd94b173d08a19356de54ba3c439e
