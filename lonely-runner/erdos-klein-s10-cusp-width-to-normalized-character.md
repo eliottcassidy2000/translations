@@ -1,0 +1,3 @@
+# Modular cusp normalization and missing runner-map interface
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7ff2c42918aca5047d272f42a06cd3beb1337bc0/lonely-runner/erdos-named-02554-klein-s10-cusp-character-obstruction-audit.md). Actual determinant-normalized Atkin–Lehner matrices give sign transport of every Fourier coefficient at the four cusps. The residue projection keeps cusp-width-normalized constant terms and loses the holomorphic cusp line, whose norm tail is cusp-symmetric. A hypothetical LRC-to-M2 map would need a nontrivial signed character or asymmetric test, since the invariant M2 part is zero. No such predicate-preserving map is supplied; this is a modular diagnostic, not an LRC proof.
