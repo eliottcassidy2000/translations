@@ -1,0 +1,3 @@
+# Three-level dyadic gap cylinder read
+
+Normalize the common fourfold gap; choose δ from distinct residues, append the unique base-q cylinder digit by inverting p^j. At depth3 each residue has one positive representative ≤q³. A deterministic continuation of the gap read excludes pairs below the separation ceiling, independently of absolute height. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b76f52313a78e141e56066ce2bd6312111d9113).
