@@ -1,0 +1,3 @@
+# Odd-cycle packing polynomial ↔ disjointness extremal test
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/06030021e446e6b5e176b16137430ffcb6a1aa48). For at most eight physical sites the disjointness graph has no triangle (each odd cycle needs >=3 sites), so its edge count c2<=c1²/4 and the independence polynomial Z=1+c1 z+c2 z² has real roots. At seven sites a cyclic interval tournament translates one marked triangle along a C7 disjointness orbit, producing an imperfect complement-C7 before real-rootedness fails. At nine sites a literal strongly connected tournament yields [1,85,24,2], so the quadratic discriminant argument cannot be extended without more information. This translation preserves packs and counts, not all Hamilton extremal properties.
