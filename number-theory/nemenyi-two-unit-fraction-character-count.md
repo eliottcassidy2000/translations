@@ -1,0 +1,1 @@
+Exact divisor character count for m/n=1/b+1/c; 3/N always splits if 3 divides N, otherwise iff some prime divisor is 2 mod3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1019ff4841d4edb5927e99e74435833cbeab760).
