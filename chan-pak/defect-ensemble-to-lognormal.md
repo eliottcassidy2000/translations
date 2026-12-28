@@ -1,0 +1,2 @@
+# Defect path count → product noise
+An exact cross moment links H/mean to P=∏(1+2d_e/n), with an O(1/n) squared residual. This yields the full fixed-defect distribution under normalization, but neither deterministic counts nor unrestricted Chan–Pak coverage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8fe2d08317c97b12264baac1e17026ff2e8a964a).
