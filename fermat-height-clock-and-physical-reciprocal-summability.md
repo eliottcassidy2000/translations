@@ -1,0 +1,3 @@
+# Translation: growing finite clocks → physical reciprocal product
+
+[Source and proof](https://github.com/eliottcassidy2000/each-problem/commit/a6acd776ea94923c3027db78ab6a59c25dbf7826). Map each physical orbit site below height X to its named r(X)-step landing, then to the least inverse representative ≤ its own height. Distinctness licenses this one-to-one transfer for all but last r(X) sites. The bound on occupation, rather than a fixed-time density, can be summed in dyadic height bands. This translates finite combinatorial capacity into an absolute multiplicative correction fence. No rule about statistical random parity has been used; the remaining forward crossing is not implied.
