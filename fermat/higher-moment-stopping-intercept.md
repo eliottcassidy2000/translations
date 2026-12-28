@@ -1,0 +1,2 @@
+# Positional pressure to physical height
+The weighted renewal problem translates to an actual positive integer bound by preserving binary cylinder endpoints and reserving a fixed number of free bits before the last length stop. The intercept is controlled by a geometric sum in L^s, not replacing affine maps with their slopes. Width-six example: d0−d_(13/4)>.10794, previously .06057 at s=1. High-entry complement is sublinear relative to the retained population. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1730e02718a4bc6639350842f61209a8d03f1d36).
