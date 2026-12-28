@@ -1,0 +1,3 @@
+# Exterior cut/cocut and square-sum rail dictionary
+
+Source proof: https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7. Over Z, exterior contraction is the many-site boundary; wedge by full vector is the co-boundary. In char p dividing n their composition becomes nilpotent rather than a normalized projector, and exact missing information is its kernel/image. Separately four square reflections yield affine shift -2 but only the marked rails and range proof realize actual square-sum graph edges. No theorem says a sequence of formal count-affine operations realizes a tournament.
