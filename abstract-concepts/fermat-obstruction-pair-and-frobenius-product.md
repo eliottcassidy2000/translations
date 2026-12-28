@@ -1,0 +1,3 @@
+# Translation: physical overlap → pair-energy; local primes → signed aggregate
+
+Translate a finite constraint-cover count into incidence Gram W; the first moment gives an average, the second moment gives a new spectral lower fence only if the common named supports are retained. For the 57-cell this excludes ten failures. Translate Fermat proper divisors into equal 2-adic shore depth and Fibonacci prime tags into multiplicity-weighted Jacobi symbols using the scalar matrix clock. Reverse translation fails because the matrix lower bound does not realize a cover and the product does not read prime labels. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f088f6369c4db7a171a8a2f169ddd92eba559a92).
