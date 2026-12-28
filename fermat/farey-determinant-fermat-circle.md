@@ -1,0 +1,2 @@
+# Translation: norm circle to marked column additions
+For u even, a²+b²=u²+1 gives (u+a)/2,(b+1)/2,(b−1)/2,(u−a)/2, a rank-one rectangle. The determinant-one factors recover the two Gaussian norms, with ordinary gcd extraction. Two-run words require u=A+(A²+1)B; dyadic first run cannot hit a Fermat rung nontrivially. Separately the Pollock plane has exact missed-residue fraction at each p>=5; fixed finite non-smooth center banks cannot cover. [C070](https://github.com/eliottcassidy2000/each-problem/commit/2cb27426de25c297deba49c056095e8c15142bc0).
