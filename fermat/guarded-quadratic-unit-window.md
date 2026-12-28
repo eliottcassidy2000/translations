@@ -1,0 +1,3 @@
+# Translation: square norm → primitive real quadratic norm → unit normalization → cubic carry guard
+
+Factor (2s−N)(2s+N)=3q²; coprime factors split as b² and 3a². Real quadratic norm ±2N' records actual ideal orientations. Reduce in the positive fundamental-unit half-window (1,√(2+√3)). Quotient conjugation, expand by gcd, then retain the literal cubic-divisibility guard. Counts are product formulas in split prime exponents, not a factoring algorithm or Fermat completeness. https://github.com/eliottcassidy2000/each-problem/commit/4beb1e80a578a0f620c7e138acf5ea88c6196f0f
