@@ -1,0 +1,3 @@
+# Signed four-card transfer → relative symmetric weights
+
+[Source S24](https://github.com/eliottcassidy2000/math/commit/6928755c7af86695f08f476e50063dbba2f12de9); [exact map](https://github.com/eliottcassidy2000/each-problem/commit/e9fa9fe1d14476d93eb80d6f80fe30c7768407b9). Expand the rho-centered edge weights in the signed two-path transfer and mark rho*s_bu. Its coefficient is b_uv−b_av. All edges incident at a site can thus be compared, and a spanning tree in the line graph reconstructs the whole symmetric weight layer modulo one shift. Full vanishing on rooted four-cards characterizes constant symmetric complement; for sparse support it gives complete graph or the trivial at-most-one-edge case. It does not compare full-order scalar Hamilton counts.
