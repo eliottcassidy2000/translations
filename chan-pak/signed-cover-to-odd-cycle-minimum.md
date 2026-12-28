@@ -1,0 +1,2 @@
+# Signed cover polynomial → minimum odd-block decomposition
+Factor each packing's binary allocation as prod(1+t^l). Vanishing order at -1 recovers its minimum number of odd blocks, and the first derivative at odd n gives 2n directed Hamilton cycles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f5dfbcac0255533adffef0f519bf0e762e35d2e); not deterministic height coverage.
