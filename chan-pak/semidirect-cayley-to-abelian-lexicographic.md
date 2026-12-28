@@ -1,0 +1,2 @@
+# Semidirect Coxeter-style mark → abelian lexicographic board
+Coset coordinates r_q a carry a lifted quotient selector plus kernel selector to Cay(Q,Y)[Cay(A,X)]. This preserves every arc and Hamilton path, but forgets the nonabelian marked regular action. Independent inversions recover the graph's converse. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e345f06bf9dca4307a40af8ce952ae7a38921542); [S25e](https://github.com/eliottcassidy2000/math/commit/bf5e3d3c61965163b244e6880e62a94a90011c3e).
