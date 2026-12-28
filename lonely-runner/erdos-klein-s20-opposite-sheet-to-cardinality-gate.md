@@ -1,0 +1,3 @@
+# Physical pair overlap → uniform split gate
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/143a981a389a568cd63c08fdb4f02d522e620db0). Reduce odd speeds to coprime a<b, mark an opposing half-translation, and evaluate the exact overlap via odd center distances; Fourier bounds reduce the extremal search to 38 ratio cases. Maximal ratio chains sharpen the whole-bank union bound. At r=5,s=3 it proves rho≥1/198 for arbitrary heights. It also provides unconditional CV constants for 1–4 odd speeds. The bound concerns the indicated split, not the general case.
