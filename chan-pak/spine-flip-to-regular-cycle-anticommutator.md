@@ -1,0 +1,2 @@
+# Nearly-regular spine flip → regular cycle flip
+Unique regular completion joins high-score starts to low-score ends. Preserving the cycle and reversing its complement gives C+R→C-R. For DRTs, isomorphism would preserve the fixed Gram and force anticommutation; Fourier eigenvectors rule this out. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba730c8a25fd6e4d9bfccd2cad3caff46ac1ac9b).
