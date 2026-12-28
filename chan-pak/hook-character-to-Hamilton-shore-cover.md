@@ -1,0 +1,2 @@
+# Hook character → signed H-shore convolution
+Exact equality of the hook polynomial with B_T(t)/(1+t). The root at -1 records minimum odd-block decomposition; average hook coefficients coincide. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6551e63366325cc7effa9f1ad964feb9c9d94b3a).
