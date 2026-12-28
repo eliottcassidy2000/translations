@@ -1,0 +1,3 @@
+# Full tiling tournament: literal run/interval bijection
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/55713fbfd673f271f00fc1a89a330bc437e4c018). Hamilton paths are descending consecutive runs whose neighboring lengths do not both equal one. Encode each long part d plus optional trailing singleton by 2 or 3 followed by d-2 ones, retaining the initial optional singleton. Swap leading 2 with 11, then parse each leading 1 or 3 plus trailing twos as a singleton or one of two colors of odd interval. Every step is invertible; no scalar recurrence is needed. All directed cycles are consecutive intervals, including even lengths, for the named full-tiling orientation.
