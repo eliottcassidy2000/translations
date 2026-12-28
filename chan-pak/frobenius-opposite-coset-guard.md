@@ -1,0 +1,2 @@
+# Translation: field difference orientations ↔ opposite coset choices
+Choose one orbit from each opposite pair of multiplication/Frobenius cosets. Preserves translation and semilinear invariance and exact orientation legality. Loses arbitrary tournament structure. If e even, there exists x with x^p=−x, so the projection cannot define a tournament. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a06498bbf54e491ad4ba9328c7eba3d05213ef94); [S25d](https://github.com/eliottcassidy2000/math/commit/c41e3a06224915595d73d83133a333a4fffdb088).
