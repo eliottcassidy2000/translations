@@ -1,0 +1,1 @@
+For odd coupling x, exact trace period 2^k mod2^k (k≥2); even x unit and nilpotent branches give separate period and preperiod. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cab5d69dc32c7eaa0b0429b79951c77265e6fbf9).
