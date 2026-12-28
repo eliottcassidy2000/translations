@@ -1,0 +1,3 @@
+# Square-to-path product translation
+
+For two triangular tilings, δ=a+b−1 and s=a−b are complementary unit axes. Missing/reciprocal sign δ has first-order product observer on random Hamilton paths. A run of ℓ fixed adjacencies contributes 1+(2θ−1)^ℓ rather than independent one-edge factors. Contract runs before averaging. The same operation explains why a shared endpoint in the square-sum transfer cannot be independently sampled. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/ea0c25c86a39f4814a90fd545e8dfedd2d0a7fa6). The asymptotic law is not a Chan–Pak construction.
