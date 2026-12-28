@@ -1,0 +1,3 @@
+# Scaling translation of an active descent level
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ad14cab3db4e760230d44cf326d7222194502e6). T↦P∪2^j T for P having lower valuation yields S_j=T identically, so every physical ratio at level zero is translated unchanged to level j. The inverse projection is division by 2^j on exactly those speeds divisible by it. Empty levels cost nothing; occupied lower levels cost cardinality. A single odd speed gives the genuine pointwise safety floor 1/[2(1−2δ)] at any level. The translation does not establish all-core strict positivity.
