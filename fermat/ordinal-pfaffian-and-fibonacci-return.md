@@ -1,0 +1,5 @@
+# Ordinal Pfaffian product and Fibonacci return frontier
+
+Exterior cross forms use at most one vector per component; parity selects the odd components for universal-sink bordering. This exact operation preserves Pfaffian product and Hamilton product, but says nothing about arbitrary apex cuts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4984f4514f1d60e18f03725a41141914bcb6594).
+
+For return tokens of lengths1 and2, frontier cut at weighted depth L has F_(L+2) leaves and optimal ratio φ. Intermediate leaf counts force a depth span of two. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/948693233b2516a1465842a14905fbc3c79fa663). A local simplex address isometry, in contrast, exists at all precisions precisely at a prime-power rank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2f69c83a1a81938b4d94b3580410b6b8eebc3ff5).
