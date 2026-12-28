@@ -1,0 +1,2 @@
+# Two marked seams
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/ae7ed50960c26ac2a07379e85744d2f2ed3f125e). Translate a Collatz valuation swap to the difference of affine constants, then check the exact 3-adic divisibility before using dyadic inversion. Translate a two-apex tournament to ordered increasing chunks, then retain the first-contact gate and last-contact status. No general convergence or full spectrum theorem follows.
