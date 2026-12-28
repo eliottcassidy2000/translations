@@ -1,0 +1,2 @@
+# Uniform Hamilton-spine triangle count → Walsh sectors
+Each pair of off-spine arcs sharing a vertex determines one quadratic monomial. Linear terms telescope to the boundary. Preserves variance and antipodal covariance; does not preserve higher cycle distributions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/348e0930fdc3455864af6b3c0c41dd3282df1309); [archive](https://github.com/eliottcassidy2000/math/commit/a9f451f4d37dfabc2c1c9559ded48b33c5e87c74).
