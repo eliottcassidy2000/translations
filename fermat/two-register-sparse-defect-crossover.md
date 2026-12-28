@@ -1,0 +1,3 @@
+# Translation: defect density to named fluctuation rank
+
+An orientation wedge and a symmetric defect bit have different degrees and different measurement geometry. The sparse interpolation nθ→λ translates them to independent Gaussian banks, with respective variances 2 and 2λ at √n scale. The dyadic square support alone does not read them. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28830157f5a67ac095ee1f25a9fdb8206952ac0b).
