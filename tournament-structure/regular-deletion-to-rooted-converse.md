@@ -1,0 +1,2 @@
+# Regular deletion ↔ rooted converse
+Given a regular-deletion vertex, each high-score vertex points to it, each low-score vertex receives from it. Its converse partner has identical exterior contacts. Contract their pair and recover a rooted regular tournament; split the root into an oriented pair to reverse the construction. The score boundary becomes a literal module. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/688a569c7580e2e4075c2737412b26ee0c8a130e/tournament-odd-cycle-conflict-graph/regular-deletion-twins-and-complement-cycle-register.md).
