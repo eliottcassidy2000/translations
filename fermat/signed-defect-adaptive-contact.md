@@ -1,0 +1,2 @@
+# Translation: marked path-run versus adaptive contact
+The archived neutral splice keeps the complete run-profile; replacing the transitive fiber by an arbitrary tournament multiplies its gap by H(Q). The new optimal observer instead chooses the next pair based on the *signed actual first outcome*. Both require physical contact data rather than a mean count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/29c70cb88018a4be9c054d072133b6731704cd6d).
