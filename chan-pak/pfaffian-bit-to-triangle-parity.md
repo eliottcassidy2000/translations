@@ -1,0 +1,2 @@
+# Skew determinant bit → directed triangle parity
+The map (det S−1)/8 mod 2 gives c3 mod2 at even order. Odd order uses the even principal deletion cards. This preserves one cycle-parity bit and loses higher cycle counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/98bb3dbaeea7b95d37946b010076d3fcb117090c); [source](https://github.com/eliottcassidy2000/math/commit/745d2f9883cfe5fe780a1d374e670b98d86d2dd7).
