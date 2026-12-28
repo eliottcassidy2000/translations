@@ -1,0 +1,3 @@
+# Gaussian wedge ↔ prime-power parity, with a collision cost
+
+On odd m>1 primitive open-wedge count v_m is zero or 2^(ω(m)−1), with nonzero only on split-prime support. Its parity detects exactly split prime powers; normalized even-tournament parity detects the inert ones. Möbius inversion in the exponent removes proper powers. This is an arithmetic equality, not the missing short-interval positivity estimate. The physical annulus law has a quantitative size-bias obstruction to the raw collision penalty. [Proof and exact parity dictionary](https://github.com/eliottcassidy2000/each-problem/commit/f62ece5020829f94cd62162ba189426e3765f0ca).
