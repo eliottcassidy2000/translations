@@ -1,0 +1,2 @@
+# Marked transfer → signed path matrix
+Subset cancellation gives only adjacent off-diagonal marks and alternating diagonal. The resulting path matrix has square I+A², then integral bipartite elimination proves its cyclic Fibonacci cokernel. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc3237bc71af4df09a142ffc03187b68b1795416).
