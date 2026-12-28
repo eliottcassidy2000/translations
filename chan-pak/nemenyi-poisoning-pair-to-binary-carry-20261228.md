@@ -1,0 +1,3 @@
+# One return to binary carry
+
+An inner one-return tournament W on m+2 vertices has H=1+2^m. The outer D3(1,1,W) count is 2·3^m+5·2^m−1 by a named cycle and shore assignment. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cfc086233d2166b16868fa7186bf273a63156a4d). Its binary difference from the all-transitive inner module has valuation 2 at odd m≥3, 3+v2(m) at even m≥6. Exact higher-bit register, not a universal inverse compiler.
