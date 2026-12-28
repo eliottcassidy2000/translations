@@ -1,0 +1,3 @@
+# Cyclic quotient to shortest Eisenstein representatives
+
+For centered 0≤r≤(D−1)/2, evaluate only R=r and r−D, b=nearest((2n−1)R/(2D)), a=R−nb; e(r)² is the lesser Q(a,b)=a²+ab+b². Converse recovers r via a+nb. The actual phase distance is r/D, NOT e(r) up to uniform distortion. Exact two-row patch for 1..n−2: (r,0) through floor((n−1)/2), then (r−n,1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/452160aebd47d788c294b6fdfb43b37a7c85565d). The missing LRC reduction cannot be filled by metric equality in this chart.
