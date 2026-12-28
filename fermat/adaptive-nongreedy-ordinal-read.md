@@ -1,0 +1,2 @@
+# Translation: hidden future contact value versus a robust physical label
+The adaptive finite problem evaluates actual conditional mean increments before choosing the next named pair. The six-site three-read optimum breaks the two-step greedy choice. Separately a rank-complete ordinal diagram has distance one on sparse Collatz tapes; the Golay exchange bank protects arbitrary reads only through an actual code constraint. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b46207f050003f34619e0940382d18a844b0cedd).
