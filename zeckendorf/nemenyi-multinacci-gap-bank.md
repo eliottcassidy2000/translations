@@ -1,0 +1,2 @@
+# Multinacci canonical carry → finite gap deck
+At most k successive gap lengths, indexed by first differing bit and suffix length mod k. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f2ba20f65d9dca15b11b54caa940473d5debde8).
