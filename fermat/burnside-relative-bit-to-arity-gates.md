@@ -1,0 +1,3 @@
+# Burnside sector to named arity gates
+
+The factorial term prices arity and the gcd term prices contact collisions. At relative precision 2^(v₂(k−1)+2) the only new contact type is a repeated 3-pair, with a separate four/five-variable gate at k=1 mod4. This is not a statement about the overall sequence's absolute bit, because earlier sectors can carry into it. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/288d77cfc68aab29d5dae9325f0111f4ccccca91).
