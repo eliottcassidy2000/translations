@@ -1,0 +1,3 @@
+# Relative mass vs two physical guard heights
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/87c5107bd78e24ac57406e442e357291f6a11c04/lonely-runner/erdos-named-02552-klein-s8-dense-two-guard-floor-counterexample.md). The bound m(E∩safe(14a)) ≥6m(E)/7−3N/(343a) translates a universal tail into a finite exact bank once m(E)>0 and N is marked. For two guards first bound both at once, then retain each small partial survivor E_a before bounding the larger. The exact minimum over dense R with one omission and arbitrary two guard heights is 460343/1995378. No equivalence between interval endpoint bounds and modular form densities is established.
