@@ -1,0 +1,3 @@
+# Three evaluations, one named lattice
+
+Translate the common-center tournament condition into the Newton divided differences at 1,4,9. First read the difference at 4 relative to 1 (cost 3), then the residual at 9 (cost 40). Pairwise mod checks alone may discard that second cost. The shortest even-order ΔH=2 register is ΔG₂=440, ΔG₃=-990, not 56,-126. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/116f3cd4b86d8f24e51860bd757eb19843fda416).
