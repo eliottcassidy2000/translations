@@ -1,0 +1,3 @@
+# Spectral block split versus Smith split
+
+Replace the orthonormal constant/zero-sum decomposition by primitive difference coordinates. The skew path core retains the correction hidden by the scalar spectrum. Local finite-ring Fitting splits K-nilpotent from K-invertible directions, giving the full Smith list. [Source](https://github.com/eliottcassidy2000/each-problem/commit/68d44aaf95bdd9cfa3e450a63643c0d9d0235ecc).
