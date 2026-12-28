@@ -1,0 +1,3 @@
+# Translate sheet variance to short relation rank
+
+The projection of an R-safe indicator onto frequencies 14Z is N_R/14, so Parseval gives the exact variance statistic. Two-way for divergence of CV and approach to zero positive mass, but not for true two-bank coverage. A single short-relation cutoff and duplicate-speed collision in the rational torus give a uniform positive mass or bounded primitive representative, using the previous runner theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/768e4155a7c4a6da8e8e8a8e4eb18ca1a9b75657); [source](https://github.com/eliottcassidy2000/math/commit/ad4f6d40b982969f10126b9fa563a0850c71b049).
