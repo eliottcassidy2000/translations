@@ -1,0 +1,3 @@
+# Doublet shifts → cyclic two-state lattice
+
+[Proof and exact minors](https://github.com/eliottcassidy2000/each-problem/commit/37e1c77c3985bc558f5e4e641eb53481decfc9e2). Autocorrelation Gram splits at the order of the actual residue difference. A generating unit doublet has signless-cycle spectrum; its integral recurrence reduces to two wrap relations and gives exact cocycle torsion. For coprime unequal weights the two nontrivial Smith factors are D/A and DA, not a scalar norm. The translation is exact for this specified shift matrix, not an LRC floor argument.
