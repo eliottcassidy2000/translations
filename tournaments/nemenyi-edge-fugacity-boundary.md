@@ -1,0 +1,2 @@
+# Tournament enumeration → normalized edge fugacity
+Exact radius 1/2, all derivatives converge uniformly to closed disk but positive endpoint is singular. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b7ac3eea8ff874c4b75565ae58f6037b1c64311a).
