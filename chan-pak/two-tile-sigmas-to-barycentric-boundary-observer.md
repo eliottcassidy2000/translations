@@ -1,0 +1,2 @@
+# Two sigmas → three-coordinate permutation and side reads
+Arc i,j maps to (i,j−i−2,n−1−j). The two sigmas swap coordinates. Applying the triangle-flip read to their orbit recovers the side sums but not interior bits or Hamilton count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8ae9317505f1254bd5f0912f210317362fc2e5b); [source](https://github.com/eliottcassidy2000/math/commit/ee1b454dcbb62cd948871f193eb26322f47b54f2).
