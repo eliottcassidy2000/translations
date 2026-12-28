@@ -1,0 +1,2 @@
+# GS global flip → boundary row popcount
+The full triangle difference is 2B−(n−2); B is the first row sum of free GS bits. Preserves only triangle difference, loses the interior distribution and higher cycle counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/470748cc9d9e1ff0491404ad54b81ff3876b763f); [S25h](https://github.com/eliottcassidy2000/math/commit/ff54f4c4b00e08b4fd8278e93da7856e2453987d).
