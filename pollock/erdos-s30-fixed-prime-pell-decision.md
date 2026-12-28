@@ -1,0 +1,3 @@
+# Two positive tetrahedral values to finite fixed-prime rank test
+
+For p≥5 and target p^(3e), s=x+y=2p^e, d=|x−y|=2w, so 3w²−2p^(2e)=1. Conversely the Pell condition gives positive shifted indices uniquely. Write U_m=(η^m−η^-m)/(η−η^-1), η=√3+√2. A pure p power requires m=ord(η² mod p) odd prime, then check the one literal U_m. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7e87f7dad0c210e29ab5756a554d8d8b95cbaf40). Solves fixed-prime decision and uniqueness of cubic exponent; no finite universal bound on p or proof of five-summand coverage.
