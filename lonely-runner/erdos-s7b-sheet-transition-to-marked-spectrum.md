@@ -1,0 +1,3 @@
+# Exact physical pair-law translation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7b6411372f276ed6c06583af045f3d0ecac46e25/lonely-runner/erdos-named-02551-klein-s7b-cyclic-sheet-cross-spectrum.md). Translate from t to the two forbidden shifts q_a,q_b; the signed difference determines their joint distribution because both marginals are equal and shifts jointly equivariant. Fourier inversion is exact on Z/P. Retain reduced coprime pair A,B and common scale modulo P, not raw scale or a bare count of sectors. The map loses all higher-order joint event information; it does not invert the speed list or prove a lonely witness.
