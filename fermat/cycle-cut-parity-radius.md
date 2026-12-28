@@ -1,0 +1,3 @@
+# Translation: named cut → simultaneous bit shift → radial parity
+
+Cycle monomial expansion ↔ ordered path components ↔ cyclic arrangements modulo two. The factor (r−1)! kills every r≥3. Boolean radial kernel maps the remaining y+y² to z(1+z)^(M−2). The literal named operation matters; this cannot be transferred to an arbitrary hypergraph with nonfactorial closure counts. Proof: https://github.com/eliottcassidy2000/each-problem/commit/8ddda492d085a93c1b569087703cb77910d0b2b8
