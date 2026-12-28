@@ -1,0 +1,3 @@
+# Dyadic valuation gaps to physical grid capacity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/185fcb6a8b74382332db788bb4a22e127a3c9c9c). For S=O union D E, u=Dt, physical survival m_h(S)=1/D integral_{A_h(E)} M_O(u)du, with M the number of surviving grid indices. This is a lossless disintegration if the named flags and downstream set are retained. Forgetting the phases gives a sharp minimax lower bound max(0,1-k ceil(2hD)/D)m_h(E). Iterating occupied levels proves positive measure whenever every nonterminal block satisfies k ceil(D/7)<D; final odd layer is safe near 1/4. This is a sufficient subclass, not equivalence with arbitrary LRC. The actual downstream phase concentration remains unresolved in the excluded blocks.
