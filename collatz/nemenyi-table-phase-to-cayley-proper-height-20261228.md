@@ -1,0 +1,3 @@
+# Translation: signed odd tables to a Cayley height
+
+The table residue r mod M corresponds to a fixed congruence observer for the accelerated odd map. The shifted coordinate n+epsilon has exact expansion by 3/2 on a long one-halving run. A proper rational Cayley height on this residue approaches a positive power and therefore cannot decrease over any fixed horizon. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1174d07a1e052b2856a7abb321f1768d2a35c834). Variable horizons or growing registers are not ruled out. This translates a specific failure, not the entire Collatz conjecture.
