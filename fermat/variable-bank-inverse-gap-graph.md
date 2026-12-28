@@ -1,0 +1,3 @@
+# Fixed word pair → variable offset-bank graph
+
+The two-word divisibility obstruction cannot be reused when offsets may change across checkpoints. Replace it with a finite inverse graph and keep the signed physical gap. A legal edge in the graph is realizable by picking a pair of words and solving the lower-rail unique dyadic residue. The upper rail follows by integer affine compatibility. Repeat a gap loop only finitely; then take its merge exit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/44ef57eb90cfa75074520b30bbf2e947bec2e9c5).
