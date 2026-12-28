@@ -1,0 +1,1 @@
+For p≡1mod4, r≡3mod4, 0<r<p, nine whole-factor ports in the residual split iff r|p+1 or r|p+4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/58b07d3e3afee95966fcbae3b09b6e61b72bbd4b).
