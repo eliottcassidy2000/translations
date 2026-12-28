@@ -1,0 +1,3 @@
+# From signed physical block to two modular addresses
+
+Exact halving counts (1,2) or (2,1) give inverse-affine labels mod9 and source labels mod16. Independent step signs yield six affine words but eight named step histories. Retain the ±1 history bit to recover the intermediate site; dropping it does not lose the root. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/517635e12efd95a4a75d75c5561d155266d68645).
