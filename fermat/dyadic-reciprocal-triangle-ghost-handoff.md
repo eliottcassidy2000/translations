@@ -1,0 +1,3 @@
+# Translation: dyadic reciprocal triangle
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/60213fc96ea260f2e5e344bf8b10aa148aeb570d). Primitive dyadic lengths -> pairwise shared odd factors -> one 2-adic scale v and odd L -> x²L bound from difference of reciprocal sides -> unique normalized triangle lengths (1/4,1/4,1/2). Negative Collatz Fermat rail -> r=2^j -> y=(1+3^r)/2 -> v2(y-1)=j+1 -> second run. The map is not a transfer to positive descent.
