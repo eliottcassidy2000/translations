@@ -1,0 +1,3 @@
+# Safe intervals → marked joint subset histogram
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/6c23a2611420c02e0f75e3e2206cb25800963b81). Common grid denominator 70,630,560. Each time cell supplies exact masks and an integer weight; m(R),m(Q),m(R∪14Q) are the three corresponding superset sums divided by the grid length. All masks and weights are retained, so the translation is exact for every subset of the bounded banks. It does not extend by a scalar modulus or cusp argument to arbitrary-height speeds.
