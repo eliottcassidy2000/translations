@@ -1,0 +1,2 @@
+# Paley packing coefficients → prime orbit congruences
+Translations fix the empty packing and constant-step Hamilton cycles. Prime multiplier orbits constrain fixed odd-block packing; at safe primes precisely two nonzero orbit modules remain. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d622489a95673e7ce9f920bf8ff9690fef58069f).
