@@ -1,0 +1,3 @@
+# Residue skeleton → physical lift requires extra phase
+
+[Proof and rational replay](https://github.com/eliottcassidy2000/each-problem/commit/256cbe228d41f5b72a0e9aae826759178c698c76). Descent records residue subsets at actual valuations, with speed budget sum of sizes. This translation is surjective and not injective. For odd b=3 mod14 and the even speed 2, rho=7(66b+d)/(12(36b+4)), d=5 or 19 depending on b mod28. Opposite-lift availability is 2(b−3)/(49b). The finite residue set alone does not determine these ratios or prove the conjectured lower bound.
