@@ -1,0 +1,3 @@
+# Translation: triangle packings → algebraic root edge
+
+A tournament's directed triangles determine a 3-uniform hypergraph; independent sets of its intersection graph are exactly disjoint triangle packings. The deletion ratio is a marked unmatched-site generating ratio. The uniform-degree/codegree limit sends its fixed jets to R=1−wR³ and the normalized log derivative to (1−R)/3. Preserves fixed-order log coefficients and the closest asymptotic zero edge; loses finite marked overlaps and does not imply real-rootedness or Hamilton extremality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d485b4778019d943967848a3e832877eb6a2e29).
