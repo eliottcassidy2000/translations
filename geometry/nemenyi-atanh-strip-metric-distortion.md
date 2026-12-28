@@ -1,0 +1,2 @@
+# Disk → strip metric
+Under ζ=atanh z, true hyperbolic line element is 2|dζ|/cos(2 Im ζ); best band distortion constants follow. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1aa74926cc479540fb24a48c80d2aaca53595833).
