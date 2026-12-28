@@ -1,0 +1,3 @@
+# Walsh supports to conditional orientation reads
+
+A fixed observation graph retains precisely the Walsh monomials whose edge supports lie inside it. Uniform labelled forest strata translate the full energy to an inclusion probability; a sampled wedge bounds this probability without guessing independence. The variance fraction is between the wedge fraction times the level-two energy fraction and the wedge fraction itself. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8a609d8f27e6efa6fe938a5f3b5940a7ece387e5); [source](https://github.com/eliottcassidy2000/math/commit/5726967785b8358c95b6552b6c9834ec04725d22).
