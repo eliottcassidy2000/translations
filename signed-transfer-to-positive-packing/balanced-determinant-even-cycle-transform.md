@@ -1,0 +1,3 @@
+# Endpoint signed transfer → determinant numerator and even-cycle packs
+
+[Source S23b](https://github.com/eliottcassidy2000/math/commit/a3265ed8f3f9011aec42759f64570272570bee28); [exact translation](https://github.com/eliottcassidy2000/each-problem/commit/7841e91f4610efba835ddf130d4e1dcf1e3dc4c1). For h roots k inward, multiply rooted matrix determinants D_a, multiply ∏(1−cx)^k, and divide by D(X)^(h−k)D(−X)^k in the squarefree ring. When h=2k, the inverse denominator enumerates disjoint even cycles with weight2k. Full-support extraction recovers the signed endpoint transfer. Named complementary supports in the numerator remain compulsory; replacing its determinants by scalar eigenvalue data loses the exact read.
