@@ -1,0 +1,2 @@
+# Singer affine coordinates to flag orbits
+Use trace-zero line F_(q³), Frobenius eigenvalue λ over F_q, λ³=1. Keep exactly the eigenlines with trace zero. A fixed point or triplet becomes a flag orbit of size m or 3m under C_m⋊C3. At q2 the 21 flags form a torsor, but no element has order21; a physical variable word (S^6R)^3 visits each. [Proof, exact finite bank and 32×32 count chart](https://github.com/eliottcassidy2000/each-problem/commit/e259dc31bd0871958e911f21fe927cb8e4902f1a).
