@@ -1,0 +1,2 @@
+# From rational Lefschetz trace to integral module
+Keep fixed-subgraph components and cycles after subdividing inversions. This upgrades plus/minus trace to a three-piece lattice decomposition and exact 2-primary saturation defect; not reversible from b^- alone. [Source](https://github.com/eliottcassidy2000/math/commit/0003e9c11267c355b6e86ad34d517f3671caa0e1), [proof and census](https://github.com/eliottcassidy2000/each-problem/blob/70ce5bb6dd0bfdbbc52b99463a817bac882f0e33/tournaments/erdos-named-02549-klein-s6-integral-converse-module.md).
