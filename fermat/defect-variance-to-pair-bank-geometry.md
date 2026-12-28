@@ -1,0 +1,3 @@
+# Variance-to-bank geometry translation
+
+Selected unordered pair supports contract into consecutive path runs. Odd orientation signs cancel within each run; symmetric defects interact via 2θ−1. The exact forest weights translate a variance objective into a matching optimum beyond the square-root transition θ*. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d364b76fe4976c3a30c926526294ee996955fd07).
