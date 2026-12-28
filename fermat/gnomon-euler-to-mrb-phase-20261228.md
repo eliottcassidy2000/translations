@@ -1,0 +1,2 @@
+# Gnomon → signed register → phase split
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/8145845f6f91bcc812dd1e0531c0fd375b58a5dc). Euler sieve: actual odd integers, distinct prime divisor indicator, truncated binomial charge; variance forces growing depth. MRB: formal cosh-fixed point, paired cosine branch, Lagrange coefficient = normalized even random-sign moment. Translation concerns retaining signed coefficients, not equivalence of number-theoretic questions.
