@@ -1,0 +1,3 @@
+# Strict runner feasibility → finite rational relation zero-locus
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a7d88eb4f754144173e2948de5f966fbeac9cb91). At each rational subtorus compute the integral of a nonnegative interior bump. If zero, the entire subtorus is a zero-mass carrier; if positive, any child circle with no extra relation on a sufficiently fine finite Fourier support has a positive uniform lower bound. Other circles land in finitely many proper rational subtori. Strict rank descent terminates. This is exact for rational δ and positive measure, not for equality-only witnesses.
