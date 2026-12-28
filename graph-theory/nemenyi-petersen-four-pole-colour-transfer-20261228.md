@@ -1,0 +1,3 @@
+# Dot product to typed boundary transfer
+
+The adjacent-deletion Petersen four-pole has equal colours in each named pair and exactly two colourings per pair of end colours. Opposite equal/unequal matching is the physical uncolourability obstruction. [Proof and enumeration](https://github.com/eliottcassidy2000/each-problem/commit/f3f16888fba0aedcff1e51d682f72afbf893a2ef). Joining identical four-poles in a ring instead yields 6^r colourings. No prime factorization analogue follows.
