@@ -1,0 +1,2 @@
+# Physical septimal speed bank → two-lane reflected digit measure
+At lower phase y=14t, the running digit-sum parity selects whether d or 6−d is read. Reject 0 for one lane, 6 for the other. Normalized cylinder mass is exactly L_j/(2·6^j). For rational safe-set boundaries, remainder and parity yield a rational CDF; for all deeper finite phases the error on a union of b intervals is ≤2b·6^−j. This proves a positive bounded-Q subfamily, not arbitrary LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f0b29ad20db5f0bf2bcb1e29a4084f87d2ec37d3).
