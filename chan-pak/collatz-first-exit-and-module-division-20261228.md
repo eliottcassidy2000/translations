@@ -1,0 +1,5 @@
+# Collatz ↔ Hamilton-count first exit
+
+[Exact theorem and replay](https://github.com/eliottcassidy2000/each-problem/blob/0061ca6a0734690445bd43ea9b1c3c14899d32a7/chan-pak/nemenyi-collatz-first-exit-and-triangle-division-threshold-20261228.md). h=2u+1 conjugates ordinary Collatz to multiplication by three and halving (h+1)/2, bijectively on positive u. Inverse-closure of the actual count set is not preserved by a scalar conjugacy. The two forbidden counts have explicitly attained admissible parents 13 and41. Therefore Collatz and the two closure properties imply Chan–Pak. The sharp first failure of the triangle-to-pair division gadget costs 99 paths.
+
+[Consecutive-factor height](https://github.com/eliottcassidy2000/each-problem/blob/27dbbf38386e97703da8f85751dbcd269f7016c1/exponential-factorial-equations/nemenyi-triangular-factorial-smooth-multiples-height-audit-20261228.md) is the parallel: a formal factor map is valid only after the needed global orientation and local caps are checked.
