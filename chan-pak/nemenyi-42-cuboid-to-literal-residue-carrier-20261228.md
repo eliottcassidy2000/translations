@@ -1,0 +1,3 @@
+# CRT cuboid to ordered joins
+
+The archived mod42 cuboid lifts to all powers of 2,3,7 using Hamilton count seeds 3,5,11,13,17,77. The unit generators and two valuation generators realize every odd residue by ordered join, with infinitely many lifts. [Proof and masks](https://github.com/eliottcassidy2000/each-problem/commit/8dd8f372e1a05a61a4306b2fe1ec5c9ab687fbfc). This is a congruential construction, not literal realization of every positive odd integer.
