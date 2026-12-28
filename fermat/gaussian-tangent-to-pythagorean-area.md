@@ -1,0 +1,2 @@
+# Gaussian factor ownership → signed 2-adic tangent → triangle area
+A primitive norm point of M²+1, M=2^K, has even x, odd y. Translate to legs 2xy and |x²-y²|; area valuation equals v2(x). Prime-power ownership from gcd(N,x±My) classifies conjugation masks; switching factor i has tangent valuation 1+v2(b_i)+v2(e_i). The first active parity layer hits exactly half of the primitive representations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ac784865fd091b7085b34b22067b1a4bb9e6d4bf). This equivalence is not a proof of the Fermat cutoff.
