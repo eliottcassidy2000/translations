@@ -1,0 +1,3 @@
+# Signed transfer versus Cayley geometry
+
+Translate a marked signed subset convolution to two path-support registers of a Cayley tournament, then use subset DP over 19 free vertices. Left-transitivity identifies rows, not distinct addressed ports. A pair-reversing anti-automorphism negates the off-diagonal, whereas an ordinary translation cannot. Exact nonzero residues provide a falsification of scalar transfer without estimating Hamilton counts. [Source](https://github.com/eliottcassidy2000/each-problem/commit/e837942d6fe61b496a5b31ec845af755d69ff8b0).
