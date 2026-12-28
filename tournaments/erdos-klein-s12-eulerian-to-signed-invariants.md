@@ -1,0 +1,3 @@
+# Eulerian fixed graphs → signed invariant character
+
+[Exact formula and proof](https://github.com/eliottcassidy2000/each-problem/commit/690a3971a21e3f055bdc173f8cde6e8edf192458). For each permutation cycle partition compute E, r, and whether all parts have equal 2-adic valuation. The fourth Burnside sum selects precisely uniform-valuation partitions with weight 2^(E−r)/z_lambda; it counts the unsigned graph classes satisfying both Eulerian parity and orientation-even stabilizer. This character averaging is not an objectwise bijection to tournaments. The named edge-orbit bits yield the full boundary; the three-number partition register only evaluates the signed orbit trace. The source's LRC modular-cusp analogy remains unproved.
