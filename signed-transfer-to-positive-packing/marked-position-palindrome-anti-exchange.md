@@ -1,0 +1,3 @@
+# Marked transfer ↔ augmented arc position distribution
+
+Unsigned port P_ab(z) counts Hamilton paths by the position of a→b, adding the arc when missing. A pair anti-exchange transports complementing supports, so P is reciprocal and the signed evaluation cancels. Ordinary vertex transitivity alone does not give that palindrome. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aa2279228fa9d2a9fda5b34071250e2d3156c5de).
