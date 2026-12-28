@@ -1,0 +1,2 @@
+# Prime rapidity → physical Hamilton height residue density
+Ordered joins realize 3^a5^b and the count in odd residue c mod 2^k is (log X)^2/(2^k log3 log5)+O(log X+1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aaaddf71eb1e2ed576ef56558eda4d23f553e01c). Growing residue coverage still leaves density zero.
