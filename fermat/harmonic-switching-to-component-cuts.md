@@ -1,0 +1,3 @@
+# Harmonic switching → physical component cuts
+
+The exact dictionary is root-fixed cut potential ↔ vector in (Z/g)^(n−2), surviving edge reads ↔ connected components, residual degree constraint ↔ a weighted equation in component sizes. The failure cut is either a 3-component partition or a bipartition with shore size divisible by some prime of g. On a cubic core the second failure bounds every subdivided arm's length. The resulting sharp fault-tolerance formula is proved [here](https://github.com/eliottcassidy2000/each-problem/commit/39c697afba4a7bb0c4f3dcad609a4fe16b30e337), not inferred from a rank-only reader or a field cardinality.
