@@ -1,0 +1,1 @@
+Second labelled symmetry probability A+B+5C, unlabelled 3A+5B+21C−6A², where A,B,C are single-triple, pentagon, independent-double witness intensities. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d68ded0631105b1909b27939e69d6e62ab43bb3).
