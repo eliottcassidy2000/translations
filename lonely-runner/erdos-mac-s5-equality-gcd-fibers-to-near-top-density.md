@@ -1,0 +1,3 @@
+# Equality witnesses to near-top measure
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/93ba38c2530383c2b9ff5773aef6cef6586de7ca). For finite positive integer speeds at rational h<1/2, enumerate opposite-sign gcd contact fibers and filter by all other runners. If global height is h this exactly recovers the witness set. Each point has one-sided slopes max active increasing/decreasing speed; the measure at h-epsilon is epsilon times the sum of reciprocal slopes for sufficiently small epsilon. Reflection pairs exchange slopes. The carrier preserves named physical witnesses; existence at the exact threshold and positive measure are not equivalent. No uniform linear neighborhood or arbitrary height bound follows.
