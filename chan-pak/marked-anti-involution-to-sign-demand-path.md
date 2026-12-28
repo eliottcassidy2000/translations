@@ -1,0 +1,2 @@
+# Marked grid symmetry → binary sign demands
+Retain an anti-involution and pair order. Each adjacent pair contact belongs to one endpoint, yielding a demand path, with final center demand. Count compatible completions exactly and distinguish from class-level GS/H ratios. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8c0ccf1891803bf8309e0ba6bfccdcded57e6586).
