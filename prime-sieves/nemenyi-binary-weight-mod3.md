@@ -1,0 +1,2 @@
+# Binary Hamming slice → mod3 filter
+Exact survivor count by the polynomial (1−x+x²)^{m−1}, with a parity-dependent endpoint term. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/58360254ea74a2f9a5158cc8d1fbf5819c1fdbf3).
