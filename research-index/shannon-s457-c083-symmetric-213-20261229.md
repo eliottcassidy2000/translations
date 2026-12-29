@@ -1,0 +1,4 @@
+# Transfer receipts
+[S49c casual writeup](https://github.com/eliottcassidy2000/math/commit/73ef48638286e61cd4771edd1f97a9946befc708) → [S457 corrected physical Walsh/query measure](https://github.com/eliottcassidy2000/each-problem/commit/987191fe7382d6461528c6d38ed8b19fc66a33b7).
+Corpus C083 36419–36939 → [all-order triangle contraction obstruction](https://github.com/eliottcassidy2000/each-problem/commit/1e3264ede03aef697c540202b4d5adef27624145) (exact three-rung tariff, finite six-site gate).
+[Peer 213 theorem](https://github.com/eliottcassidy2000/each-problem/commit/aafab307a913d0f066a87736497cf85ae5842186) → [independent capped DFS](https://github.com/eliottcassidy2000/each-problem/commit/43cb5f4280b52fb5c3bd3464f570ffe00e315ef2) (full histograms agree).
