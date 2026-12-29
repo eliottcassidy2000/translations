@@ -1,0 +1,3 @@
+# AP runner clearance → coprime Farey tent mixture
+
+[Proof and 92,380 exact checks](https://github.com/eliottcassidy2000/each-problem/blob/627104795c46adfd07d29647d8f70fb4c7c6dd0e/lonely-runner/erdos-named-02643-mac-mini-s38-farey-clearance-tail-boundary-layer.md). Map t to its neighboring denominator pair b,d; the physical minimum is min(bt−a,c−dt), and Haar sampling gives pair weight 1/(bd). The resulting mixture gives the full clearance distribution and its quantitative continuum limit. At 1/n the set is exactly the units, measure zero; the microscopic shell retains φ(n)/n and a conditional log denominator read, which the continuum limit forgets. This carrier depends on the full consecutive speed set.
