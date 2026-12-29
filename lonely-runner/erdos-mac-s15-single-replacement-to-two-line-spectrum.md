@@ -1,0 +1,3 @@
+# One-replacement LRC ↔ marked affine branch intersections
+
+[Exact proof and finite bank](https://github.com/eliottcassidy2000/each-problem/blob/c938738672e8741248001f175af5df7d831c40f2/lonely-runner/erdos-named-02594-mac-mini-s15-one-replacement-covering-spectrum.md). Missing speed d, covering added L, primitive base t0=a/d if d>=7. At t0, each side has a specific largest adverse slope. The L tent starts at zero and is bounded by L|t-t0|, so max of the minimum is L/(d(L+k_d)) inside the winning marked interval. For d<=6, preserve {Lt0} instead and use the two directional intersections; a finite threshold handles small L. No loss in this restricted class, not applicable with arbitrary interdependent multiple replacements.
