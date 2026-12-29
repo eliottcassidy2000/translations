@@ -1,0 +1,3 @@
+# TT boundary span → grounded graph
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/94fb35fdf8a35a71ad86cdba844759a5f9c7e9fe). Fix a spanning star and quotient transitive root triangles. Named arcs O→I are remaining generators; every TT becomes zero, a ground, or pair equality on the line graph. This preserves integral H1 and rank-criticality of any nonroot TT; it does not preserve higher path homology by itself.
