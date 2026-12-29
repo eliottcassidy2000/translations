@@ -1,0 +1,3 @@
+# An exact rational endpoint compiler for two replacements
+
+Normalize z=(n²−n+1)t; a speed v is safe on [(Dk+n)/v,(D(k+1)−n)/v]. A retained core becomes a closed rational interval bank. After one exact clipping, the other speed hits [L,R] iff ceil((cL+n)/D)−1<=floor((cR−n)/D). Combined with duty and tooth width caps this translates strict beaters to a finite exact decision with no externally chosen height cutoff. Endpoints count; discarding them would confuse a tie and strict improvement. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/dc1edbb0dfd4456a3e4d2df490ca39ff51980d38/lonely-runner/erdos-named-02657-mac-mini-s52-two-hole-all-height-exclusion.md).
