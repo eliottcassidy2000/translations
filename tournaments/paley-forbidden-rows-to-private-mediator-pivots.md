@@ -1,0 +1,2 @@
+# Forbidden-row kernel → mediator inequality
+The Paley order p=4h+3 gives h+1 possible splits of each illegal shortcut and h common inneighbors of two distinct endpoints. A private column follows by pigeonhole. For low homology under deletion the empty mediator/apex rectangle is bounded by |M||T|≤p from SS^T=pI−J. The first proof survives all coefficient fields, the second gives an integral chain contraction criterion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9334ef30fa1af0a958f463b5d7e625e55aaf346d).
