@@ -1,0 +1,2 @@
+# Translate a finite modular danger cover into signed mixed Bernoulli sums
+The danger indicator at integer radius k mod D equals (2k−1)/D plus the difference of two sawtooths centered at half-integer interval ends. Expanding the product of safe indicators gives exact shifted mixed sums and an integer elementary-symmetric bank. For D13,k2 the beater has exactly four safe residues. This is neither the unshifted cotangent product nor a proof of the global maximum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/57b1289c85dc1900863b0f42d78ad11ba6b81988).
