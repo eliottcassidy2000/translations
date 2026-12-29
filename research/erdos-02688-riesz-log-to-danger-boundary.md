@@ -1,0 +1,2 @@
+# Translation limit: log spectral power versus log danger multiplicity
+The product log adds for the clean polynomial. Deleting one corner creates a parity-dependent near-zero floor; this calculation does not transfer to the count of covered runner arcs. Two anchored homometric supports, even with identical full spectral log, have different physical maxima and opposite coverage states at height 1/5. An actual marked phase or higher interaction observer is needed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c15bed3cdebf929838d50b02eff34b20047b810c).
