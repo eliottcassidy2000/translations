@@ -1,0 +1,3 @@
+# Translation of HYP-3787
+
+Single comb Fourier sampling becomes periodic primitive error, and pair Fourier sampling becomes an exact gcd-reduced B2 difference. The first-moment cover bound is strengthened by retaining a spanning tree of named pair intersections. The historic one-patch tariff cannot be reused unchanged with multiple patches. Seven patches with a high-gcd spanning tree are excluded all-height; arbitrary affine near-resonances remain open. [Canonical transfer](https://github.com/eliottcassidy2000/each-problem/commit/253a9e2d721792a613792307f28635a5a5061c04).
