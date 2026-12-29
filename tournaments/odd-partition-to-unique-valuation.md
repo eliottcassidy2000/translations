@@ -1,0 +1,3 @@
+# Odd partitions to the first binary bit
+
+Retain the gcd penalty of every pair of cycle lengths when mapping Burnside partitions to 2-adic weights. Repetition of nonunit cycle lengths costs more than the multiplicity factorial saves. Odd cycle count forces a unique minimum and rules out within-sector cancellation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cd6a8ede41e96136858e0e0cacac1496e75055e0).
