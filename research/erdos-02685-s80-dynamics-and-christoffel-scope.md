@@ -1,0 +1,3 @@
+# Translation of HYP-3796
+
+The cited generalized Blaschke dynamics has degree-one circle maps in its stated regimes; a runner multiplier has degree v, so no Herman theorem applies directly. Nearest projections yield an actual discontinuous degree-one monotone lift and robust false fixed sweeps. The Christoffel function of m atoms returns atom weights at degree m−1 and vanishes off support at degree m, rather than directly measuring empty-arc distance. [Canonical transfer](https://github.com/eliottcassidy2000/each-problem/commit/b14e30e000b976ab6c2eefaf78b505576679c5a8).
