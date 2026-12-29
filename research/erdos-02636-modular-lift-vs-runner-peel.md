@@ -1,0 +1,3 @@
+# Modular coset action ↔ local ramification; not runner Euler peel
+
+[Exact computation](https://github.com/eliottcassidy2000/each-problem/blob/1cdd7c5354dbad766ae4d9a451f14062341f5774/lonely-runner/erdos-named-02636-klein-s58-dyadic-modular-monodromy.md). Local compactified modular-cover ramification indices coincide with cycle lengths of each stabilizer generator on the projective residue fiber. This retains the individual points and gives the total ramification by degree minus cycle count. The physical runner doubling map instead has two unramified lifts; adding odd speeds can give negative Euler defects (e.g. even speed 2 and an odd prime q at tiny threshold). Without another bridge the two exact constructions are not interchangeable.
