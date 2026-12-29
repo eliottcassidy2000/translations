@@ -1,0 +1,3 @@
+# Regular skew conference defect → square-cofactor constraint
+
+Map the symmetric defect K to its paired eigenvalue polynomial Q and retain the constant null line. The skew matrix restricted to that complement has determinant n^((n-1)/2-q) product(n+4 lambda_i); division by n gives a principal cofactor which must be an integer square. This arithmetic read excludes the next admissible norm rung but loses the original arc geometry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1fc50e1ec65af4c3efb2ba2773e33938b52eba2).
