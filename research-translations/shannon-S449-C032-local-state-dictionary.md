@@ -1,0 +1,3 @@
+# Local-state dictionary
+
+[Independent-fiber H2](https://github.com/eliottcassidy2000/each-problem/commit/bd5db12f170118be1270d53a3330a873d8e2b673): repeated endpoints -> V⊗I⊗I relative register -> coordinatewise product of augmentation kernels -> three signed relations -> Z/2 at three two-point fibers. Regular homology vanishes, distinct H2 need not. [Prime toggle degree](https://github.com/eliottcassidy2000/each-problem/commit/ef0f107e9538ff076159f2de6ebb6c6586169ded): punctured-plane equivalence fibers -> scalar support bound -> exact ANF degree; single prime state versus finite field macro have different costs. Both are named state constraints, not interchangeable arithmetic realizations.
