@@ -1,0 +1,3 @@
+# Dedekind special values ↔ cyclotomic congruences
+
+[Exact derivation](https://github.com/eliottcassidy2000/each-problem/blob/db3facec0a16731bdf0e5a214ca99d4092a5022d/lonely-runner/erdos-named-02634-klein-s56-hexagonal-dedekind-rigidity.md). For a unit h modulo D the three special values 0 and ±(D−1)/(12D) correspond bijectively in type to Φ4(h)=0, Φ3(h)=0, Φ6(h)=0. The integer congruence 12D s(h,D)≡h+h^-1 is the forward map; inversion symmetry and the three-lane sawtooth square yield the reverse implication. This is a translation of a predicate, not a bijection on root addresses. CRT root multiplicity is independent of the scalar and the physically marked runner velocities remain unobserved.
