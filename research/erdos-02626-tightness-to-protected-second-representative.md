@@ -1,0 +1,3 @@
+# Tightness translated into two protected inverse representatives
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5757f9f6793ba1725ff11df708fd2ba697e0bac6). When h=N−r fails at threshold 1/N but its double clears, the negative inverse d<2r. It cannot lie in [r,2r−1] by hypothesis. Then d<r and h+d is an actual retained odd port, forcing the contradiction. Joint parity protects both inverse representatives even with many punctures. For fixed punctured core safe intervals, a replacing speed must place every interval inside a single bad interval; this gives the exact finite classifier and height ≤m².
