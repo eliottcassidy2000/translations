@@ -1,0 +1,2 @@
+# From labeled periodic edge walk to quotient mixing
+The odd core denominator conjecture fails at 8, exact N/gcd(N,2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b20f11e80a846143d66865e12242d6786755b434). The complement signed sector controls high negative modes and yields cutoff (3/8)N log n in literal nonlazy steps. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b08919dd171854768bd7efb15d597af6d425d0dd).
