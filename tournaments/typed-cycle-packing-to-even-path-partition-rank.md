@@ -1,0 +1,1 @@
+A packing type projects to degree 2k Walsh support indexed by even path components. Choose the cycle length one more than every path length; the site count gives a triangular minor with diagonal 2^(-2k). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d3d405feb2e57b0d6d19a18b2185d96959fd1d9a).
