@@ -1,0 +1,2 @@
+# Rational peak to paired residue interval
+[Transfer 366](https://github.com/eliottcassidy2000/each-problem/blob/f8340121b44d33bae703af11ecd2a5f95c4a2020/lonely-runner/erdos-named-02648-mac-mini-s43-shifted-block-exact-phase-law.md). For blocks, positive rational peaks have q>m+d in the small-shift regime; count S union −S and its complement to get the sharp ceiling. In the large-shift regime common integer lifts give the entire h>1/4 safe measure. This supplies an exact special family but not a classification of all covering sets.
