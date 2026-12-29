@@ -1,0 +1,3 @@
+# Relative odd homology → stacked raw boundary inclusion rank
+
+To read H4(child)→H4(parent), stack the forbidden degree-five parent boundary constraints, the degree-four child full-boundary constraints, and the common degree-four output (parent boundary plus embedded child chain). Rank minus the child raw boundary rank and parent degree-five raw boundary rank equals the inclusion rank. In the prime eight-site apex example this is 1028−246−780=2, giving relative H5=4 by LES. Over Q and F2 exactly. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/55a7db72b9493657c713ca4f3c136fe8e230b6cb); [S52](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6).
