@@ -1,0 +1,3 @@
+# Translation of HYP-3795
+
+Integer dilation is a circle endomorphism; unit dilation is a finite group action. The safe-box projection preserves gcd strata. The orbit count becomes a ratio-indexed covariance identity and yields a quantitative generic prime-residue witness bound, including sampling distinct folded classes. It remains different from a worst-case modular cover proof. [Canonical transfer](https://github.com/eliottcassidy2000/each-problem/commit/9bb735fa11a2adcf1f529a1a854ab7b8f92b08d6).
