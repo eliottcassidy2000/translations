@@ -1,0 +1,3 @@
+# Odd-cycle certificate → distinct-site factor product
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/56aec8af3f54336c87a80455491ec7084223ca82/lonely-runner/erdos-named-02642-mac-mini-s37-four-root-gap-and-unit-collapse.md). Signless cycle positivity describes one doublet; using shorter chord pairs gives the exact four-site minimum and all equality shapes. Superincreasing odd doubled steps ensure larger product factors never collide as residues. The output is a residue convolution matrix with one hidden near-zero mode while its augmentation Smith type remains trivial. This does not transfer to the physical runner measure or a proof of LRC.
