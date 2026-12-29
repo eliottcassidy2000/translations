@@ -1,0 +1,4 @@
+# Transfer receipts
+[S50 archive](https://github.com/eliottcassidy2000/math/commit/9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df) → [S458 star-row dependence and rank drop](https://github.com/eliottcassidy2000/each-problem/commit/4a7d3a1830e221e000ff04707b71d7e49a6b7aba).
+Corpus C020 7108–7658 → [composite Ferrers defect](https://github.com/eliottcassidy2000/each-problem/commit/5ddd2ee1951a2cecdede0170536d7c3f45863f38), 199 exact moduli.
+[Peer p5 padding](https://github.com/eliottcassidy2000/each-problem/commit/375bb28bfa4dca5337702aaa0b01548ad9fc6124) → [arbitrary fixed p≥5 compiler](https://github.com/eliottcassidy2000/each-problem/commit/b4287f199b50828e74e62c58cc6d0218e40019c4), elementary sublinear clock, valuation rungs checked. Global open problems separate.
