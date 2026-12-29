@@ -1,0 +1,1 @@
+Translate H multiplicativity over ordered SCCs into B_h(n)=sum binom(n,s)a_(s,d)B_(h/d)(n-s), and add the singleton-first term for all tournaments. The finite strong core fence establishes completeness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2acd742dd688d8fe0f117ae8e10296ce160805eb).
