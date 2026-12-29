@@ -1,0 +1,3 @@
+# Marked relative deck → projective syzygy quotient
+
+The direct sum of relative connecting kernels is A⊗k[G/K], not one selected relative group with a fictitious full G-action. In the Paley7 ramified case W is projective, A=Ω⁵ triv so Q=W/A is stably Ω⁴ triv=χ². Restriction to K counts projective twists exactly; cyclic norm detects the loss under unmarking. [S54](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753); [proof](https://github.com/eliottcassidy2000/each-problem/commit/316677e02dbb16d8eea5c08472df61a9a0bc9a79).
