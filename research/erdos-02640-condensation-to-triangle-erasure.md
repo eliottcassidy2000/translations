@@ -1,0 +1,3 @@
+# Strong-component condensation → observed face connectivity
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/bd6377d6cf609ce0618de1ebf5622c2d398311db/tournaments/score-classes/erdos-named-02640-mac-mini-s35-triangle-erasure-connectivity.md). Translate directed orientation to unordered positive cyclic-triangle marks: connected components on the physical vertex labels equal the strong components, but their order and internal orientation are lost. After s physical deletions and r arbitrary surviving mark erasures, s+r<κ(T) guarantees the same one-component conclusion for a strong parent. The construction shows the threshold is sharp in terms of κ alone. This is not the regular GLMY path H1 inclusion map or an LRC descent.
