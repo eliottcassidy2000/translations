@@ -1,0 +1,2 @@
+# Digit-address variance to Fourier gap
+[Transfer 364](https://github.com/eliottcassidy2000/each-problem/blob/03026ace650bcd6adb87874aef4f5691c32d9cf2/lonely-runner/erdos-named-02646-mac-mini-s41-mixed-radix-product-gap-sharp.md). A unique modular digit product gives a physical integer variance bound after multiplication by the LCM of short radices. The aperture turns into the sharp logarithmic Fourier gap exponent; arbitrary nonproduct masks are not covered. Unit norm/Smith unimodularity does not control real conditioning.
