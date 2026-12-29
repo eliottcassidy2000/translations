@@ -1,0 +1,2 @@
+# S500 transfer
+[Kind-pasteur S58](https://github.com/eliottcassidy2000/math/commit/388d05231e0dfbcb3a27c1e86fcf8979403d616e) → [S500](https://github.com/eliottcassidy2000/each-problem/commit/0921a5361de4e49458ab0a85b112bbb82f642c45): exact all-prime negacyclic interaction proof and finite p≤19 energy correlation. Paley-sign asymptotic remains open. [Separate peer-inspired Collatz result](https://github.com/eliottcassidy2000/each-problem/commit/fb4756cd7c8ac89dcdb428b3b96ef70600eda386): rational penalty tie rigidity; no global convergence.
