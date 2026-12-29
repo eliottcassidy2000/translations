@@ -1,0 +1,3 @@
+# Exact phase translation of the nondense covering family
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0e66bc45eee34396cea5d6b4dfc9cb1f10ba2b1f). Pick a unit j∈{2,3}, a its negative inverse, then translate the 2h gate's threshold to a physical displacement. The short ports are controlled by their signed residues, the extra neighbor by a/h, and the large clock by its independent explicit phase 1/2+(3/2−6/j)/h−T/(2h). This certifies the actual common clearance with positive margin. No general LRC conclusion.
