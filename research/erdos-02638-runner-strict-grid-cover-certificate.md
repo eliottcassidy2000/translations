@@ -1,0 +1,3 @@
+# Bounded runner upper threshold ↔ positive hitting-set feasibility
+
+[Exact proof and code](https://github.com/eliottcassidy2000/each-problem/blob/220b2cb021283263f50803048194a8f68eaf59ab/lonely-runner/erdos-named-02638-klein-s60-exact-covering-branch-proof.md). For speed cap V, any lower-envelope maximum is at a rational denominator ≤2V. For a strict threshold u/v the row of speeds unsafe at each such phase must be hit. Add coverage and nonmultiple rows. Thus true bounded feasibility is exactly a hitting-set problem, with integer branch rules and no solver rounding. The equivalence does not make the unbounded family finite; a separate height bound remains necessary.
