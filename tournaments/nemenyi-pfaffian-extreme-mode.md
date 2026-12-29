@@ -1,0 +1,2 @@
+# Shift eigenvalue vs literal pairing
+Minimum quotient eigenvalue is −1+2floor(n/2)/N, multiplicity one. The actual integer eigenfunction is full sign product times Pfaffian (dummy for odd order). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/96dedbfbf075e795cef270942edd905ccdad239a). [Skip threshold](https://github.com/eliottcassidy2000/each-problem/commit/959c1e07e158fc99ab8dabfb6bc3b5a09b52f87f). Regular odd score row sums force its value divisible by n, not a corresponding property of Hamilton count.
