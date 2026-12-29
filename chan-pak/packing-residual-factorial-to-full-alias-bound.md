@@ -1,0 +1,3 @@
+# Translation: packing profile → residual factorial → analytic remainder
+
+A pack with q cycles and total weight h has 2h+q occupied sites. Normalize by (n)_(2h), preserving residual (n−2h)_q. The resulting profile majorant is [z^h](1+B(z))^(n−2h), B(z)=sum_{j>=1}2z^j/(2j+1). At z=1/2 this bounds the alias denominator sum uniformly in all h. On |t|<=1/(2sqrt n), aliases omitted at |j|>=J have normalized cumulant error O(J^-1 2^k 2^(-n/2)n^(-(n+1)/2)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/76b7826103ced3d7c8a63b4ee810db39864da021). No transfer to full Hamilton count evaluation at t=1 is claimed.
