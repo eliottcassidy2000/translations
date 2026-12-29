@@ -1,0 +1,2 @@
+# LRC height-bounded set cover and parity lift
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/1c4127c4bba7f88c591fef2d2397a11ba5b3b44e/lonely-runner/erdos-named-02615-klein-s37-exact-height-transition-certificate.md). Exact finite rational set-cover row bank at fixed height, with strictness retained. A separate all-height family 2[1,n−2] plus any odd w has clearance exactly 1/(n−1), n≥5; adding half a turn fixes the even speeds and exchanges the odd lifts. Covering iff greatest odd u≤n divides w. The finite certificate does not control the unbounded extremum.
