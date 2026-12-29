@@ -1,0 +1,3 @@
+# Closed safe component -> strict integer tooth -> finite anchor relaxation
+
+A speed W kills [a/b,c/d] exactly when an integer j lies strictly between Wc/d−h and Wa/b+h. This gives a finite arithmetic bank for each positive-width component; intersect across components. At a local maximum of a triangular-wave lower envelope the active slopes oppose, so reduced denominator ≤2B. Keep the full set of speeds allowed by the smallest feasible active residue at that anchor to get a conservative universal interval; testing its tooth overlap yields the exact 2224 conditional tail. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e033e3a37dd402e872149a3dcf7bc08752d31782).
