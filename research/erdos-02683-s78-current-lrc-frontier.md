@@ -1,0 +1,3 @@
+# Translation of HYP-3794, current status
+
+The historical finite-checking horizon needs updating: the primary 2026 preprints claim cases through 15 total runners; later 16 and conditional 17 claims are reported but their DOI records were not accessible in this pass. Distinguish verified publication scope from a full certificate audit. The ordinary LRC threshold and the stronger covering-min margin are different objectives. A composite-denominator shift gate gives an inexpensive conditional pruning rule. [Audit and proof](https://github.com/eliottcassidy2000/each-problem/commit/6a6aed17053a3d834dc71b4b98c902b26b48321e).
