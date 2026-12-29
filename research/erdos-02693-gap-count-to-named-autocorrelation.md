@@ -1,0 +1,3 @@
+# From one missing point to exact cyclic autocorrelation
+
+For positive lag d within [1,m], the full interval has m+1−d ordered pairs; deleting h removes exactly 1[d<=h]+1[d<=m−h]. Squaring and summing gives a quadratic energy deficit. At the even central pair, the lag r and r+1 counts interchange, preserving all unlabelled moments. The archived zero local log-concavity defect sometimes simply means sparse support has no positive three-term window. This is not a converse to the three-distance theorem. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/6fe54b54d6665dc020516aecee8b5325dea8fce6).
