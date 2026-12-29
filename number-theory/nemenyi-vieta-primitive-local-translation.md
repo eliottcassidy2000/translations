@@ -1,0 +1,2 @@
+# Additive to multiplicative and local to global
+For r=4a−n,N=na, (rb−N)(rc−N)=N² gives a bijective marked divisor chart. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1b46a0e3b22cea2b3a35083b010a5d1d2e1914aa). The r=3 negative character deck is a product over split primes [proof](https://github.com/eliottcassidy2000/each-problem/commit/633e729576e5f515488138caf3cf995b70925cd3). Cuboid zero residue is not a square certificate at all deeper powers [proof](https://github.com/eliottcassidy2000/each-problem/commit/f3c99d0c6fc313b584f4ff16cba2595ed16f65b4).
