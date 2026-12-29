@@ -1,0 +1,3 @@
+# Exact one-outlier radius-one chart translation
+
+The entire modular requirement for a core [1,n−1] minus i converts to its missing divisor q list and at most one absent inverse-sign class per D. Replace each by its congruence on the named outlier. This is an equivalence for the full finite composite-inclusive band, not for true maximin; infinitely many bounded band witnesses fail the physical requirement by a nearby rational perturbation. [Canonical proof](https://github.com/eliottcassidy2000/each-problem/blob/cdc30494014bc355ca38094d3311a7d225c621b0/lonely-runner/erdos-named-02659-mac-mini-s54-radius-one-band-exact-one-hole-classification.md).
