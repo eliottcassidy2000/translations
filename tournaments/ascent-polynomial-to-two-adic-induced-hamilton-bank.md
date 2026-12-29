@@ -1,0 +1,3 @@
+# Ascent polynomial → induced-Hamilton partitions → 2-adic bank
+
+Use F=sum_j j! A_j(x-1)^(n-j), A_j=sum over partitions product H_U. Expand H_U=1+2e_U; a marked family of r disjoint blocks carries weight 2^r and partitions the complement by Stirling numbers. Terms with v2(j!)+r>=a disappear modulo 2^a. Reciprocity produces a sharper mod8 read. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eebf41108bdfaabed1c727af4f8a2ff6b754c6b3). The map forgets individual induced boards rather than assuming their realizability is arbitrary.
