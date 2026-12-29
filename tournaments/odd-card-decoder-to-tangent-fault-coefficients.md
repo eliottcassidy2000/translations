@@ -1,0 +1,1 @@
+Translate the through-root cycle clique to squarefree card perturbations: the even-panel square-root decoder differentiates to tanh of the odd-cycle support polynomial. Complementary spanning-cycle parity gives the single-fault coefficient modulo four. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7a09aa28c46b0528b3b8b3092c451693ec763b44).
