@@ -1,0 +1,3 @@
+# Weighted cycle defects → histogram correction oscillation
+
+The histogram correction is sum_D ΔB_D A_(n-D)(x)(x-1)^D. Its first nonzero defect D determines the order of vanishing at x=1 and hence at least D sign changes. For an individual basis row the number is exactly D. This map transfers a signed necessary shape condition, not a sufficient tournament realization test. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/913c77032908a21115bbbef108c5a0e7a06c603d).
