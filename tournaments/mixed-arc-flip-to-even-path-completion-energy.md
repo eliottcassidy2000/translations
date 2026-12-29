@@ -1,0 +1,1 @@
+Translate mixed forward-polynomial edge flips to the minimum extension of their undirected support to an even-path forest. Absorbing odd blocks into distinct even anchors gives the sharp vanishing order and generating function for squared Walsh coefficients. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2587a9777246a0e2f3ccde1f3eecf8e56ae01e7).
