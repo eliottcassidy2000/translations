@@ -1,0 +1,2 @@
+# Cell orbit deficit → fixed-k asymptotic enumeration
+[Source](https://github.com/eliottcassidy2000/math/commit/df9f69a7a0b1ba69a35168d840dea11aac29e729); [proof](https://github.com/eliottcassidy2000/each-problem/commit/60a9dde810d06abd0d080329a640e6b466b8346a). Each identity-alphabet fixed matrix contributes k^(cell cycles). Counting moved row/column supports bounds all higher deficit terms; nonidentity alphabet permutations lose a quadratic number of degrees of freedom. The first two orders are explicit, not a shortcut to complete tournament enumeration.
