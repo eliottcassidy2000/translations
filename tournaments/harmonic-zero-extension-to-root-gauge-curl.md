@@ -1,0 +1,3 @@
+# Harmonic local cycle lifts → exact parent curl comparison
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/05a7dbe5e4d2a6a098ce1af17ba3ace4b1c9a08a); [S51e](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e). On complete underlying graph the harmonic projection subtracts the divergence gradient divided by card order. The triple cross-edge sum tracks the resulting gauge change exactly. Boundary membership is automatic by divergence and parent H1=0, but independence is nontrivial.
