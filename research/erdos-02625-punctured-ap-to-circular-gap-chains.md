@@ -1,0 +1,3 @@
+# Punctured interval as literal circular gap chains
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7b33dd6c5f19173adad1a1324e13decf46c91a54). At clearance >1/(m+1), close pairs among points 0,t,...,mt must differ by k. Their short arcs are consecutive; the chains indexed modulo k give exact final endpoint gap 1/k−bδ, where b is the maximal negative inverse representative. The doubled k probe bounds clearance by 2kδ. Optimize the two slopes to obtain the Jacobsthal successor. Keeping just Fourier magnitudes loses the origin and cannot recover this metric.
