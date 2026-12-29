@@ -1,0 +1,1 @@
+The [two-species OCF Walsh EGF](https://github.com/eliottcassidy2000/each-problem/commit/2247153c263a3f1fbc53dc5243be322bf82a4def) records ordinary singleton atoms separately from contracted path atoms. The singleton correction exp((1-x/2)v) permits arbitrary cycle weight x. At x=2 it becomes the known OCF identity; no Hamilton extremal inference.
