@@ -1,0 +1,1 @@
+[Finite core stability](https://github.com/eliottcassidy2000/each-problem/commit/00e70cb9982a4df440702087653903df4fa2fbab) translates a fixed multiplicative ratio above the cycle-rich minimum into bounded total size of nontriangle SCCs, then triangle padding produces an eventual finite height dictionary and polynomial isomorphism-class counts.
