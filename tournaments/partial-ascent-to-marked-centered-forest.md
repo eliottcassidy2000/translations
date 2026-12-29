@@ -1,0 +1,3 @@
+# Partial ascent polynomial to signed/unsigned forest
+
+The bivariate forward/missing count F_D(x,y) becomes sum j! N_(b,c) A^(j-1) B^b C^c with j=n-b-c. The map retains parity of signed edges but treats missing adjacencies as a separate coordinate. At odd p^a all terms with v_p(j!)>=a vanish. Specializing C=0 loses the missing-edge register and gives an averaged complete-board polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/651f5cbf83404031297df2c33f425f37b9fc03a0).
