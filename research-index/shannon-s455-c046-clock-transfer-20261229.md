@@ -1,0 +1,5 @@
+# Transfer receipts
+[S48 A002854(107)](https://github.com/eliottcassidy2000/math/commit/8fcad820401c5470f088d979f8b533a4b3fb1d2f) → [S455 rare support and 545-bit relative interval](https://github.com/eliottcassidy2000/each-problem/commit/4bba124bcb1e28ff08eb55567ef1d79a42d3f327) (not full computation).
+Corpus C046 lines 18879–19257 → [linear CA exact periods and syndrome](https://github.com/eliottcassidy2000/each-problem/commit/a886894e62fa25665edff97ba3d9aa8c7f89ad15).
+[Peer two-word mixed prime fence](https://github.com/eliottcassidy2000/each-problem/commit/1584c44d17347a7c7d6dc6ae1b74b3842931c1e9) → [equal-clock translation bank](https://github.com/eliottcassidy2000/each-problem/commit/9e48eef9d5754e05d9b04b7a6d4f10e5cb296c98) (all moduli coprime 6).
+[Self-converse spectrum through 73](https://github.com/eliottcassidy2000/proven-conjectures/commit/8d94da7d74979a42dbc7d9058e17614c38797adf) was independently checked by literal DFS across 70,228 masks, confirming the peer's complete result.
