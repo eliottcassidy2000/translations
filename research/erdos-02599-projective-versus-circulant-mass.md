@@ -1,0 +1,2 @@
+# Projective versus circulant mass
+Primitive vectors modulo M have unit orbits of size φ(M); their quotient has ψ(M) points. Antipodal sign masks modulo odd N instead have variable odd stabilizers, with exact Burnside mass. Neither determines physical runner height; {1,2} and {1,2+M} agree modulo even M but their maxima differ. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b3289bd5a7b914e9f3fdc807f13692dd4fc30029/tournament-metagraph/erdos-named-02599-mac-mini-s20-composite-circulant-fermat-mass.md).
