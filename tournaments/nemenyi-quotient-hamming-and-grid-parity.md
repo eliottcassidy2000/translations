@@ -1,0 +1,2 @@
+# Tournament graph translation
+The quotient distance is minimum relabeled Hamming distance; generic degree saturates. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f01558679ec6b24e5cc04247a913f2779e548835). A grid-symmetric tiling fiber equals fixed Hamilton paths divided by odd centralizer order; the named antipodal pair bit colors the entire odd-order blue quotient. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c8c79f9eef518026cc08c67418a30c8c5c4f94ad).
