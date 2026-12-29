@@ -1,0 +1,3 @@
+# Connected bipartite boards → two-variable component series
+
+[Transfer and counts](https://github.com/eliottcassidy2000/each-problem/commit/264ae39d1f699c194051344e9057c4f7ca11c44b); [S50](https://github.com/eliottcassidy2000/math/commit/d5bfb4c10ef1f2da33b341f7b3294104e25ebb80). Bipartite colored graph ↔ nonzero matrix entries up to named shore permutations, connected components ↔ multiset product in x,y. Diagonal extraction is lossful: it keeps total balance, not each summand's balance. Keep the constant-term imbalance variable before specializing.
