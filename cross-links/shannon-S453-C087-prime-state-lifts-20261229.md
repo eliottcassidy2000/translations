@@ -1,0 +1,3 @@
+# Source translations
+
+S44 [source](https://github.com/eliottcassidy2000/math/commit/17c632fd33fac3c69e9b65933c7ddad211799375) → [relative chain contraction and corrected census](https://github.com/eliottcassidy2000/each-problem/commit/d2b6c6498d41711f0e65c70eb6cb00a5b66e7b27). Convo 87 → [all-prime free lift](https://github.com/eliottcassidy2000/each-problem/commit/9e002181f229746eeceaf0eb2390ad7a431dc523). Peer Klein [weighted metagraph product](https://github.com/eliottcassidy2000/each-problem/commit/6ee214cfe112fac3878a0f2a0b28e8f27cff0f86) gives a separate Sylow automorphism count; not the same pair observer. Original private corpus indexed by segment only.
