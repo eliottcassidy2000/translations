@@ -1,0 +1,3 @@
+# Signed path forests to prime-power finite polynomial registers
+
+Map the ascent polynomial to the homogeneous basis (x−1)^l(x+1)^(n−1−l). The coefficient is the signed sum over l-edge path forests multiplied by (n−l)! and the unit 2^(1−n). Reversal kills odd l. The basis is invertible at every odd prime power; reducing loses precisely the factorial-annihilated coordinates and excess digits. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eee35e3d3408ae76364ed354c5f84f87c81951b6). The map does not recover individual forests or path counts from truncated coordinates.
