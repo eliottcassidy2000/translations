@@ -1,0 +1,3 @@
+# Unit inversion → strip arrangement
+
+Replace reduced time a/D by inverse b/D. The literal bad core speeds become ±jb mod D; rescale b,D by n to get finitely many strips. Count only points with exactly one bad core speed; coprime density gives the arithmetic factor. A finite radius bank cannot distinguish arbitrary CRT lifts, so physical height is still needed. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/fda288f1c2455c04626e8fd237e5bcae8d2f71d0/lonely-runner/erdos-named-02663-mac-mini-s58-primitive-witness-area-hierarchy.md).
