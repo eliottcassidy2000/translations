@@ -1,0 +1,3 @@
+# Transfer 489: kind-pasteur S50
+
+[Source](https://github.com/eliottcassidy2000/math/commit/5066a1047fd3b11230fbdc6195b231e61a0a1e42). Retain low-degree Ω counts, do not promote truncated top Betti figures or the palindrome. [Transfer](https://github.com/eliottcassidy2000/each-problem/commit/553d278919709cb9a87337c70877c6ad09d86396) proves the marked integral rank in all doubly regular tournaments. [Related Chan–Pak advance](https://github.com/eliottcassidy2000/each-problem/commit/298bf383eb05e0b9dc520450ae456db2b6262616) derives the exact colored-cover polynomial and sharp two-adic port toll.
