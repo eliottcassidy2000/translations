@@ -1,0 +1,2 @@
+# Mixed Rédei → universal port arithmetic
+[Transfer S495](https://github.com/eliottcassidy2000/each-problem/commit/67ee710a676411fbee315cf6de3d729e8b8ef8f3) from [S55](https://github.com/eliottcassidy2000/math/commit/29b5fcf2989ffadd8a231c7c2f0a14dbd9e7dac6). The squarefree determinant ratio gives exact signed complementary cycle blocks. A named internal path forest contracts to independent separator slots; coefficient gcd equals value gcd by Boolean inversion. All-width bidirected content is proved; oriented target grammar is separate.
