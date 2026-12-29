@@ -1,0 +1,2 @@
+# S501 transfer
+[Archived S59](https://github.com/eliottcassidy2000/math/commit/ab6349af890af1e5a4bfdac816b0f09c4cc11783) → [all-regular deficit](https://github.com/eliottcassidy2000/each-problem/commit/7254d4e3fc1083c8453a9d6700caf50e5d65e4f6). The Paley–interval formula extends to an exact regular-board root count and carousel edit stability; one flip has exact quadratic energy in complementary gaps. The all-cycle pair coefficient and universal Hamilton extremum remain separate.
