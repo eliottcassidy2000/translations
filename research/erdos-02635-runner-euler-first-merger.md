@@ -1,0 +1,3 @@
+# Runner strict witness ↔ nonzero Euler characteristic
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/blob/fb935b2c382d5f2efd3225624985b10f97f4c2bd/lonely-runner/erdos-named-02635-klein-s57-first-curvature-jump.md). On the closed danger union U(T) of the circle, M(S)>T iff χ(U)>0, because nonempty proper finite unions of arcs are unions of contractible components and the full circle has χ=0. The first merger is min gcd(u,v)/(u+v) and the exact drop in χ is twice the sum of those minimizing gcds. The translation retains strict coverage exactly, but a weak witness at equality needs its own boundary read; identifying the resulting dynamic characteristic with fixed modular curve genus is unproved.
