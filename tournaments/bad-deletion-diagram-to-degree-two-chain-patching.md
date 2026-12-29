@@ -1,0 +1,3 @@
+# Primitive bad-deletion overlap diagram → degree-two generation
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e883b9254508de99e4a86766409548ee8be04f0e). A positive card's H1 restriction either gives the next card's primitive class or that next card has H1=0. Two/three live-pair diagrams have no unfilled H1 loop. Resolve cycle boundaries coordinatewise in degree one, remove common triple chain to make pair transfers cycles, then fill each by actual Omega2 chains. This preserves primitive integral patches rather than assuming degree-two Čech exactness. [Two-card variant](https://github.com/eliottcassidy2000/each-problem/commit/1276425aa6da33b036b06e55e928f2f9fa365c91).
