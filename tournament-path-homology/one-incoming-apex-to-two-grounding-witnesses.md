@@ -1,0 +1,3 @@
+# One incoming apex → one grounded integral variable
+
+At the apex-star gauge all H1 variables vanish except rooted cycles through the sole incoming vertex u. The latter coordinates are equal by TT relations, and any y→u→z with y→z grounds them. Two disjoint witness pairs turn the single-root criterion into an exact deletion bank. One-deletion carousel primeness follows by choosing u in the only twin pair. [S51o](https://github.com/eliottcassidy2000/math/commit/4df5d6f598c5d3c4c660762f66fe1fde8099614b); [proof](https://github.com/eliottcassidy2000/each-problem/commit/47bc4ef3c3f5dacf8d8324a93eb33d6425641fec).
