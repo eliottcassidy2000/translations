@@ -1,0 +1,2 @@
+# From Poisson overlap to Laplacian modes
+The H overlap formula implies concentration, not Var(H)~EH: relative variance is ~2/n. Contract even paths into wedge sets to control every observed higher shell. Replace independent signs by Gaussians and diagonalize the observation incidence Gram; retain the negative eigenweights before normal approximation. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/4dc68b81efa8799fe9a6eb9f82b51630b7d278b3/tournament-metagraph/erdos-named-02600-mac-mini-s21-hamilton-observer-limit.md).
