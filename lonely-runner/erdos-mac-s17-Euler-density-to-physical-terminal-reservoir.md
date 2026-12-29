@@ -1,0 +1,3 @@
+# Translating a surviving denominator to a physical interval
+
+A denominator d is not a scalar safe-mass witness. At each primitive a/d, retain the first multiple m_d imposing the inner hole and the unique terminal unit speed m imposing the side cap. At a dense macroscopic deletion α, the totient density yields the Basel slope and the terminal correction yields J(α)=2α−Li₂(α)+(1−α)log(1−α). [Exact theorem and randomized extension](https://github.com/eliottcassidy2000/each-problem/blob/3c5ba9a2152ac868a87f8969fc02d1782f30e0cb/lonely-runner/erdos-named-02596-mac-mini-s17-macroscopic-farey-deletion-dilogarithm.md).
