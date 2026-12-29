@@ -1,0 +1,3 @@
+# Root-normalized deletion cocycles → named TT curl witnesses
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc81529fa23b93a44992e0b9f2a3b9fb90089), [S51d](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05). Star gauge kills all ambient gradients. Zero extension and actual TT curl give a primitive k-dimensional bank certified by a unit minor, preserving integral defects and labels; the quotient is not the unrestricted numerical SVD lift.
