@@ -1,0 +1,3 @@
+# Eulerian roots → weighted master edge
+
+Use x=(r−1/2)/(r+1/2), with inverse r=(1+x)/(2(1−x)). The identity F_f(r)=(r+1/2)^f A_(f+1)(x) identifies roots one to one, sends negative roots to (-1/2,1/2), and transforms a fixed negative root's exponential scale into its distance from the upper boundary. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/10f65b1f99c5ec8b7ecde90b8c0f7cac18a16644). This does not transfer real-rootedness to arbitrary sums of master polynomials.
