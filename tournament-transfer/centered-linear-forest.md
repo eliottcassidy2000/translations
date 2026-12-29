@@ -1,0 +1,3 @@
+# Weighted tournament transfer → signed linear forest
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c5150a67a9474228e24360bbd2a0f0123282b78b). The coefficient map t_ij=(1+s_ij)/2 sends the two-path alternating subset convolution to forests with separated anchors, even free path lengths and an even number of free components. Explicit coefficient sign and size 2^h q! preserve the full polynomial. Replacing the sign marker by y preserves component sizes, whereas at y=−1 those sizes reduce to parity. The old [S19b](https://github.com/eliottcassidy2000/math/commit/e74850474cdb206bf3365ca333c353bacf51f5ad) equivalence is thus proved for all n; the scalar Hamilton spectrum is still open.
