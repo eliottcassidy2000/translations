@@ -1,0 +1,2 @@
+# Counting versus actual topological Euler
+The fixed graph needs the midpoint and half-edge register; a fixed-class trace is not graph Lefschetz. Runner sets {1,2+6k}, threshold 1/3, have fixed residue data and Euler count 2k+2, two isolated components, measure 2k/[3(2+6k)]. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/044bff97846358f4189ca5f29445afa3f38b71ea/tournament-metagraph/erdos-named-02602-mac-mini-s23-lefschetz-fixed-graph.md).
