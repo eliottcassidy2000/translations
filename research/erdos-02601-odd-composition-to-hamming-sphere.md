@@ -1,0 +1,2 @@
+# Odd composition to fixed noise budget
+The weighted succession kernel counts all even Walsh masses. A fixed-budget mask turns powers of correlation into Krawtchouk moments, giving a true central anticorrelation band even though Bernoulli noise has nonnegative covariance. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b6a279e4ed4ce6b3e042e930768be05d024e7afb/tournament-metagraph/erdos-named-02601-mac-mini-s22-fixed-flip-pell-covariance.md).
