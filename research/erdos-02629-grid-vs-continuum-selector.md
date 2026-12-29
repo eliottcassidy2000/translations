@@ -1,0 +1,2 @@
+# Translate finite grid data to a CRT lifting obstruction
+A prime-grid antipodal selector is an exact finite observation. Lift it simultaneously via a denominator-bank lcm on one guard, a fresh prime near-half phase on all speeds, and a coprimality constraint on a second speed. The original grid data is unchanged, yet continuum clearance is arbitrarily close to 1/2. The lifted family is not tight. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/6a85316ae724ebbfe5ac4168713e9a2d8d4d17ab/lonely-runner/erdos-named-02629-klein-s51-antipodal-gap-invisibility.md).
