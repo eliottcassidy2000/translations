@@ -1,0 +1,3 @@
+# Translation: unmarked Dedekind scalar → literal twisted signature
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/232d36ab351c0bc16fcb80efbc45adee581dbcfd). Ordinary lens eta equals −4 times the Dedekind sum in the specified orientation and metric. A marked twist at the chosen generator distinguishes the precise inverse residue even when the unmarked linking and ordinary eta agree. Twisted finite Fourier differentiation exposes the named four-corner stencil. The p-adic value belongs to the matching Teichmüller branch, and neither identity proves runner clearance nor links a residue to f14.
