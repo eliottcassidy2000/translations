@@ -1,0 +1,1 @@
+[S35c8 all-length closure](https://github.com/eliottcassidy2000/each-problem/commit/490a2792eb1314d5f7079c68ddb8d81dcbd9fd5e) contracts each even path into an atom, then counts cyclic atom orders. Parseval converts the shared path support census into exact cycle covariance; the normalized wedge contribution is 2kl/(n)_3.
