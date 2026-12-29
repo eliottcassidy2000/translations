@@ -1,0 +1,1 @@
+Translate integral first path homology into cyclic triangle edge-overlap components with a uniform outside-vertex kill mark. Induced deletion inclusion is nonzero iff a named parent live triangle survives. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9476c795b62b5c06d26c81f50ca6590fc5992b74).
