@@ -1,0 +1,1 @@
+Translate the no-good-deletion condition into ordered directed-triangle SCC words. The exact labelled probability is n!3^(−n/3)2^(−binom(n,2)) for 3|n. The broader good-deletion count is a sum of component budgets. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d8592b27f78dedea904d1553dcd80d2f689fb97).
