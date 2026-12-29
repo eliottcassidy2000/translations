@@ -1,0 +1,3 @@
+# Signed factorial coordinates to raw moments
+
+The two integral Stirling transforms preserve common divisibility. At order t=n-b, divide the signed derivative by the global binary gcd: the residual bit is S(ceil(n/2),b) when v2(t!b!) attains the global floor, otherwise zero. This gives the universal affine residue and exact difference gcd. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1014db8ff17efb2a23921f5f1fd99b2c991bc7de).
