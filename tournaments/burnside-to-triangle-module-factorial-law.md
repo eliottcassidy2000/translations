@@ -1,0 +1,3 @@
+# Burnside leading symmetries → directed triangular modules
+
+Single 3-cycle automorphisms correspond exactly to homogeneous directed triangular modules; two generators per module. Distinct modules are disjoint. Selecting r and contracting gives the exact labeled generating function T(z+(u-1)z^3/3), where T is the formal labeled tournament EGF. A simultaneous double cycle has extra coupled modes, so permutation-defect count and independent module moments are not interchangeable. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc0f9fd65881527daf7ca3ba99cccf15c38c39bf).
