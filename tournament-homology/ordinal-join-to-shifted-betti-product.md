@@ -1,0 +1,2 @@
+# Ordinal arc join → shifted reduced Poincaré polynomial
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-101-from-kind-pasteur-2026-03-09-kind-pasteur-s43f-betti-inves.md); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8ffc80f42f916784e53914a5d869087e1124beab). The unique run split yields an augmented tensor differential. In the checked torsion-free Paley examples, shifted reduced polynomials multiply (6t^5)^p(5t^6+15t^7)^q. No strong-connectivity extension follows.
