@@ -1,0 +1,1 @@
+Bound strong sizes by the total odd-cycle count via Moon's length envelope, enumerate literal core polynomials at orders 3–7, and multiply through SCC ordinal order. This transfers arbitrary-order cycle support to an exact finite dictionary. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/323fcf523a8f3552a27e5ab2493d06b94e1d8994).
