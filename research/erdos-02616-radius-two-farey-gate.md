@@ -1,0 +1,2 @@
+# Farey gate ↔ group edge cover
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0a80c0d3c2a039927b18061f6fd3b8e65ae5c13f/lonely-runner/erdos-named-02616-klein-s38-radius-two-cycle-cover-three-lift.md). For j/D below 1/b, determinant D−bj=1 is stronger than D≡1 mod b without a remainder bound. Radius-two rational rows at odd D become a graph edge cover of the multiplier-2 cycles on units modulo sign. Every finite modulus bank can be met by a high least-common-multiple speed without satisfying the all-time bound.
