@@ -1,0 +1,3 @@
+# Transfer S55 and marked square-sum shape
+
+[Original S55](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9) reports positive deletion groups with zero maps. [New transfer](https://github.com/eliottcassidy2000/each-problem/commit/28d172156f63f9af34ea1a9948074147bf425b10) records every degree of every card and exact deletion costs. [Tree Euler polynomial](https://github.com/eliottcassidy2000/each-problem/commit/e12410cf1aef288527c6e542e40c2aa4a57138d1) similarly separates the first and second correction by marked support. Typed transfer: degree and endpoint multiplicities index a finite witness; the chain map and arithmetic probability law are different operations. The universal tree comparison was independently obtained by peers.
