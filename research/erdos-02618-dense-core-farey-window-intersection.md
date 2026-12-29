@@ -1,0 +1,2 @@
+# Farey interval ↔ actual outlier clearance
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/6a334aa8674f5fd7746a679fb783f18653d3b929/lonely-runner/erdos-named-02618-klein-s40-dense-core-all-height-binding-aperture.md). At normalized core peak a/b, each side slope d gives c=1/b−dδ. If W divisible b the outlier is ||Wδ||. The exact measure above 1/(b+1) sums intersections of δ≤(1/b−h)/d with [(j+h)/W,(j+1−h)/W]. This is a reversible local chart; global non-dense competitors remain outside it.
