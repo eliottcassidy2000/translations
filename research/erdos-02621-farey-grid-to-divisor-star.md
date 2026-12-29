@@ -1,0 +1,2 @@
+# Grid optimum ↔ Farey integral error packet
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7eb7ffe01db98245e2be0814e294c67c8896d0f1/lonely-runner/erdos-named-02621-klein-s43-exact-farey-grid-reach-divisor-law.md). For adjacent Farey endpoints with denominators q,r, exact maximizing grid witnesses correspond to nonnegative pairs satisfying ru+qv=D−c(q+r), c=floor(D/b). When c>s=D mod b, q+r=b and only one variable can be positive, giving the divisor formula. A bijection retaining named coordinates, not a generic LRC transfer.
