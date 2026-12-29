@@ -1,0 +1,3 @@
+# Cycle-to-path signless Gram dictionary
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/689e141ae1f46e32c27733ff4e9c3961e9f13d1d/lonely-runner/erdos-named-02612-mac-mini-s33-signless-odd-cycle-tail-and-gram.md). Unsigned edge sums y=B^T x recover the vertex potential uniquely on a connected odd-unicyclic carrier by alternating half-sum on the cycle and alternating path sums to every tail vertex. Recoverability costs the inverse norm, not just determinant two. The vertex and edge Gram translations preserve eigenvalues but not necessarily the integral Smith group. Tree deletion preserves determinant yet changes smallest eigenvalue. No map from physical runner-time rank to this nonbipartite graph has been established.
