@@ -1,0 +1,3 @@
+# Paley path symmetry to semilinear divisibility
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/dc38238d10f4c2c6510e2f0e7efe7b1699fab728/chan-pak/erdos-named-02588-mac-mini-s9-semilinear-paley-and-prime-square-counterexample.md). For q=p^r≡3 mod4, square-affine Frobenius maps act freely on Hamilton words, giving divisibility by q(q−1)r/2. The centralizer of inversion within this group fixes 0 and has order (q−1)r/2. It acts freely on reflected half-words, so f is divisible by that order. The signed quotient has (H/q+f)/[(q−1)r] orbits. For q=27 the exact f quotient is 255829147. A cyclic prime-order example at 13 shows that free translation alone cannot force valuation one. No prime-Paley uniform valuation result or general Chan–Pak proof.
