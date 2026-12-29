@@ -1,0 +1,3 @@
+# Translation: primorial divisibility to physical clearance
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7404ce22b792479924fe866c508dd7c5f0c51786). Missing the penultimate element creates a marked mediant gap; the q=k+1 gap is killed by the last retained runner. The least surviving inverse denominator exactly prices the patch. Divisibility by primes <2b is equivalent to retaining the floor for this family; no finite search or arbitrary height restriction is needed. The minimal covering patch has b=(k+2)/gcd(k,2), with the lone strict beater of the last-skip construction at n=8.
