@@ -1,0 +1,1 @@
+Translate the minimum-triangle strong tournament to a reversed path through marked labels. Odd cycle multiplicity on interval i,j is half (2^sum gaps + parity term), and disjoint packings are interval schedules. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cd17a6c833643f8031e707ecace02753fa9387c7).
