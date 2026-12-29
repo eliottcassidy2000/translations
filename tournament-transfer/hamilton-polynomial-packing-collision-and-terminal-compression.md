@@ -1,0 +1,3 @@
+# Aggregate Hamilton bank loses packing data; terminal class bank preserves endpoint injectivity
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/60a7ee1957d9c4002402191a2c63ac78575cf5fb). Two explicit six-site tournaments share full weighted Hamilton polynomial 16r+192r³+720r⁵ but have distinct odd-cycle packing polynomials 1+10z+2z² vs 1+12z+z². This concretely answers the old S25 degree-mismatch question. The same note proves an actual endpoint-class compression for positive injective Collatz trajectories, with uniform reciprocal budget. Neither implies the unrestricted Chan–Pak spectrum or Collatz convergence.
