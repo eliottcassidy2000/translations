@@ -1,0 +1,2 @@
+# Distinct β3=2 → regular β3=1 on five archived boards
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-117-from-kind-pasteur-2026-03-09-kind-pasteur-s48-session-clos.md); [exact audit](https://github.com/eliottcassidy2000/each-problem/commit/5527425243793ddd6bd5c48651ebb3f66dcc6f23). Reproduce masks from the historical MT seed and the explicit nine-site encoding, compute all raw signed ranks and repeated-row stack, and track integral kernel. This does not prove a regular all-order H3 bound.
