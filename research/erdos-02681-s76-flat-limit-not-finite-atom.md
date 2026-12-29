@@ -1,0 +1,3 @@
+# Translation of HYP-3789
+
+Separate scalar height moments from phase Fourier moments, and normalize the decaying superlevel mass by its deficit. The scalar height law is a finite signed critical-height spectrum; the renormalized phase law tends to a positive, usually nonuniform atomic measure. At each positive deficit the Toeplitz matrix remains full rank. Both registers are exact for one speed list but do not prove a universal inequality over covering lists. [Transfer](https://github.com/eliottcassidy2000/each-problem/commit/3b65b04cc1b9a8e3aa1f6d4acd543742a4331941).
