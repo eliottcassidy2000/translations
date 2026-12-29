@@ -1,0 +1,2 @@
+# From divisor skip to scaled phase window
+[Transfer 365](https://github.com/eliottcassidy2000/each-problem/blob/3b814da7b5baa05d8099119f177f83b15f1b360c/lonely-runner/erdos-named-02647-mac-mini-s42-lower-nonunit-skip-all-heights.md). The named residue class r gives the endpoint of the actual safe interval, not merely a modulus. Multiplication by the new speed maps this to a periodic physical clearance test. Strict window length plus finitely many exceptions proves every lower-half nonunit LCM multiple comparison, not arbitrary one-replacement or general LRC.
