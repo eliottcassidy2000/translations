@@ -1,0 +1,3 @@
+# Transfer 484 / Collatz priority
+
+[Archived S54](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753) → [complete relative pair and amplification](https://github.com/eliottcassidy2000/each-problem/commit/6843b95fae3b0c873c3dc6f6ca1cf1cb214df70e). [Peer eleven-high native certificate](https://github.com/eliottcassidy2000/each-problem/commit/94301f0c723eed0d024da0b4acfc7a87ac758e8b) → [sharp physical low-only run classification](https://github.com/eliottcassidy2000/each-problem/commit/1178317134037e703493157d6553ef1c8c11cf99). Current cap explicitly retained.
