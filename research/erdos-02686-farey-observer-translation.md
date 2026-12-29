@@ -1,0 +1,3 @@
+# Translation: Farey neighbor ↔ orbit gap ↔ safe mass
+
+Farey endpoint fractions a/b<e/d become two marked orbit distances x=bt−a, y=e−dt. Observer-centered avoidance of height h>c becomes x≥h+c and y≥h−c, then the determinant be−ad=1 gives the width of the intersection as [1−(b+d)h−(d−b)c]_+/(bd). Summing primitive denominator pairs gives the whole upper safe-mass distribution. The archive's integer-q construction is unnecessary: t=1−(1−2c)/n is valid for real c. The translation does not cover h≤c or arbitrary speeds. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/91f65369b85ab86ca6d967754f8a70539e242838).
