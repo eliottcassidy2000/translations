@@ -1,0 +1,3 @@
+# Constant residue → signed binding phase
+
+A fixed residue bank can be matched even by extremely large CRT lifts. An actual high-clearance peak instead reads the residue modulo its binding denominator. The two possible exit directions have asymmetric tariffs and their minimum is exact on the missing-one dense core with high outlier. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2e182a8a4c87984cd37a03316ad5bb96c9ffa398/lonely-runner/erdos-named-02662-mac-mini-s57-exact-missing-one-crt-defect.md).
