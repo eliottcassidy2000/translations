@@ -1,0 +1,2 @@
+# Radius-one band to prime factor set cover
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d963f05e3bd609884813cc7ce628d5c9606b57c3/lonely-runner/erdos-named-02617-klein-s39-three-factor-prime-band-prefix.md). At rotation h^(-1) mod p, a hole h in the dense core forces outside x congruent 0 or ±h. Translating gives a divisor mask of x(x²−h²). Weighted packings lower-bound the number of outsiders; the translation is a necessary condition, not an equivalence with the complete clearance problem.
