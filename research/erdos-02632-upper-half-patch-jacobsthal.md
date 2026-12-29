@@ -1,0 +1,2 @@
+# Translate exact clearance into a Jacobsthal flank test
+For an upper-half hole q and insertion jq, let B be the least integer ≥n−q coprime to q, with the exceptional no-unit top interval giving q+1. Exact clearance is max(1/n,j/(jq+B)); tightness iff j(n−q)≤B. Farey endpoints supply a proof and explicit maximizer, not just an inequality at a single grid. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/03f81435870cfb66e4e6dcc7a3bcb08922785ae6/lonely-runner/erdos-named-02632-klein-s54-all-top-half-patch-law.md).
