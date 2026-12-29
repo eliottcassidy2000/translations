@@ -1,0 +1,2 @@
+# Translation: reciprocity → quadratic filter → Pell lift
+A match for the normalized margin at D=k(n−1)+1 must satisfy a²−(n+1−k)a+1≡0. Adjacent rungs k=n,n−1,n−2 produce discriminants −3,0,5. In the middle nilpotent branch the exact lift is a gcd law and matching forces D=2m². This supplies an infinite non-construction family, not a proof of realizability of the corresponding margins. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/afde48fc0d5012c2be2ffa84fac85bd867c78468).
