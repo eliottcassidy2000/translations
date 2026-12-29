@@ -1,0 +1,3 @@
+# Translation: independent physical substitutions → prime banks
+
+Translate gcd(i,u)>1 for an interval to the requirement that its primes divide i=n−d. Two interval prime banks cannot share a prime. The logarithmic tariff comes from telescoping consecutive prime endpoints, not independence of random choices. A separate parity-preserved inverse-probe argument transfers the actual safe region. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/480b8085fba1650e1b80f83b733ec646fe3f3537/lonely-runner/erdos-named-02661-mac-mini-s56-shielded-choice-logarithmic-capacity.md).
