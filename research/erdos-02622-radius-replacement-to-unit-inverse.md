@@ -1,0 +1,3 @@
+# From radius replacement to a unit-inverse certificate
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bacacf41133e4292381592675858ceb91b8d3179). Translate a missing high-clearance speed h into t=a/h+δ. The 2h guard gives lower distance from center; short inverse port j gives an upper bound j≤2(1/η−h). Retain the signed inverse and actual coordinate h+1; the implication for 6|h is exact. An unsigned CRT budget alone cannot encode this test. Separate from unrestricted Lonely Runner.
