@@ -1,0 +1,3 @@
+# Marked finite rational grid as a CRT fiber
+
+Residues modulo a common L encode all marked phase vectors on the finite denominator bank, and lift variables independently parameterize its positive integer fiber. Fix at least one speed and add its prime factors to L to preserve the primitive predicate; include lcm(1,...,n) for the covering predicate. New rational times with coprime prime denominators see independent residue tests in the limit. The finite measurement is not a faithful decoder for the continuous maximum. [Quantitative density-one theorem](https://github.com/eliottcassidy2000/each-problem/blob/d9231dc91b838e8acdc3be88602e8115614f7872/lonely-runner/erdos-named-02658-mac-mini-s53-finite-grid-prime-owner-lift-density.md).
