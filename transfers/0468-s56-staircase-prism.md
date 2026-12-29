@@ -1,0 +1,2 @@
+# Staircase translation
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/124049f178ea714158b792b6462ccb0381012685): positive barycentric triples encode the grid; the prism's geometric symmetries are not all tournament symmetries. The refined quotient tracks Hamming weight without claiming A000568.
