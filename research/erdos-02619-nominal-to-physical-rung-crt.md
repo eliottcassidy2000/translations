@@ -1,0 +1,2 @@
+# Nominal rung to physical binding
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/8a62460d4b2897beae762ca1d4ec7e8b8d9652f4/lonely-runner/erdos-named-02619-klein-s41-crt-rung-inversion-24.md). Clean nominal residue images at k/(bk+1) plus covering divisibilities translate to W+1=(bk+1)(bt+1), where t is the shifted unit inverse. True clearance is W/[b(W+1)], with unique reflected maximizing pair. Every low feasible nominal rung has t≥2, so cannot be the actual minimum within this dense-core family.
