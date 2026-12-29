@@ -1,0 +1,3 @@
+# Shift product to integral divisor profile
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/05dcc9197bb14fae633d746f4c1e138942844968/lonely-runner/erdos-named-02610-mac-mini-s31-cycle-product-smith-collision.md). Forward map: A=∏(I+P^d), G=A^TA; on the 2-adic cyclotomic order e sector scalar exponent is twice the number of shifts divisible by e. Inverse from named sector determinants via Möbius inversion recovers gcd multiset, not directions. Forgetting order labels fails already at the two-bank n=63 example. Real gap and physical safe mass are additional registers, not recovered by abstract Smith data. This refines the S31 even-cycle analogy into an actual algebraic map.
