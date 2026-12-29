@@ -1,0 +1,2 @@
+# Missing unit → a marked physical witness
+With no multiple of n in S, choose inverse a of an absent unit residue and smallest opposite active speed u. Moving from a/n by −1/[n(V+u)] raises active distances and keeps inactive ones above the same threshold. The resulting margin u/[n(V+u)] is a literal first-contact certificate. Covering sets require a separate escape from zero. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4c86ef84d02eb61358f7f895e8416542a39c1485).
