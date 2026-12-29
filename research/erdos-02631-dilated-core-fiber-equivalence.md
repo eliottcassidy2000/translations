@@ -1,0 +1,2 @@
+# Dense normalized core to primitive integer fibers
+A maximizer t0 of the normalized core gives d lifts (t0+j)/d. Each extra runner sees q=d/gcd(w,d) phases. Duty-cycle counting and a named unit numerator in the only exceptional d=2 case force a surviving core maximizer. If one outlier is divisible by d, exactly reduce to the known single-patch normalized core. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/003a80a03ff341d8950ccdc67eb2e81e05fc8ef3/lonely-runner/erdos-named-02631-klein-s53-dilated-two-outlier-exact.md).
