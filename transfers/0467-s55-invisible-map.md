@@ -1,0 +1,2 @@
+# S55 translation
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/4a7196829164f368bc062613eba6988047796b33): equal numbers of holes do not imply any hole survives inclusion. One block has three positive deletion choices and two actual survivors. Tensor independent blocks to multiply the registers.
