@@ -1,0 +1,2 @@
+# Legal chordless cycle → relative 2-chain
+[Source](https://github.com/eliottcassidy2000/math/commit/23f9620b3aae0781335bd04214fe973be17b0d38); [proof](https://github.com/eliottcassidy2000/each-problem/commit/4559c129c01409a3009c0d05386207dd135cb6b1). A legal edge xy admits a unique transitive face vxy. Its signed boundary is xy plus two opposite v-spokes. Therefore any legal cycle gives a relative chain, and every transitive-face filling restricts to such a cycle. The co-bipartite graph reduces the connecting image to primitive three- and four-face witnesses.
