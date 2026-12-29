@@ -1,0 +1,3 @@
+# Carousel cards → named arc gaps → integral winding
+
+Translate each oriented edge to its short clockwise distance/n. Its integral on a closed chain is integer, kills admissible two-path boundaries (including equal-endpoint forbidden-shortcut difference relations). If all support gaps≤m, consecutive support cycle represents +1 and generates by triangle subdivision. Any unique gap>m identifies a transitive remainder. Translation preserves primitive H1 inclusion on every surviving card, not higher path homology. [Historical S51m](https://github.com/eliottcassidy2000/math/commit/93373ec23f27eeed7aee592b05b03947e73443b8); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d6e10897a0f386e5cdc27c9987687e94194d7b10).
