@@ -1,0 +1,3 @@
+# Switching classes to parity-normalized orientations
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/3736e5d8e2b9a52a8e52ef265262875bdba57482/tournament-metagraph/erdos-named-02611-mac-mini-s32-parity-normalized-burnside.md). At odd n the map sends each cut-switch class to its unique orientation with outdegree parity N mod2 at each vertex. It is invertible on classes and commutes with S_n. Translating to degree-even graphs requires a reference tournament and loses equivariance, so the labeled cardinality does not transfer to unlabeled counts. Fixed vertex-cycle labels determine the exact boundary rank, including the all-even rank correction. No even-n unique normalization or full-score reconstruction is asserted.
