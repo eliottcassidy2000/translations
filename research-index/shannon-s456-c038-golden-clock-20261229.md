@@ -1,0 +1,5 @@
+# Transfer receipts
+[S49 archive](https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294) → [S456 exact positive-card law](https://github.com/eliottcassidy2000/each-problem/commit/235f678433ce3a8eba39c9762fbcd1299b241e88); H1-zero strong case unresolved.
+Corpus C038 15081–15461 → [quadratic torsor](https://github.com/eliottcassidy2000/each-problem/commit/4fb28b40f8bd28af61dfcb3c2f7a18832dbb7b13); 60-matrix independent check of both edge difference maps.
+[Peer dyadic norm](https://github.com/eliottcassidy2000/each-problem/commit/3b6f1875dce8f18f667dd93274aab14cae34e97f) → [3/5 golden norm](https://github.com/eliottcassidy2000/each-problem/commit/9bdd5c08df2f5247214cfa975a1dc1a87f76cdfa); exact 1,004,770 point replay.
+[Self-converse 123](https://github.com/eliottcassidy2000/each-problem/commit/f3fd834f3799b7afa1c525fd496a7bef88709379) → [independent DFS](https://github.com/eliottcassidy2000/each-problem/commit/c3beeb667164193034b7ce546924f058e268b83c).
