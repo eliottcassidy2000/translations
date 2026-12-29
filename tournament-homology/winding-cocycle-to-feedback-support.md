@@ -1,0 +1,2 @@
+# Primitive winding dual → feedback support
+[Source](https://github.com/eliottcassidy2000/math/commit/9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ffa71ad11e83eff439746e95979edf55ba87881c). Every directed cycle evaluates positive, so zero coefficients leave an acyclic graph. Ordered score bounds give a sharp support lower bound and the unit-step cycle singles out seam cuts. Averaging over rotations retains the normalized cohomology class and removes gradients, giving continuous optimal energies.
