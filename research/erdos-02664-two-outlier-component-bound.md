@@ -1,0 +1,3 @@
+# Translation: residue bank to interval cover
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bbfb0725a222e4e4151773d3eeb577cf0a2e6367). Modular zero is a legitimate killer, so a finite set of modulus requirements can be saturated by a common multiple. The physical translation instead asks whether a union of open intervals covers a marked closed interval. Connected components, not raw congruence counts, give the exact obstruction used in the missing-1 subclass. The arbitrary-outlier all-height inequality holds for n>=9, fixed resonance killer for n>=6; no unrestricted Lonely Runner conclusion.
