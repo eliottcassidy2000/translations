@@ -1,0 +1,3 @@
+# Raw stacked unit pivots → primitive joint homology image
+
+The allowed-boundary image is a raw image intersected with the allowed coordinate lattice. The stacked output-only intersection analogously isolates the sum of parent boundaries and child cycles. Signed unit elimination proves saturated images without extracting nonprimitive cycle coordinates. On mask80556062 the stack ranks 606,606,712 give solo/solo/joint homology ranks 1,1,1 and prove the common line primitive over Z. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e9414128d1f7f6e8bb33353c90c981af2d00a23c); [source](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9).
