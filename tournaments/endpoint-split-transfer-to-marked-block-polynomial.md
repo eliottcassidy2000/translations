@@ -1,0 +1,1 @@
+[Weighted transfer formula](https://github.com/eliottcassidy2000/each-problem/commit/6a3f304ae0f4bbf9f774a318d6fe0f58e79c8187) contracts every required path and keeps the distinct blocks containing the forced endpoints. The parameter t records whole-block sizes on one side; the simple derivative at -1 restores precisely parity-cancelled supports, not structural zeros.
