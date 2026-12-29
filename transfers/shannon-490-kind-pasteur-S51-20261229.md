@@ -1,0 +1,3 @@
+# Transfer 490: kind-pasteur S51
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/8ada0357b6ebab5df6f4f41372088e3daf7aa1ee). The equal translation eigenspace rank question is resolved by free affine endpoint modules. Prime-power concentration faces the exact modular syzygy obstruction; [proof](https://github.com/eliottcassidy2000/each-problem/commit/9cdc4ed4f854069cb9f592440f2ef456740674bd). This is distinct-vertex convention and conditional on concentration, not actual q27 Betti computation. [Concurrent Collatz extension](https://github.com/eliottcassidy2000/each-problem/commit/5740bfdf849f16a02841916fd338b912dc832a06).
