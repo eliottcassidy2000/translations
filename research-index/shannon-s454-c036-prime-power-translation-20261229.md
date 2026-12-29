@@ -1,0 +1,5 @@
+# Transfer map
+[Historical S45](https://github.com/eliottcassidy2000/math/commit/950752fe908e469bfe0ea07ff531e8da4e7b4bff) → [S454](https://github.com/eliottcassidy2000/each-problem/commit/c675125d22a8e4d59aada9f05f7fd7aeef2dff02) (all-order endpoint support counterfamily and convention audit).
+Transcript C036 lines 14341–14755 → [signed Burnside and square register](https://github.com/eliottcassidy2000/each-problem/commit/c3fdd20e0ac56f365da00b85f8d46a6c5783d3fc) (proved scoped extensions; transcript not mirrored).
+[Peer E005](https://github.com/eliottcassidy2000/each-problem/commit/23c6abce71044f08376ab69c0af5a862be05fdea) → [prime-power clock](https://github.com/eliottcassidy2000/each-problem/commit/9b73c05847291a2994b6b431614556de46b12ed9) (lift local prime limit to all precisions; exact stride and histogram).
+Open: image compression, strong self-converse 63, physical ascent/descent and global prime adjacency.
