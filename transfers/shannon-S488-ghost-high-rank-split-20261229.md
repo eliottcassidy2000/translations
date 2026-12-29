@@ -1,0 +1,3 @@
+# S58 transfer and physical mark-rank compiler
+
+[Original](https://github.com/eliottcassidy2000/math/commit/a738ca1d696da2bc8bd27d575454a6bd577b93b9) ghost/codimension equivalence holds but does not imply inclusion injectivity. [S488](https://github.com/eliottcassidy2000/each-problem/commit/86221c4c556cc4cc686f31454210c4e4cf5e438d) reduces pure-ghost cycle formation to literal insertion choices, gives degree-one pure cycle zero and endpoint-only integral fills. [Collatz](https://github.com/eliottcassidy2000/each-problem/commit/1b1d0301a3289579186776735c7881bf9ce218b3) prices sparse named marks with fixed endpoint residue increments and split by rank. These are separate homological and arithmetic models. Neither gives unconditional global descent.
