@@ -1,0 +1,3 @@
+# Ascents → directed path covers → cyclotomic valuation
+
+The literal forward-edge register maps to F_T(x)=sum_j A_j j!(x-1)^(n-j), where A_j counts unordered directed path covers. At a primitive pth root the map yields the digit-sum valuation bound; it loses individual path-cover counts at the cyclotomic specialization. Reversal forces even valuation and n=p^k-1 is exact universally. [Proof and archival transfer](https://github.com/eliottcassidy2000/each-problem/commit/28baba49dda39d86d3989daa95c2a6d7c1960251). No implication for Hamilton-count surjectivity.
