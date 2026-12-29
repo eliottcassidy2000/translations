@@ -1,0 +1,3 @@
+# Translation: odd-cycle packing → connected occurrence graph → induced deck
+
+Weight a directed cycle of length 2k+1 by 2z^k. For every labelled occurrence pair expand disjointness as 1−intersection. The formal log retains only connected constraint graphs. Each new cycle in a spanning-tree traversal shares a site, giving support size <=2h+1 at weight h. Exact deck sums compute their contributions, exponentiating recovers P_j for j<=h, and the forward polynomial's Eulerian expansion gives all moments through 2h+1. The four-deck pair at n=6 establishes sharpness at h=2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ac0f4bcac5519a5a595ded233bf04899008c66e). No higher-rung sharpness claim.
