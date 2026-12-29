@@ -1,0 +1,3 @@
+# Sector interval residual to exact conditional max
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/464ca914e9f1dbbfbe2c2b65b2175b1022e0a702/lonely-runner/erdos-named-02613-kind-pasteur-s1-crt-max-subgaussian-obstruction.md). Multiply the signed tent endpoint residual by 7P to obtain a literal integer function. Under endpoint denominator q|7e with e<=14, group terms by their one outside prime power after retaining the 2/7 anchor. CRT makes the local maximizing residue choices jointly realizable. This translation preserves the maximum, minimum, second moment, and exact witness residue; no Gaussian bound is needed. It does not continue unchanged past e=15, nor imply physical multi-far LRC convergence.
