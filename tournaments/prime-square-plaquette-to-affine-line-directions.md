@@ -1,0 +1,1 @@
+[Affine matching-parity tomography](https://github.com/eliottcassidy2000/each-problem/commit/a2257e9792a8bdd55be52af2f505f600c031852a) identifies the (p-1)^2 relational square quotient with p-1 independent zero-total matching profiles for odd prime p. All lines through a cell give an exact reconstruction; two parallel lines witness code distance two.
