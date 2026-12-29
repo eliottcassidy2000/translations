@@ -1,0 +1,3 @@
+# Pointed walk determinant → marked Hamilton convolution
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ec074d66af24979bdc9bf7155fa424ed5cd631b). Work with commuting square-zero variables at free vertices; anchor variables are zero. The two row/column resolvents mark simple paths and their product extracts the alternating two-anchor transfer. A rank-one determinant identity gives the same denominator for all choices of the two free anchors in the fixed ring, proving symmetry without a spectral assumption. Scalarization prior to extracting squarefree coefficients does not preserve distinct vertices.
