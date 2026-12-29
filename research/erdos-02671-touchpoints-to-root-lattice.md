@@ -1,0 +1,3 @@
+# Translation: consecutive runner marks → cyclotomic trace lattice
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc54d5002bade3775abde4a9b7cfb0c1b3b1c7d2). Regular n-gon equality identifies t=a/n precisely with unit marks. Send each mark to ζ_n^a. The integral image is a saturated tensor submodule of Z[ζ_n], full iff n squarefree. Real trace geometry gives the exact metric, with local Ramanujan blocks. Prime order translates to √p A*_(p−1); its Voronoi subset inequalities give covering radius squared (p²−1)/12. The inverse direction for arbitrary speed sets remains unproved: preserving rank is not preserving simultaneous circle clearance.
