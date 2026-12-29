@@ -1,0 +1,2 @@
+# Repeated endpoint paths → rooted contact cycles
+[Source](https://github.com/eliottcassidy2000/math/commit/17c632fd33fac3c69e9b65933c7ddad211799375); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8d5f0b14310f8d26ccdbf75c580816287c2463c7). The path vbcv has two private repeated bad faces vcv and vbv; their signed coefficient conditions are precisely the incidence equations on b→c contacts. Distinct-vertex chains have none of these rows. The boundary of a contact cycle is the signed difference of two cyclic rotations, not merely its cycle count.
