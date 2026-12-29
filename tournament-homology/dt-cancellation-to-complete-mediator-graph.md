@@ -1,0 +1,2 @@
+# DT boundary → mediator incidence
+[Source](https://github.com/eliottcassidy2000/math/commit/ca78083c7b478f04d4b531f86461d0046b01fa48); [proof](https://github.com/eliottcassidy2000/each-problem/commit/00e2d8f2c860e0cf84680042fe6383a27977ff46). The cyclic path coefficients of a DT boundary are a difference of two mediator vertices. Selecting a spanning tree eliminates these differences, retaining exactly triangle relations and transitive tetrahedron boundaries. This is a quotient presentation before general non-DT cancellation, not a general vanishing theorem.
