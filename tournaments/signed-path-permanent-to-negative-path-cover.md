@@ -1,0 +1,1 @@
+[S35c10 divisibility](https://github.com/eliottcassidy2000/each-problem/commit/136b6e6d7836701a16fe29953b350832c8c2dd17) expands B=1−2 indicator of negative arcs and counts collections of fixed directed paths; contraction yields (n-d)! and Legendre valuations. The unique minimal valuation at Mersenne orders cannot cancel.
