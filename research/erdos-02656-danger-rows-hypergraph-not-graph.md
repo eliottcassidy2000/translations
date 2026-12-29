@@ -1,0 +1,3 @@
+# Unit danger chart to hypergraph packing
+
+Mark speed and phase by the group F_p^*/±. Map each speed v to edge v^(-1)[1,j]. Its incidence matrix is a reversible record of all dangerous unit-time/speed pairs within this chart. Fractional dual packing on this matrix is exact. The co-coverage 2-section forgets which speed jointly meets triples; a complete graph can arise with nearly every triple missing. [Exact thresholds and replay](https://github.com/eliottcassidy2000/each-problem/blob/2c5c7a71c1b8ff4781fd0f52e9ece58bb1aa6cff/lonely-runner/erdos-named-02656-mac-mini-s51-prime-danger-pair-packing-gap.md). General breakpoint matrices also have nonunit speeds, speed bounds, covering and primitivity rows; this restricted translation does not reconstruct them.
