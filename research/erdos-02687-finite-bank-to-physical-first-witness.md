@@ -1,0 +1,2 @@
+# Translation between a count bank and physical witness
+Joint clock histograms retain all rational threshold occupancy but forget within-cell position. In the one-vacated-speed AP proof, the modular D=n+q witness misses ±q except when a new multiple has m≡0,±1 mod D. In those exceptional cases the local interval at t=1/q instead works once m>(n−1)/(n−q). The two observers complement each other and cover all upper-half prime q. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53ebb17de4346f09174bc0165a3ad5a7e924ccf3).
