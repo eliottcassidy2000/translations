@@ -1,0 +1,1 @@
+[S35c11](https://github.com/eliottcassidy2000/each-problem/commit/b0914005c938964f134078022af71834beb7c730) translates selected neighboring positions to directed path runs. Degree-three position selections distinguish three disjoint edges, a mixed two-edge run and singleton edge, and a three-edge run. The resulting t3 slope is (n-3)(n-2)(n-3)!.
