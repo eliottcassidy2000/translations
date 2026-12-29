@@ -1,0 +1,3 @@
+# Translation of HYP-3792
+
+The cyclotomic band forces the smallest safe patch at its marked time, not every global optimum. The signed circular distance wraps modulo D. Prime replication plus a fixed patch gives a primitive covering counterfamily to a universal shallow-optimal-denominator claim, while retaining a positive margin above the conjectured optimum. [Canonical transfer](https://github.com/eliottcassidy2000/each-problem/commit/0ecf9d60cbaf40224c7bc30eeb3d20de5a4bebf8).
