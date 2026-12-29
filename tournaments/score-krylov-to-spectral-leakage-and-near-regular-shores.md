@@ -1,0 +1,1 @@
+Translate named skew-score cyclic rank to the number of ordinary adjacency eigenvalues off the critical line. The two-dimensional case is a score-shore regularity and exact Perron equality criterion, not Hamilton extremality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e4696d8fcfb8400ab8a1936dc883c15cd011731c).
