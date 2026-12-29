@@ -1,0 +1,3 @@
+# Dyadic residue chain → coherent heptagon convolution
+
+[Proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/138dbe7538bc717a9a405e432f93574408e680a9/lonely-runner/erdos-named-02641-mac-mini-s36-heptagon-coherent-smith.md). Translate each occupied valuation level to its odd residue mask modulo 7, then use cyclic convolution on Z⁷ and the augmentation lattice. Exact common-mode product, complete Smith defect, and the 126-mask classification follow. The residue chain discards absolute speed heights and actual time windows. The example of a primitive 13-speed covering with only singleton cores and the separate balanced three-doublet example disprove universal attractor wording. No measure-product transfer or Lonely Runner proof follows.
