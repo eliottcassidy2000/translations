@@ -1,0 +1,3 @@
+# K7 pair supports ↔ Heawood edge supports
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/defbc678bf741f6e2a6cf4c7b47c4c942fce1a38/tournaments/erdos-named-02593-mac-mini-s14-double-fano-heawood-parity.md). Use P=dev{0,1,3}, Q=dev{0,1,5}. Send each unordered pair (i,j) to the edge joining its two third points in P,Q. This is a bijection to Heawood edges, as its plus rows are a+{1,2,4}. The mod-two joint-output kernel corresponds exactly to Heawood cycles, and lies inside the original K7 cycle space. The joint image of that cycle space is pairs of Hamming-code words of equal parity. The map does not turn K7 into Heawood by vertex isomorphism and does not reconstruct the full edge vector from output parities alone.
