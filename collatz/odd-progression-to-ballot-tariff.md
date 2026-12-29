@@ -1,0 +1,2 @@
+# Progression slots → ballot register
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/4859844c384843ec61053a28c0f0ddf182e3fcbc). Odd stride preserves the bijection between length-k parity words and slot index mod 2^k, not the physical distance. The image transfer retains physical interval length and exact count layer. Dyadic stride 2^u q0 is translated by the common u-step affine prefix into odd stride 3^a q0. Never multiply the source and image spacing constraints as independent tests.
