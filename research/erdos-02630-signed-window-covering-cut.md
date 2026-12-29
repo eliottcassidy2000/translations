@@ -1,0 +1,2 @@
+# From continuous covering to finite divisor-constrained recursion
+Integrate the centered bad indicator over windows, use its sharp oscillation α(1−α), bound least remaining speed, then intersect exact rational safe arcs. At the final step step by lcm of the outstanding divisor requirements. This is an all-height proof for the bounded edit class, not a global reduction of LRC. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/1235d109cbfc9b36049b68ac387eef7ae1fa594a/lonely-runner/erdos-named-02630-klein-s52-covering-four-patch-signed-window.md).
