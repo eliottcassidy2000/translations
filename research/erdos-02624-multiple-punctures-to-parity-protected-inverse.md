@@ -1,0 +1,3 @@
+# Multiple punctures as protected inverse-port certificates
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fc2e329cbdfa4d12174e8fdf7da6fb758225c6c). The deletion set is even, and a unit inverse modulo any even deletion is odd, so no inverse witness is itself deleted. The nonconsecutive condition keeps the adjacent port h+1. Nested primorial congruences close the full high-window implication to the dense family. This is an exact equality construction rather than any claim about the general covering infimum.
