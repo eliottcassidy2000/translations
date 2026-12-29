@@ -1,0 +1,3 @@
+# Archive S56: corrected symmetry and actual carry
+
+[Source S56](https://github.com/eliottcassidy2000/math/commit/165afec68eeab5d7a4bc00a14e8e498fc6502a3c) retains an incorrect pin-grid/evacuation analogy. [Transfer](https://github.com/eliottcassidy2000/each-problem/commit/6a26061dec5df33ce3b42f7b17371e81be53ee9b) gives its all-order obstruction and exact odd/even cyclotomic valuation. [Physical high-run extension](https://github.com/eliottcassidy2000/each-problem/commit/1fa21220d2f47faa16f860523a54a2bc8594a755) preserves named high marks; first maxima 48,49,53 for 0,1,2 high states at the specified height cap. Typed transfer: correct quotient evidence by literal boundary coordinates, not a numerical proof of either major open problem.
