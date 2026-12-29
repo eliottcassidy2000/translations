@@ -1,0 +1,3 @@
+# Arc-flip local change → primitive boundary span
+
+[Exact S51 transfer](https://github.com/eliottcassidy2000/each-problem/commit/096134733038ceec26e97a330224d5eb513de33f). Reverse source→sink of bad TT. Other transitive triple columns may enter the matrix. On all seven-site normalized instances they belong integrally to unchanged surviving TT columns, certified by unit pivots. Thus the quotient rank changes even when literal count of columns doesn't fall. An all-size extension must prove span, not assume no extra triangles.
