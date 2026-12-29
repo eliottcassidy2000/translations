@@ -1,0 +1,3 @@
+# Exchange criterion as an integer interval of inverse slopes
+
+A newly safe point after replacing i by ki must move at least h/(ki) from an old fraction a/i. Its decreasing inverse slope is at most k(1/h−i), and extra same-residue representatives rule out slopes <=d−2. At h=n/(n²−n+1) the exact surviving integer window is [d−1,k(d−1)]. A unit in that range produces a new open core interval; none means containment. [Proof, tie consequence, and physical endpoint checks](https://github.com/eliottcassidy2000/each-problem/blob/31e4273a96fce1676f40b506a433116007d1618b/lonely-runner/erdos-named-02660-mac-mini-s55-unbounded-construction-ties.md). The criterion is not an equivalence for arbitrary several-hole replacements.
