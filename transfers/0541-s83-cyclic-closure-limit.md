@@ -1,0 +1,3 @@
+# Directed cycle register ↔ ordered-cover triple and path-cut modes
+
+[S83](https://github.com/eliottcassidy2000/math/commit/1cef150d26a1b19f515e3a28a203478a90a5638a) → [transfer](https://github.com/eliottcassidy2000/each-problem/commit/fb49eaf9cd8be16de526b369a083e5d1e43b0d94). Cycle count ΣP_r³/r is exact because first-shore run roots remove the r-fold marking. For paths the same run bank splits into equal, one-extra and two-extra modes. Their limiting weights are 1/3 each and closure probabilities 1, 2ln2−1, 0. Uniform transitive inflation only.
