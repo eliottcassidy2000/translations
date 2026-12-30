@@ -1,0 +1,2 @@
+# Degree-one deletion translation
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/4bc8675aee804c603aea92370ccb813e37c92a9d): the sole outgoing exception u leaves a literal cone over the other sites. A homology class supported away from u is killed when v is adjoined. The parent-positive case is separate.
