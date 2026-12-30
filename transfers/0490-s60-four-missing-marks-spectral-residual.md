@@ -1,0 +1,3 @@
+# Marked Perron roots → projector weights → multiplicity completion
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/afaded59fa98d3f1929e2b30afed07ed89473d01). Euler's marked resolvent reconstructs algebraic weights, ceilings form a lower integer bank, and trace S² fills the unique residual pair at k≤4. This is a constructive counterpart to Shannon's one-pair exchange obstruction. It preserves spectra of marked cards, not named cycles.
