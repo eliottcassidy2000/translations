@@ -1,0 +1,3 @@
+# Module-blind Hamilton context ↔ ordered path covers and minimum port permanent
+
+[S80](https://github.com/eliottcassidy2000/math/commit/b70fe974facbb0bf51a7ac12044c124eabf0642f) → [transfer](https://github.com/eliottcassidy2000/each-problem/commit/c010a56b97d6a58ecd95e71e1ad568ac74d5457b). Preserve the marked module and its path-cover counts; forget all fine internal edges except this vector. The universal congruence read is r!(r−1)! times unordered covers, with minimal exterior matching probes. In the top layer at minimum exterior size, the finite bipartite matrix is the exact carrier. The permanent is not a total-Hamilton extremality theorem.
