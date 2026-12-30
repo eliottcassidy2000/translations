@@ -1,0 +1,2 @@
+# Boundary projection translation
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/058028c2407d15ae5af4f305b77efda85783037e): forgetting a vertex does not commute with the raw differential. The seam quotient records exactly the obstruction to separating a parent cycle into a child cycle and a through-vertex cycle.
