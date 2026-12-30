@@ -1,0 +1,3 @@
+# Tropical spectrum ↔ logarithmic midpoint quadrature
+
+S_n=Σ_{Q>1} logQ is a finite sum of f((j−1/2)/n), f=−2log(2sinπx), from 0 to 1/6. Gamma handles the singular endpoint; midpoint Euler–Maclaurin handles the regular remainder. This preserves the finite weighted spectrum, proves no log(n)/n ratio correction, and marks the mod6 cutoff shift; it does not preserve Hamilton path statistics. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/395159b5151891b25c15ed3f7ceb9fd58557d4df), [S67h](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114).
