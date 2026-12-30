@@ -1,0 +1,3 @@
+# Translate a modular band to a literal two-slot staircase
+
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/54292781234c743a6fb4a2c2254b64cda743a4e9). At t=n/(n²−n+1) the forbidden nonzero residue interval ±1,...,±(n−1) pulls back by multiplication inverse to physical speed slots jd,jd+1. In the strict-open phase topology, a common intersection of fractional-distance safe intervals certifies greater clearance; its absence plus a marked witness certifies equality. This exact translation separates the modular mask, local derivative, and global optimum. The 32766-case result is bounded, not an unrestricted proof.
