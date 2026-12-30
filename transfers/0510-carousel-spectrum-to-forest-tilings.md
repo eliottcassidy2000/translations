@@ -1,0 +1,3 @@
+# Carousel Fourier modes → marked interval forests
+
+For n=2m+1, remove the constant Fourier mode and choose even representatives of each conjugate pair. Their adjacency squared singular values are 1/(4cos²(πj/n)), exactly the eigenvalues of the anchored path Green matrix. Matrix-tree translates det(I+tAAᵀ)/(1+m²t)=P_m(t)² into two independent copies of interval forests. P_m counts k separated components with one mark each by binom(m+k,2k). This preserves the weighted determinant, not individual eigenvectors/arc identities or Hamilton counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f8454d34ba1a3aa98cdf9ea207ad1d9770a2b04c), [historical session](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a).
