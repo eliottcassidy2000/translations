@@ -1,0 +1,3 @@
+# Root chain to periodic cyclic resolution
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/d1786ed6604631aa0f35a8abf640cb3dd39dff50). Compress forbidden constraints by root transport, retain the group ring boundary. With finite exact upper tail and only H0,Hr, split upper acyclic projective pairs and compare the remaining resolution to alternating norm and difference. The rational trivial-mode difference is one; after prime-power reduction, the residual Jordan length is 1 or q−1. Coinvariants preserve lower group homology and have the exact degree-dependent top index. Without concentration or finite upper tail this translation is conditional, not valid for every path convention.
