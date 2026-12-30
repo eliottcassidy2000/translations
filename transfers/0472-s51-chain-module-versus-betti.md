@@ -1,0 +1,2 @@
+# Eigenspace dimensions versus homology
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/9067e2ee49fdeb3d0823cf492663f953de27a3ff): rooted constraints give equal Paley translation chain eigenspace dimensions, not equal Betti dimensions. Equivariant integral top cancellation survives in bad characteristic; archived characteristic-89 ranks must not be assumed at 11.
