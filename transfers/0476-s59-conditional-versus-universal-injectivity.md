@@ -1,0 +1,2 @@
+# Conditional inclusion is not unconditional injectivity
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/f856e87063500ade1f189bb74e69dc6d4b4dbf74): the 224 cards of seven-site parents with H3=Z satisfy H4 relative=0. General cards need not, including 22 killed child H3 classes in parent H3=0. All relevant rank assertions hold in every characteristic.
