@@ -1,0 +1,9 @@
+# Marked clock population -> bounded-fiber observer
+
+Source [Collatz first-crossing shell](https://github.com/eliottcassidy2000/each-problem/commit/0a21ed7a555a7fc2e179b518b900d81c1d224a32), [owner projection](https://github.com/eliottcassidy2000/each-problem/commit/791fc4158f24f6d9fccffd456ae96471cf3314bd), later [constant distortion](https://github.com/eliottcassidy2000/each-problem/commit/d71e4d543bde50024e7362fc3aec684e9c6aaa17).
+
+Objects: physical pairs (x,K) with a capped reverse-prefix-free parse, and roots x with at least one pair. The projection loses the clock; it is injective at fixed K and finite-to-one on the recorded window. Uniform distinct-root sampling followed by any qualifying representative is dominated by the marked-pair law at factor Z/|I| <= M. A root with any undesirable representative is the image of an undesirable pair. This preserves rare-event bounds up to the distortion, not reverse uniqueness or physical integer joining between different roots.
+
+Analogue: [binary advice support rank](https://github.com/eliottcassidy2000/each-problem/commit/34915c8a39122cf48aff23dfce65cb19114f0100) and [adaptive tournament observation](https://github.com/eliottcassidy2000/each-problem/commit/715560d4d9892478cb08127944cfe8ccf470b253). The first computes a fiber exactly when constraints are affine, the second exploits named signs to choose the next edge. These are different models for controlling the cost of forgetting or selecting a mark, not reversible mappings of Collatz into a tournament computation.
+
+Unresolved: prove every relevant birth satisfies the qualifying physical condition, or bound the entire complementary tariff. The scoped observer theorem neither guarantees this nor proves Collatz. See [typed concepts](https://github.com/eliottcassidy2000/abstract-structures/commit/bf66e5f1892e7e6551c0289f949cf234f05ef6b3).
