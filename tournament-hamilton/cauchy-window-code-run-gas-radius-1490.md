@@ -1,0 +1,13 @@
+# Physical order to window code, run gas, and Hamilton count
+
+Sources: [sharp upper bound](https://github.com/eliottcassidy2000/each-problem/commit/17d2910396fb12a4eefd39a2da9af641ea720f18), [touching-window run gas](https://github.com/eliottcassidy2000/each-problem/commit/c4c953cd942703b8aa594277ec4d1554a7918bbe), [fixed-radius theorem](https://github.com/eliottcassidy2000/each-problem/commit/a7c471c922520c4668f31ff5066966fa4eed3e7b), [nested endpoint characterization](https://github.com/eliottcassidy2000/each-problem/commit/342a4d038965bc8e2e2353debcf434d6789f5cc0).
+
+**Carrier:** tournament with one fixed total vertex order and adjacent arcs kept forward. Each backwards arc e=a->b marks interval [b,a] with r=a-b>=2.
+
+**Exact injection:** Hamilton path -> choose traversed backward arcs; for each chosen arc store before/after of every interior vertex. The intersecting closed intervals' relative order follows from the bits; shared endpoints force a chain. Greedily take the available minimal interval with smallest lower endpoint. This uniquely reconstructs the legal backward sequence, as moving from a strictly higher incomparable interval to a lower one cannot occur along an increasing run. Then each free vertex has unique run placement because competing placements require crossing some selected backward step spanning it, whose bit distinguishes them.
+
+**Loss:** most product codes are not necessarily valid Hamilton paths. Every pair with overlapping interiors imposes a compatibility event: impossible if common head or tail; half the before/after assignments otherwise. Independent matching of conflicts gives multiplicative upper bound. This makes H<=product(1+2^(r-1)), equality exactly when interiors disjoint. No inverse for arbitrary product code is asserted.
+
+**Exact surviving subclass:** for disjoint interiors, arcs touching endpoints form chains and each chosen maximal run has odd-cycle count half the product of 2^(r-1) over that run. The packing polynomial sums over subsets weighted by number of runs; at fugacity 2 it factors. This is a genuine equivalence between a marked interval gas and Hamilton count, not arbitrary Zeckendorf arithmetic.
+
+**Asymptotic radius:** with d fixed selected backward arcs, collapse to j descending chains. There are <=j!(j+1)^(n-k-j) possible path schedules when k arcs selected. Leading term d!(d+1)^(n-2d) requires disjoint matching of last d to first d. Second term via strict rearrangement makes nested matching eventually unique, with explicit regime [n>=ceil(6(d+1)^2 log(d+1))](https://github.com/eliottcassidy2000/each-problem/commit/33880762ed4902e228718c7348b7eb917c54b75b). Radius two is all-order for n>=5. This does not give global maximum over all tournaments.
