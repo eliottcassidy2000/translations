@@ -1,0 +1,2 @@
+# S67 finite moat conversion
+Sampling and source-padding cannot prove the permanent moat. Exact full order-eight enumeration plus nine order-nine witnesses proves the bounded range through 661; no nonstrong carrier improves the minimal order. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f84c06af57a3d426ae63fb58a46dd8310ba0c62f).
