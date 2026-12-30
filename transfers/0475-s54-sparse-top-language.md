@@ -1,0 +1,2 @@
+# Translate a huge forbidden matrix into a path language
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/1fca3caa5de5656eb0b6aaa0709934cb574eb8bd): at top degree missing vertex and illegal adjacency uniquely determine a forbidden column. Enumeration now needs only the named visited set and two terminal vertices, not Gaussian elimination.
