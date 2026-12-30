@@ -1,0 +1,3 @@
+# Fermat primality → Fibonacci clock test
+
+For any prime P_r=2^(2^r)+1, r≥2, quadratic nonsplit condition (5/P_r)=−1 and P_r≡1 mod4 force odd Fibonacci rank dividing (P_r+1)/2, full Pisano period four times the rank. This gives a one-way necessary congruence test, not a primality equivalence. The prime-power lift depends on the first nonzero valuation of F_z. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24adce8986e163ace057b7fd4c37dfdd9dd7dd9f), [S67i](https://github.com/eliottcassidy2000/math/commit/6de2886923304c550f9da612ae34d883b1d1b5aa).
