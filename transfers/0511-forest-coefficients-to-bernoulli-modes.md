@@ -1,0 +1,3 @@
+# Rooted-forest coefficients ↔ Bernoulli mode clock
+
+All positive normalized determinant coefficients define exactly the sum of mode-occupation bits. In the carousel they coincide with a literal weighted marked path forest; at Paley flat spectrum they give a binomial with bounded Poisson deficit. This preserves the degree histogram only, not which contact, nor named Hamilton path. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a58ae555e73997c5144ef84c959c7634c4ca2787), [S67g](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9).
