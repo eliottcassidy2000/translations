@@ -1,0 +1,3 @@
+# Cyclic path covers ↔ ordered partition local limit
+
+[S81](https://github.com/eliottcassidy2000/math/commit/2b50eaca19ddb36afd2e4b6ec8e313125bd619e2) → [transfer](https://github.com/eliottcassidy2000/each-problem/commit/0231a2dd7d2449cb75831beb3ba1fd09ed52d5e6). Translate each run into a nonempty ordered partition block of TT_m. A C3 quotient permits only equal or neighboring visit multiplicities. The resulting third moment of the run-count law is asymptotic to 1/(2π√3 σ² m) and yields the exact prefactor. Scope: transitive fibers, not generic Hamilton extrema.
