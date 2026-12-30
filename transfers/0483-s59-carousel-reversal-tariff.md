@@ -1,0 +1,3 @@
+# 483 — packing deficit to concrete rooted repair
+
+[Source S59](https://github.com/eliottcassidy2000/math/commit/ab6349af890af1e5a4bfdac816b0f09c4cc11783) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb88dbd4bf64aaaa35b969fbee307ed228c58e). D(carousel)−D(T)=Δ translates to Σ_x C(x)=2Δ, so a named best root yields at most min(12Δ/n,4√(2(n−1)Δ/n)) concrete arc flips. This is for regular tournaments; it is not a proof of Hamilton extremality or a free-energy comparison.
