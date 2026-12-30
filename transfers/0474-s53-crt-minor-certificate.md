@@ -1,0 +1,2 @@
+# Translate modular observations into an integral rank bound
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/99d046f06c398f18271a4209946b763781c2dbce): if maximal observed rank is r, all (r+1)-minors vanish modulo the combined test-prime product P. Hadamard bounds their magnitude by d^((r+1)/2), yielding exact rank when P exceeds the bound.
