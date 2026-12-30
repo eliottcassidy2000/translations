@@ -1,0 +1,3 @@
+# Invisible 3/7 eigenpair → induced marked score bit
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/94a61babe0afc762e1ef8cd015f97f329190d932). The actual row alphabets force a triple-module or opposite-contact seam. Regularity identifies a signed score of magnitude three in the marked induced tournament for the former, excluded in the latter. A shared marked score deck therefore obstructs the 3/7 exchange, although singleton Perron measures have not been shown to recover that bit.
