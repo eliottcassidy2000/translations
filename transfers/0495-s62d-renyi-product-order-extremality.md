@@ -1,0 +1,3 @@
+# Physical Pfaffians → log products → Rényi powers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de896a748bc7310918851e5b40ddcf8fdee0f7f3). Integral kernels log(1+x/t) and x/t−log(1+x/t) transform product order into power-sum inequalities on the two sides of order1, with equality of first moments essential. The entropy extremum follows without a Hamilton inference or ordinary majorization.
