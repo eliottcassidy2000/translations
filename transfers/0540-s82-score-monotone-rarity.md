@@ -1,0 +1,3 @@
+# Score monotonicity ↔ constrained Euler orientation
+
+[S82](https://github.com/eliottcassidy2000/math/commit/da4672e25abb97455c5a5b377f34229e178e25bd) → [transfer](https://github.com/eliottcassidy2000/each-problem/commit/faf94132c0300f3626fb0cc435e7dd93d8b20a02). Delete the marked path edges at odd order and add a dummy endpoint edge. Balanced orientations with its prescribed direction restore an exactly regular tournament. A pairing count proves the lower probability; sequential independent row exposure gives the upper. The physical fixed-path condition is retained throughout, unlike treating degree scores independently.
