@@ -1,0 +1,3 @@
+# Clique-bounded conflict graph → SCC word → multiplicative height alphabet
+
+[S85](https://github.com/eliottcassidy2000/math/commit/488fdaff147e4a18ede273b282508d4bdf0dc51a) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/e226ae373da493531453c14b454a032730f1f819). For clique≤5 the SCC types have heights 1,3,5,9,11,17; translate ordinal order to a marked size generating series and prime-factor minimum cost. Jacobsthal recurrence translates into 2^k−(−1)^k; allowed prime support gives finite LTE bounds. Only the scalar numerical values agree, not path conflict geometry.
