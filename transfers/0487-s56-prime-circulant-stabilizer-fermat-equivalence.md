@@ -1,0 +1,3 @@
+# 487 — ordinary and signed Hamilton quotient counts
+
+[Source S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/acd00225981bea63e71ae2709372c3b19f4bb7df). Ordinary H/(p h) counts free automorphism orbits. Signed affine symmetry, acting on a reversed path list for anti maps, gives (H+pF)/(2ph), where F is the literal fixed-path count of one reversing involution. The stabilizer and reflection observer remain separate; maximum symmetry is not maximum Hamilton count.
