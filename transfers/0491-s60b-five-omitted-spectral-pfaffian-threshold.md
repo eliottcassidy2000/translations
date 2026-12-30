@@ -1,0 +1,3 @@
+# Full compressed resolvent → cyclic span → unique hidden block
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0b400a12f8371e03a25ab800157c4712bf4b9b46). A matrix-valued resolvent gives Gram ranks per eigenvalue, whereas diagonals give only weights. At five missing vertices, an invisible complement of dimension four is the whole mean-zero space on the hidden block and regularity forces its carousel spectrum. The six-site Euler collision preserves full compressed resolvents, establishing sharpness of this joint-register threshold.
