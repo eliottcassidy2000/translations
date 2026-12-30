@@ -1,0 +1,3 @@
+# Regular tournament triangle repair → three-state Markov chain
+
+For 2640 labeled regular seven-site boards, literal directed triangle reversals preserve scores. The H-marked transition counts are (0,0,14),(0,7,7),(2,3,9) in state order 189,175,171. Division by 14 preserves every H-valued trajectory law under uniform proposals. It loses the actual vertex marks beyond that objective, not a reconstruction theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/76b4079cbf96fc3dfc8afd97e9e8155bb57d02fc), [source](https://github.com/eliottcassidy2000/math/commit/e7c1201b4e6ed4b79a97f531a800fcb29a51cbec).
