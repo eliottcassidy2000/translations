@@ -1,0 +1,3 @@
+# Odd-card error → OCF cycle support ledger
+
+[S84](https://github.com/eliottcassidy2000/math/commit/536be738d2c2c230866d83d152056b25f966cae2) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/4ff45314344c7f4ab053ed157f62bbd0c82bae54). For even full support, parity-preserving odd-card faults are translated by a squarefree Taylor expansion. Individual term reads c(R) and c(R−2), pair reads H(R), triple only whether |R|=1. Overlapping fault terms vanish; the map does not turn arbitrary reported values into a real tournament.
