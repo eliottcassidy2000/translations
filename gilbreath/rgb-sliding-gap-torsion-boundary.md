@@ -1,0 +1,5 @@
+# RGB marker → actual prime-gap sliding windows
+
+Map each sequence of consecutive ordinary gaps to its sliding triples mod q. Apply a single A/B/C decoder globally. Equality of three or more consecutive decoded windows on distinct raw tapes forces opposite B/C markers and 5-torsion of the carried interior gap; the resulting recurrence is multiplication by -2. For prime modulus 3, even two windows force equal raw tapes by exclusion of adjacent equal nonzero gaps. At modulus 5 the inverse ambiguous seam exists on eleven actual consecutive prime vertices per side. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/b17c5609a92fb417f587e21b7d4b82d2b7bf21e3).
+
+The translation preserves residues, ordering, and the overlap mark. It does not recover unscaled gap sizes or compare the absolute-difference triangle, and it yields no Gilbreath proof.
