@@ -1,0 +1,3 @@
+# 485 — named triangle-packing deficit to Morgan–Voyce coefficient gap
+
+[Source S59c](https://github.com/eliottcassidy2000/math/commit/8b73fd950c1442dc91cfdda4413718d46d084087) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/42af0ad7f87c8a6bef4bd13a1e991adc062ba5ac). For regular boards, the earlier packing loss Δ equals half the W4/L4 count. The principal four-Pfaffian square excess is 16Δ. Expanding prod(t+Q_j) in skew spectral coefficients gives the coefficient gap e_j(Q)−C(m+j,2j)≥16·4^-j·C(m−2,j−2)Δ; this connects the named edit/packing register to a spectral product without identifying either with Hamilton counts.
