@@ -1,0 +1,3 @@
+# 481 — Fourier peak ↔ orientation repair
+
+[Historical S57](https://github.com/eliottcassidy2000/math/commit/11f2dd247d88f6cf32811868cdae25e16e9c97ff) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/7c23affb43c18030eb55277e9d576a74b1153e6c). Translate a weighted Fourier deficit into number of antipodal difference flips by sorting sin(pi r/p). A peak deficit delta certifies distance at most (sqrt(1+p delta)-1)/2 to the multiplier-interval family at prime order, paying p physical arcs per antipodal flip. This is distinct from the rooted shore-triangle edit certificate, and contains no estimate for the omitted Hamilton or homology data.
