@@ -1,0 +1,3 @@
+# Closed-walk series → centered determinant → finite tail sign
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed43bb342f270218ac878840d4e408ffba9172b6). Subtract the regular Perron mode, then expand the absolutely convergent log determinant. Transfer termwise coefficient positivity and flatness AM-GM to all regular tournaments. Explicit finite truncation error closes the archive's proxy sign, while the simple-cycle/permanent bridge still requires named overlap data.
