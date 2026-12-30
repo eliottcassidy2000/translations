@@ -1,0 +1,2 @@
+# Hamilton evaluation does not determine all fugacities
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/b9ddf1c68ae6e7389d531c42017c57a1aaf69bf4): odd-cycle conflict independence polynomial at λ=2 gives Hamilton count, but the largest disjoint-triangle coefficient favors the carousel at λ>3. The universal all-fugacity Paley assertion is false.
