@@ -1,0 +1,3 @@
+# 486 — determinant lemma ↔ centered trace expansion
+
+[Source S60](https://github.com/eliottcassidy2000/math/commit/aef7d8714390088e3cdee60d4bee57832fe8e1e0) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/43d7944a1a8c10789bb3daa28953354bb5e804d3). D(-t)=D(t)(1+tW(t)) for D=det(I−tC) and W=1ᵀ(I−tC)⁻¹1. Taking the log extracts all ordinary odd centered traces. The explicit fifth and seventh score corrections count walks, so simple-cycle conclusions require their separate repeat ledger.
