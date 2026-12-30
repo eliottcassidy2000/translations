@@ -1,0 +1,3 @@
+# Canonical live edges → cyclic subgroup → interval step set
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/108ad29dda0805c2e01786fac757994938c78e73). Translation acts on the canonical live-edge partition; the zero class H is a subgroup. Quotient regularity plus local transitivity yields a round interval, whose intrinsic successor is multiplication-chart step a. This identifies the exact step set and additive presentation kernel; it does not read Hamilton counts or H3.
