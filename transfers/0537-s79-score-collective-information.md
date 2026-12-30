@@ -1,0 +1,3 @@
+# Named score bank ↔ multinomial histogram discrepancy
+
+[S79](https://github.com/eliottcassidy2000/math/commit/c6cd7a20784600770d69ceaf1b3b750076ce883f) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/faa8a2dca3dcb20f4dd2a2d3288e6354c4fa1be9). Quotient a uniformly labeled tournament's score vector by all permutations. Conditional named vector distributions for actual and independent scores are both uniform over the same histogram fibers, giving exact KL equality. The known sharp histogram entropy plus its cross-entropy estimate bounds named total correlation O(sqrt(n ln n)); global sum gives ln n lower bound. Pairwise reads do not capture that global loss.
