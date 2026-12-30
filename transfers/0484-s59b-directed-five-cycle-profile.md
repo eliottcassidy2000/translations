@@ -1,0 +1,3 @@
+# 484 — walk product into a named cycle polynomial
+
+[Source S59b](https://github.com/eliottcassidy2000/math/commit/8dd609fc4225d291f371cfa02ae3ceaca4bdae00) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f5614b131611e40bac9eb68c074ea81919322c42). Translate the two marked walk lengths into bounded interval compositions, add all four possible split positions, and subtract the previously established support count. The difference counts winding-two supports because at most two cycles occur on five sites. This does not extend uncorrected to length six, nor imply Hamilton maximality.
