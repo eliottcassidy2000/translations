@@ -1,0 +1,2 @@
+# Reversal and top-degree duality
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/44a173245a870fcfe984935b69257fe65f89e3ef): the converse involution preserves degree, not the reflected degree. Affine normalization gives a free module difference even in characteristic 11, while private boundary rows give an integral split injection.
