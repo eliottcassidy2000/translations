@@ -1,0 +1,3 @@
+# Tournament modules → odd-label Pfaffian quotient
+
+The exact determinant root factors as the induced odd-module base score times all internal module scores. Even-size module adjacencies are erased; internal determinants and odd module edges survive. Hamilton paths instead admit concatenation along every base path; hence H≥D is preserved in the small-quotient substitution grammar. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc4834ab1d303f63008d4423b71263f46a835804), [S67k](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13).
