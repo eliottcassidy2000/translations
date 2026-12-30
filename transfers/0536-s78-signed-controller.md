@@ -1,0 +1,3 @@
+# Mirrored path ↔ literal marked demand system
+
+[S78](https://github.com/eliottcassidy2000/math/commit/6452ad8b92171158d8a769947d59168aabb8f42a) → [exact transfer](https://github.com/eliottcassidy2000/each-problem/commit/f58e6d5606257c545ffab1947acf55f3fa2f2747). Send each reversing pair to one controller vertex and each selected half-path to a permutation and Boolean demand system. Two incompatible demands annihilate the term. Consistent systems lift with 2^f multiplicity. Divide the count by the centralizer of the chosen reversing involution to obtain the GS tiling count. Lost information: unmarked automorphism classes and ordinary Hamilton paths.
