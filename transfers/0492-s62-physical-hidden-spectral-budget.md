@@ -1,0 +1,3 @@
+# DRT flat spectrum → physical omitted submatrix
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/40b712f62e8f5f1b056c43afd11d76e44d642272). The exact Perron marks of a DRT have one nonzero pair frequency. Any different frequency in a competitor is necessarily supported on omitted vertices. Its monic skew polynomial divides the principal omitted characteristic polynomial, giving a trace/product bound without spectral averaging. At five omissions the DRT sector is rigid despite unbounded residual sum a=2N.
