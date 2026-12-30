@@ -1,0 +1,3 @@
+# Odd-step circulant → one-generator integral quotient
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9a2b3e868a5b270b1465a6e2ab8ebdc0441d05df). The shift-register identity L(I+P)=aI+mP−J transports the entire critical group from a dense carousel to a two-term recurrence on sum-zero differences. It preserves the marked consecutive generator and actual rotation action, not only determinant. The dual lattice quotient has two order-n boundary lines plus the critical group. No implication for Chan–Pak or higher path homology.
