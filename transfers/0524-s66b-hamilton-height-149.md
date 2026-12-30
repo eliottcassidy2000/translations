@@ -1,0 +1,2 @@
+# S66b finite gap to all-order spectrum
+Old seven-vertex census misses 63,107,119,149. Strong core closure with exact simple path counts proves all are realized at eight, identifies all strong classes of these heights through ten, and ends at eleven. The two H63 classes are all-conflicting and form a non-self-converse pair. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/071d1eea8adacbd4de20934b022509f5fa1126ae).
