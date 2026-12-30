@@ -1,0 +1,3 @@
+# 482 — raw Walsh quadratic ↔ signed multiplicative character
+
+[Historical S58](https://github.com/eliottcassidy2000/math/commit/388d05231e0dfbcb3a27c1e86fcf8979403d616e) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/d8452718f7ecbba557f972b86f90d277d5060033). Normalize H_2=(1/2)s^T J s. The antiperiodic spectral decomposition uses roots of -1, rather than an ordinary additive-index DFT. The exact finite replay uses one Held-Karp calculation per signed-shift orbit. A degree-two bound cannot omit the higher Walsh terms at t=1; the sign of an eigenvalue is a separate covariance measure, not H extremality.
