@@ -1,0 +1,3 @@
+# From finite Walsh prefix order to all decreasing filters
+
+[Source](https://github.com/eliottcassidy2000/math/commit/678c69a0fd4d578c281b40bad9d11e99eec1c855); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d16d3396517a4b5256e1cf32756c75924553e08d). Summation by parts maps nonnegative cumulative energy differences to the dual cone of nonnegative decreasing observers. Taking a_j=(u/2)^j gives uniform noise-covariance monotonicity at 0<=u<=1 and formal amplification to u=2. This map preserves weighted degree totals, not named edge coordinates or a deterministic graph comparison.
