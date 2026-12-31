@@ -1,0 +1,3 @@
+# Wedge-overlap support to scores and trace
+
+[Source](https://github.com/eliottcassidy2000/math/commit/66df849d3b95ef5a2374d06224950b43f4ca8bbb); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ec87411eab432bda1e60506730485186cf50ed65). Squaring the named wedge sum yields disjoint packs, P5, star, fork, C4, and a degree-two correction. The star sum reads row-score fourth powers, C4 reads centered trace A^4. Removing these exact orthogonal directions gives the optimal fourth-Walsh linear prediction error; the remaining path and fork register is not recovered by the selected score polynomial.
