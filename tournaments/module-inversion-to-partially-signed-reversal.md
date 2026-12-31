@@ -1,0 +1,11 @@
+# Tournament module moves ↔ partially signed sorting
+
+Domain: [labeled tournaments](https://github.com/eliottcassidy2000/each-problem/tree/main/tournaments) with identical named cyclic triples. The [common tree and coefficient dictionary](https://github.com/eliottcassidy2000/proven-conjectures/commit/9ddbea682a39de4109f9101b390f9268b5eb4306) fixes the vertex sets of the children. Unit cost means reversing all internal arcs of one current module, not one arc, and not relabeling vertices.
+
+[Exact Cartesian factorization and finite replay](https://github.com/eliottcassidy2000/each-problem/commit/e58a565028b094b2bc71234e0f538264106a82e1): record each prime quotient's orientation relative to its nearest prime ancestor, taking zero outside the tree. Record a transitive quotient's order in that same ancestor's frame. If a prime child sits directly under a transitive node, put its relative bit on its label as a sign. Other prime bits are independent binary factors. Each transitive order is now a permutation with some signed labels.
+
+The inverse is top-down: recover absolute orientations by XOR, read each child order in the recovered frame, then substitute. Turning a whole prime node toggles exactly its bit. Turning a consecutive interval at a transitive quotient reverses the interval and toggles its signed labels. The ancestor change cancels below these children. This is a move-by-move equivalence in both directions, so distances add, and shortest paths are interleavings of local shortest paths.
+
+**Small obstruction.** Two prime triangles in linear order cost one move to swap and reverse together, but three to swap with both internal orientations fixed. Their unsigned comparison cannot see this distinction. Conversely making every leaf sign fixed also gives a wrong answer: a transitive pair swaps in one move because singleton orientations do not exist.
+
+**Burden.** Unspecified leaf signs turn a signed reversal problem into an unsigned one at an all-leaf node. Thus the product decomposition need not make exact distance polynomial. It does not compute distances after quotienting by isomorphism or recover the named fiber from one global Hamilton count.
