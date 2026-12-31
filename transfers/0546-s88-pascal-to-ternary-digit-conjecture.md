@@ -1,0 +1,3 @@
+# Pascal prime-unit reads → Erdős dyadic ternary digit problem
+
+[Historical S88](https://github.com/eliottcassidy2000/math/commit/5b67c2f11b9502a362d560e2b1b6edbc6fbe4052); [proof](https://github.com/eliottcassidy2000/each-problem/commit/aafa16ea936851f58342b6bd18dcefd71b8b35c8). Lucas converts oddness of binom(2n−1,n−1) to n=2^r and prime3-unit status to n+n carry-free. The conjunction is exactly the ternary digit conjecture. Adjacent B strand converts to a single units digit2 and no other2, with odd exponent. Principal-unit orbit mod3^h is bijective, giving exact suffix intersections but not a full digit exclusion. No finite-bank extrapolation.
