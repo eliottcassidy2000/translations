@@ -1,0 +1,3 @@
+# Ternary skew difference → named score/curl read
+
+[S90](https://github.com/eliottcassidy2000/math/commit/f40dd9d76ce2bb027ecf652942338830c260de3a); [proof](https://github.com/eliottcassidy2000/each-problem/commit/7e3f64098cbbd1ae8c03193af6ea733022e15574). Decode binary tournament differences through alternating triangle curls and score divergence. Tetrahedron closure forces each fourth vertex to witness a nonzero seed triangle; if at most n−1 support, the curl is a single-edge star for n>=6. Divergence-free integer differences exclude it. Distance n applies to integer signed measurements, not to unsigned triangle types or arbitrary real skews.
