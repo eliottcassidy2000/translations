@@ -1,0 +1,3 @@
+# Component inventory to cut polynomial and extreme-length law
+
+[Source](https://github.com/eliottcassidy2000/math/commit/4539b91afceeb510ec5cbebbabf28f27f8cf8332); [proof](https://github.com/eliottcassidy2000/each-problem/commit/e60d69038474a414abc9a56390d7db84fd7b92b6). Uniformly ordering components maps their half-length composition to a cut subset. Conditional size is Jacobi; conditioned present/absent cut counts have a shifted hypergeometric parameter. Real stability controls the selected cut positions, not named physical arc incidences. Exact composition factorial moments plus the fluctuating saddle give the lattice Poisson longest-length law.
