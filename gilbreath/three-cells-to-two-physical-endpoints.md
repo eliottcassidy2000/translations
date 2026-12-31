@@ -1,0 +1,10 @@
+# Three differences in one residue class ↔ two endpoint congruences
+
+For a positive integer sequence take the [interval triangle of absolute differences](https://github.com/eliottcassidy2000/each-problem/blob/5957f1cf9e6fd3bc8269061c08b9567b78c1f45d/gilbreath/lagrange-all-moduli-two-endpoint-sieve.md). Label each cell by its raw interval. To test a specified triple for equality modulo d:
+
+* When one extreme belongs to only one cell, reserve its input, equate the other two using an endpoint exclusive to one of them, then solve the first at the reserved input. At each solve the moving cell is a chain of absolute differences of a single variable against known constants. One sign word turns the congruence into a translation or reflection. The second solve uses the actual first lift, not just its residue.
+* Otherwise the supports are [a,b],[a,j],[k,b] with a≤j<b and a<k≤b. Fix all other inputs. Within the chosen comparison signs the gradients of the three values in x_a,x_b are (s,t),(u,0),(0,v), each nonzero letter ±1. Equality reduces to a two-row affine congruence with matrix [(s−u,t);(s,t−v)]. Integer row and column operations reduce it to diag(1,D) with D=1 or 3 (a unit entry and absolute determinant). Hence a consistent right side has gcd(d,D) residue lifts before testing signs.
+
+**Three is necessary, even in one chamber.** For the three raw gaps (x,9,y) in x<9<y, x+y<18, take the top and both endpoint singletons. Equality mod 3 means 18−x−y ≡ x ≡ y. All of (1,10), (2,11), (3,12) work with distinct residue pairs and strict signs. These are integer tapes; no prime realization is asserted.
+
+The inverse map keeps the frozen coordinates, the endpoint lifts, and rechecks the sign constraints. Discarding those inequalities gives an upper bound, not an exact count. This is the same integer-minor mechanism as in [marked arithmetic triangles](https://github.com/eliottcassidy2000/each-problem/commit/19287f68879b5a577a889c296edeaad0b6c7cfd9), with the determinant now coming from signs. The prime application separately needs an upper sieve and does not address fixed small moduli.
