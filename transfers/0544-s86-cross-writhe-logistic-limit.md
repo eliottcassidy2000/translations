@@ -1,0 +1,3 @@
+# Random ordering → sawtooth Fourier modes → logistic convolution
+
+[S86](https://github.com/eliottcassidy2000/math/commit/3612d9a5f86e055287509f89760611480fceb34e) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/803feec02842015a188462a575ec935e3f0b7bde). For a fixed regular founder inflated equally, count only named cross-arcs. At scale b, random signed order converges to independent logistic components with scales λ/π. The product reconstructs nonzero skew spectrum but loses named directions. Internal writhe is not counted.
