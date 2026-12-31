@@ -1,0 +1,3 @@
+# Parallel incidence switches → coker tradeoff
+
+[S92](https://github.com/eliottcassidy2000/math/commit/24716b78bdee8283478208c700f20842ac8990a0); [proof](https://github.com/eliottcassidy2000/each-problem/commit/35cd31fb5ea16039ba636ca41fddfea10491efb5). Disjoint pairs of parallel affine lines give a rank-t update whose interaction matrix is 2/q times identity. Determinant ratio is ((q−2)/q)^t; over p-adics the new column lattice is the old lattice plus t independent order-q cosets, so the largest cyclic factors split off. Away from p, q−2 adds t local cyclic factors, the constant q+1 factor remains. Valid at odd prime powers, not a claimed optimal real/Smith tradeoff or binary branch theorem.
