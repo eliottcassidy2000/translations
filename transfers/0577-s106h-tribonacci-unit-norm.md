@@ -1,0 +1,3 @@
+# 0577: Translating S106h into a theorem
+Proof https://github.com/eliottcassidy2000/each-problem/commit/d03f4cff31628955b963a32fc0d0f6f0490dcf23
+The apparent closeness of a rational approximant to an algebraic irrational becomes an exact integer norm. The exceptional 103/56 approximant is explained by a cubic unit, not by a numerical heartbeat pattern. The logarithmic map sends rational multiplicative gaps to transcendental real heights, retains all prime-lattice linear independence, but cannot replace the full partial-order register. This does not prove new forbidden tournament heights or Collatz convergence.
