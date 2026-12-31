@@ -1,0 +1,3 @@
+# Primitive prime divisor → SCC carrier → clique complexity
+
+[S91](https://github.com/eliottcassidy2000/math/commit/a3edd35acafad541fe5e3bfab1f8e82563e03080); [proof](https://github.com/eliottcassidy2000/each-problem/commit/696c13fd652eda25d330ca973c30442f74bcb68b). Hamilton count factors over ordered SCCs. Any prime divisor p must occur in a component with s!>=p, and vertex-pancyclicity forces clique≥floor((s−1)/2). For Mersenne exponents use Bang–Zsigmondy, with exact exception6. For Fermat indices use the exact order of2 at any prime factor. This transfers an arithmetic restriction to clique complexity but gives neither unrestricted Hamilton existence nor prime infinitude.
