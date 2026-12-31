@@ -1,0 +1,3 @@
+# Valley words to weighted odd-cycle permutations
+
+[Source](https://github.com/eliottcassidy2000/math/commit/026c10776a8933c697a89f291057df8ed3c04463); [proof](https://github.com/eliottcassidy2000/each-problem/commit/688cf48f2e225b32a3e30b9a367741c863b8cea6). The even-path Walsh numerator is twice the valley-word count and coefficient of Cayley^N. Multiplication by k! gives an odd-cycle-only permutation partition function with cycle weight 2N. Relative normalization by the identity gives the cubic Poisson threshold, not a map from physical Hamilton paths to odd disjoint cycles.
