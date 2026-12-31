@@ -1,0 +1,2 @@
+# Transfer 585: two entropy thresholds behind the spectral purification metaphor
+Proof https://github.com/eliottcassidy2000/each-problem/commit/41c75fb43167036c2909f8dabfe54fe58f388c4f. Although almost all variance occupies degree two, its named wedges grow cubically. Small Rényi orders notice the enormous number of tiny higher coefficients, yielding first a polynomial entropy scale and then n log n. Half-order has an exact Fibonacci formula. Thus the archive's qualitative spectral purification is only true for degree totals, not for all information registers.
