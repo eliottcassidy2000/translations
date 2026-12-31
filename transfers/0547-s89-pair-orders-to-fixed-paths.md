@@ -1,0 +1,3 @@
+# Self-converse tournament pair order → signed Hamilton path
+
+[S89](https://github.com/eliottcassidy2000/math/commit/2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e); [run-lift proof](https://github.com/eliottcassidy2000/each-problem/commit/e81ad254de1e8bf5d3efd3442738f030908947c6). Collapse each anti-involutory pair to a physical label; quotient orientation specifies whether its ordered adjacency constrains the incoming or outgoing sign. Preserve contradictions at ends of bad runs. If none, each bad run frees one bit. Existing Anti-Rédei follows as fully forward quotient path sector has odd count. On Paley F_q, pair x↔x² maps quotient to converse induced on nonzero squares; exact group quotient at11, not general Hamilton maximization.
