@@ -1,0 +1,3 @@
+# Translating Hamilton count to planted probability and noise
+
+Source https://github.com/eliottcassidy2000/math/commit/7e36b87805d272539295ced1b968394616f41eac. Density H/EH under uniform tournaments equals the law of a random planted permutation path. Marked permutation events retain their uniform fractions after conditioning on any relabeling-invariant board event, but not for each fixed labeling. Walsh heat is independent sign refresh, with r^degree multiplier, not Clifford multiplication. The Gaussian score law gives noisy TV r^2/sqrt(pi*n), relative entropy r^4/n. Proof https://github.com/eliottcassidy2000/each-problem/commit/98ac938415f4ba5a41247f35b9eb76149dece260.
