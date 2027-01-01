@@ -1,0 +1,3 @@
+# Pointed path recurrence as Banach map
+
+Source https://github.com/eliottcassidy2000/math/commit/22cd4c9389c9576bcab6647325b8df634fa31632. Translate the recurrence to pointed tournament states of all sizes, affine singleton reset, norm weighted by a^(n-1)(n-1)!, a>1. This gives a sharp contraction constant 1/a and residual error certificate. Any order-only norm attaining contraction c must have weights >=(n-1)!c^-(n-1) times the base. The source's scalar fixed-order eigenspace claim is replaced by this precise graded construction. Proof https://github.com/eliottcassidy2000/each-problem/commit/7095aa295ffc1df2195492245a3a9f4940ea4475.
