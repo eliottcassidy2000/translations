@@ -1,0 +1,3 @@
+# Vertex deletion versus ordered position restriction
+
+Source https://github.com/eliottcassidy2000/math/commit/483a25d3d5d27a0c1bf7a8f12e4d5f59f3f15ff5. Transfer Hamilton paths into compatible injective position assignments, checking arcs only at ambient consecutive positions. Restriction is well-defined and global gluing exact for charts covering all pairs except distance two. This repairs the alleged HP presheaf without claiming ordinary vertex-deletion restrictions preserve paths, or a Yoneda theorem for a nonfunctor. Proof https://github.com/eliottcassidy2000/each-problem/commit/dd1ef639f1a9dc08d5db719c1a228f187266eaca.
