@@ -1,0 +1,2 @@
+# From additive Hamilton fluctuations to logarithmic ones
+Source https://github.com/eliottcassidy2000/math/commit/a667680ea7a5c2bb949d96dd67de75d79ea17458; proof https://github.com/eliottcassidy2000/each-problem/commit/3d273faf65878076426b7e7cd38e0c79c3e5ea1b. For Z=H/EH−1 the log observable satisfies E[(log(1+Z)−Z)^2]=O(n^−2); variance ratio tends to one and the same Gaussian fluctuation survives. Bounded-degree hypercontractivity plus tail control is required; variance convergence alone cannot justify the transform.
