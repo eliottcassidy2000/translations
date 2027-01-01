@@ -1,0 +1,3 @@
+# Translating block Hamilton paths into quotient walks
+
+Historical S71o: https://github.com/eliottcassidy2000/math/commit/9d31c1f01af809b73750454cd539ccdc322fa81d. Proof: https://github.com/eliottcassidy2000/each-problem/commit/9f668bdd9b1d5d18e3772fc6e501fe08e8662a6a. Projecting a path in a lexicographic tournament to its successive outer blocks and compressing consecutive runs is a directed walk, not necessarily a simple path. The simple projected records biject with quotient paths plus independent internal paths. Repeated blocks are exactly the lost words. They occur iff some nontrivial SCC has an expanded block; the Hamilton-cycle construction supplies a literal witness. This describes the scope of the translation without turning its quotient into a manifold.
