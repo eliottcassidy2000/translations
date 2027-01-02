@@ -1,0 +1,3 @@
+# S82 — transfer map and preserved information
+
+Canonical [source disposition](https://github.com/eliottcassidy2000/each-problem/commit/3dc6760d0051439c3a836724ae51abece4b7a2e1). Preorder mixed tree ↔ marked subset by cyclic cut; Kac (r,s) ↔ {s,r+1} with weight recovering both endpoints, preserves rank not Kneser adjacency; cubic nonneighbor line ↔ even five-bit word, preserves intersections and the named coordinate cuts; conic ↔ G_m in odd characteristic or A1 in characteristic two preserves affine points while different boundary terms are required. Face dimension ↔ arity excess, typed square versus pentagon counts. No categorical equivalence or Langlands theorem inferred.
