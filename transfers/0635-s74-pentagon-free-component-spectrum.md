@@ -1,0 +1,3 @@
+# Pentagon exclusion ↔ SCC chain ↔ multiplicative Hamilton spectrum
+Source https://github.com/eliottcassidy2000/math/commit/5cecfeb2611de6737f07636692c499d8d4dc7602. Proof https://github.com/eliottcassidy2000/each-problem/commit/46903d942ae894192d3a067c6f058c2b53778588.
+Map labelled board to ordered SCCs, preserving exact odd-cycle packing polynomial for the restricted class. A,B,s record strong triple/four/singleton counts; I(2)=3^A 5^B, labeled census n!(A+B+s)!/(3^A A!B!s!). The scalar read loses ordering and labels; the component polynomial alone is not a characterization outside this class. The threshold c3>2 floor(n/4)+1_{n mod4=3} forces a pentagon, unlike the archived universal threshold 3.
